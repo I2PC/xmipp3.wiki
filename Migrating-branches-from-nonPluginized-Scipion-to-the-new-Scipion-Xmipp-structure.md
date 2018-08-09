@@ -10,10 +10,10 @@ On the other hand, the XMIPP software (C++ and Java sources) was also allocated 
 
 ## Scipion
 
-This is the easiest part. You just needs to checkout the `devel-pluginization` branch. However, in order to keep a Scipion/Xmipp backup, we strongly recommend to make a fresh installation of Scipion in a new directory
+This is the easiest part. You just needs to checkout the `devel-pluginization` branch. However, in order to keep a Scipion/Xmipp backup, we strongly recommend to make a fresh installation of Scipion in a new directory. You can name the directory as you want, in this tutorial we will refer to it as <pluginized_scipion>
 ```
 cd [where-you-want-to-install-scipion-usually-home]
-git clone https://github.com/I2PC/scipion [new-folder-if-scipion-dir-already-exists]
+git clone https://github.com/I2PC/scipion <pluginized_scipion>
 git checkout devel-pluginization
 ```
 
@@ -26,11 +26,11 @@ where N is the number of the processors. Then, after a while Scipion should be i
 
 ## Xmipp
 ### Xmipp installation
-We will deal with four repositories. Thus, in order to have all together we create a directory where to work (outside of scipion directory, usual in home)
+We will deal with four repositories. Thus, in order to have all together we create a directory where to work.  You can name the directory as you want, in this tutorial we will refer to it as <xmipp_bundle>
 ```
-cd
-mkdir xmipp_bundle
-cd xmipp_bundle
+cd [where-you-want-to-install-xmipp-usually-home]
+mkdir <xmipp_bundle>
+cd <xmipp_bundle>
 ```
 In order to get all the repositories automatically, we can copy the main xmipp script from [here](https://raw.githubusercontent.com/I2PC/xmipp/master/xmipp) to a new file called xmipp
 ```
@@ -49,7 +49,7 @@ The installer will provide hints if something needed is not found.
 
 After a while, it should be installed. Therefore, the installer have created the _src_ and _build_ directories as follow 
 ```
-    xmipp_bundle
+   <xmipp_bundle>
       ├── xmipp  # Main xmipp script
       ├── src # Sources directory
       │    ├── xmippCore  # Core of the xmipp **git repo**
@@ -89,17 +89,17 @@ xmipp_reconstruct_significant [some-arguments]  # (or any other)
 `src/scipion-em-xmipp` contains the Xmipp plugin for Scipion. Therefore, Scipion needs to discover it in some way. At this point there are two options:
 1.  Making a link from the plugin to the python's site-package in scipion
     ```
-    ln -s ~/xmipp_bundle/src/scipion-em-xmipp/xmipp3 <pluginized-scipion>/software/lib/python/site-packages/
+    ln -s <xmipp_bundle>/src/scipion-em-xmipp/xmipp3 <pluginized-scipion>/software/lib/python/site-packages/
     ```
 2.  Adding the path where is the plugin to the PYTHONPATH environ variable. In order to have it in all the sessions, we add the following line to the user's `.bashrc`
     ```
     gedit ~/.basrc
-               \-> export PYTHONPATH=$PYTHONPATH:~/xmipp_bundle/src/scipion-em-xmipp/xmipp3
+               \-> export PYTHONPATH=$PYTHONPATH:<xmipp_bundle>/src/scipion-em-xmipp/xmipp3
     ```
 
 Let's have a look inside the plugin
 ```
-    xmipp_bundle
+   <xmipp_bundle>
       ├── xmipp
       ├── src
       │    ├── xmippCore 
@@ -123,7 +123,7 @@ Let's have a look inside the plugin
  ```
 Notice that now all protocols are inside a dedicated directory, as well as the viewers.
 
-> We can set a pyCharm project with the Xmipp as a Scipion plugin. Therefore, open pyCharm and click on `File -> New project` and choose the location `~/xmipp_bundle/src/scipion-em-xmipp`. It's preferable (but not necessary) to choose the python from scipion as interpreter navigating to `<pluginized_scipion>/software/bin/python2.7` in the interpreter section. Finally, `Create`.
+> We can set a pyCharm project with the Xmipp as a Scipion plugin. Therefore, open pyCharm and click on `File -> New project` and choose the location `<xmipp_bundle>/src/scipion-em-xmipp`. It's preferable (but not necessary) to choose the python from scipion as interpreter navigating to `<pluginized_scipion>/software/bin/python2.7` in the interpreter section. Finally, `Create`.
 
 > It's very useful to include the scipion as a python library to detect the imports from Scipion. To do that, `File -> Settings` and click on the wheel at right of the interpreter field and `show all`. With the python from scipion selected, we click on the last icon at right (something like a folders tree) and, there, we add the `<pluginized_scipion>` directory by the **+** simbol.
 
@@ -132,7 +132,7 @@ Notice that now all protocols are inside a dedicated directory, as well as the v
 Scipion needs to find where the XMIPP software is, thus we have two option again:
 1.  Making a link of the _build_ (recomended)
     ```
-    ln -s ~/scipion_bundle/build <pluginized_scipion>/software/em/xmipp
+    ln -s <scipion_bundle>/build <pluginized_scipion>/software/em/xmipp
     ```
     Notice that the final directory of the link has to coincide to the XMIPP_HOME variable in `~/.config/scipion/scipion.conf`
 
@@ -163,7 +163,7 @@ This files may belong to scipion, xmipp, xmippCore or xmippViz in the new struct
 
 First of all you need a **new branch in all the repositories** where add your changes. We strongly recommend to use the same name in all the repositories! Look at the simulated pull request and evaluate if your changes affect the four repositories or just one or two. Then navigate to the repositories that must be updated and create a new branch with an appropriated name and starting with your initials. In the case of the xmipp bundle, you can do it in one step by
 ```
-cd ~/xmipp_bundle
+cd <xmipp_bundle>
 ./xmipp git checkout -b xx_new-classifying-protocol
 ```
 and then in the scipion
@@ -179,9 +179,9 @@ Returning to the simulated pull request in GitHub, let's suppose that we have th
 
 2.  **`pyworkflow/em/packages/xmipp3/protocol_blablabla.py`**: This file is the wrapper of the protocol, thus it belongs to the **xmipp plugin**. This file can be new or can be an improvement of an existing one. If it is **completely new**, just
     ```
-    cp <OLD_scipion>/pyworkflow/em/packages/xmipp3/protocol_blablabla.py ~/xmipp_bundle/src/scipion-em-xmipp/protocols/protocol_blablabla.py
+    cp <OLD_scipion>/pyworkflow/em/packages/xmipp3/protocol_blablabla.py <xmipp_bundle>/src/scipion-em-xmipp/protocols/protocol_blablabla.py
     ```
-    but if it is an improvement of something existing **do not copy/paste, COMPARE!**. Open the **_xmipp plugin_** project on pyCharm, search the `protocols/protocol_blablabla.py` at the files tree and `right-click -> compare with -> <OLD_scipion>/pyworkflow/em/packages/xmipp3/protocol_blablabla.py` and take your changes. Be careful to that, you can use the `Annotate` tool to check when that lines were included.
+    but if it is an improvement of something existing **do not copy/paste, COMPARE!**. Open the **_xmipp plugin_** project on pyCharm, search the `xmipp3/protocols/protocol_blablabla.py` at the files tree and `right-click -> compare with -> <OLD_scipion>/pyworkflow/em/packages/xmipp3/protocol_blablabla.py` and take your changes. Be careful to that, you can use the `Annotate` tool to check when that lines were included.
 
     **The new structure can change the importing statements, thus take it into account.**
 
@@ -191,17 +191,17 @@ Returning to the simulated pull request in GitHub, let's suppose that we have th
 
 4.  **`software/em/xmipp/libraries/reconstruction/classification_blablabla.cpp`**: This belongs to the **xmipp repository** since it is a EM method. Again, if it is something **completely new** you can copy
     ```
-    cp <OLD_scipion>/software/em/xmipp/libraries/reconstruction/classification_blablabla.cpp ~/xmipp_bundle/src/xmipp/libraries/reconstruction/classification_blablabla.cpp
+    cp <OLD_scipion>/software/em/xmipp/libraries/reconstruction/classification_blablabla.cpp <xmipp_bundle>/src/xmipp/libraries/reconstruction/classification_blablabla.cpp
     ```
 
     but if it is an improvement of an existing file **it must be merge**. Using pyCharm (even being a C++ file) or using the meld program
     ```
-    meld <OLD_scipion>/software/em/xmipp/libraries/reconstruction/classification_blablabla.cpp ~/xmipp_bundle/src/xmipp/libraries/reconstruction/classification_blablabla.cpp
+    meld <OLD_scipion>/software/em/xmipp/libraries/reconstruction/classification_blablabla.cpp <xmipp_bundle>/src/xmipp/libraries/reconstruction/classification_blablabla.cpp
     ```
     
 5.  **`software/em/xmipp/libraries/data/metadata_label.cpp`**: If you have added a new metadata label you must to included in the **xmippCore repository**. Thus, merge it
     ```
-    meld <OLD_scipion>/software/em/xmipp/libraries/data/metadata_label.cpp ~/xmipp_bundle/src/xmippCore/core/metadata_label.cpp
+    meld <OLD_scipion>/software/em/xmipp/libraries/data/metadata_label.cpp <xmipp_bundle>/src/xmippCore/core/metadata_label.cpp
     ```
 
 After that, check that all works fine by running the test 
@@ -222,11 +222,11 @@ git add red-file-above-1 red-file-above-2 ...
 git commit -m 'some message'
 git push
 
-cd ~/xmipp_bundle
+cd <xmipp_bundle>
 ./xmipp git status    # look if some file is untracked! For instance: classification_blablabla.cpp
 cd src/xmipp          # if its belong to another repo change this
 git add ..../classification_blablabla.cpp
-cd ~/xmipp_bundle
+cd <xmipp_bundle>
 ./xmipp git commit -am 'some message'    # this will commit all the TRACKED files in red
 ./xmipp push
 ```
@@ -236,6 +236,6 @@ cd ~/xmipp_bundle
 
 The main xmipp script is an static file, it can be linked to the version controlled one by
 ```
-ln -s ~/xmipp_bundle/src/xmipp/xmipp .
+ln -s <xmipp_bundle>/src/xmipp/xmipp .
 ```
 This script has several functions, `./xmipp --help` to show it.
