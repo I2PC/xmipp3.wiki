@@ -181,13 +181,13 @@ Returning to the simulated pull request in GitHub, let's suppose that we have th
     ```
     cp <OLD_scipion>/pyworkflow/em/packages/xmipp3/protocol_blablabla.py <xmipp_bundle>/src/scipion-em-xmipp/protocols/protocol_blablabla.py
     ```
-    but if it is an improvement of something existing **do not copy/paste, COMPARE!**. Open the **_xmipp plugin_** project on pyCharm, search the `xmipp3/protocols/protocol_blablabla.py` at the files tree and `right-click -> compare with -> <OLD_scipion>/pyworkflow/em/packages/xmipp3/protocol_blablabla.py` and take your changes. Be careful to that, you can use the `Annotate` tool to check when that lines were included.
+    but if it is an improvement of something existing **do not copy/paste, COMPARE!**. Open the **_xmipp plugin_** project on pyCharm, search the `xmipp3/protocols/protocol_blablabla.py` at the files tree and `right-click -> compare with -> <OLD_scipion>/pyworkflow/em/packages/xmipp3/protocol_blablabla.py` and take YOUR changes. Be careful to that, you can use the `Annotate` tool to check when that lines were included.
 
     **The new structure can change the importing statements, thus take it into account.**
 
 3.  **`pyworkflow/em/packages/xmipp3/viewer.py`**: Probably you have included a new behavior of the viewer for your protocol. Notice that for the viewers is a similar operation than for the protocols, but taking into account that now we have a dedicated `viewers` directory.
 
-    In this case, the new structure issues can be more evident because in the old structure the import was relative (since was at the same directory) whereas now, we must import the protocol using `from xmipp3.protocols import XmippProtBlaBlaBla`.
+    In this case, the new structure issues can be more evident because in the old structure the import was relative (since they was at the same directory) whereas now, we must import the protocol using `from xmipp3.protocols import XmippProtBlaBlaBla`.
 
 4.  **`software/em/xmipp/libraries/reconstruction/classification_blablabla.cpp`**: This belongs to the **xmipp repository** since it is a EM method. Again, if it is something **completely new** you can copy
     ```
