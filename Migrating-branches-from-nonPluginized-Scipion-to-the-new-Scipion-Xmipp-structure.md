@@ -10,7 +10,7 @@ On the other hand, the XMIPP software (C++ and Java sources) was also allocated 
 
 ## Scipion
 
-This is the easiest part. You just needs to checkout the `devel-pluginization` branch. However, in order to keep a Scipion/Xmipp backup, we strongly recommend to make a fresh installation of Scipion in a new directory. You can name the directory as you want, in this tutorial we will refer to it as <pluginized_scipion>
+This is the easiest part. You just needs to checkout the `devel-pluginization` branch. However, in order to keep a Scipion/Xmipp backup, we strongly recommend to make a fresh installation of Scipion in a new directory. You can name the directory as you want, in this tutorial we will refer to it as `<pluginized_scipion>`
 ```
 cd [where-you-want-to-install-scipion-usually-home]
 git clone https://github.com/I2PC/scipion <pluginized_scipion>
@@ -26,7 +26,7 @@ where N is the number of the processors. Then, after a while Scipion should be i
 
 ## Xmipp
 ### Xmipp installation
-We will deal with four repositories. Thus, in order to have all together we create a directory where to work.  You can name the directory as you want, in this tutorial we will refer to it as <xmipp_bundle>
+We will deal with four repositories. Thus, in order to have all together we create a directory where to work.  You can name the directory as you want, in this tutorial we will refer to it as `<xmipp_bundle>`
 ```
 cd [where-you-want-to-install-xmipp-usually-home]
 mkdir <xmipp_bundle>
