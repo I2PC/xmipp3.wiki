@@ -36,7 +36,7 @@ cd <xmipp_bundle>
 ```
 In order to get all the repositories automatically, we can copy the main xmipp script from [here](https://raw.githubusercontent.com/I2PC/xmipp/master/xmipp) to a new file called xmipp
 ```
-gedit xmipp
+gedit xmipp  # copy and paste from link above
 ```
 and save it after copy/paste the code.
 
@@ -49,35 +49,35 @@ where N is the number of the processors.
 The new version of Xmipp takes the common libraries (scons, fftw3, openmpi, hdf5, opencv...) from the system. Thus, they need to be installed and declared in the PATH.
 The installer will provide hints if something needed is not found.
 
-After a while, it should be installed. Therefore, the installer have created the _src_ and _build_ directories as follow 
+After a while, it should be installed. Therefore, the installer have created the **_src_** and **_build_** directories as follow 
 ```
    <xmipp_bundle>
-      ├── xmipp  # Main xmipp script
-      ├── src # Sources directory
-      │    ├── xmippCore  # Core of the xmipp **git repo**
+      ├── xmipp                   # Main xmipp script
+      ├── src                     # Sources directory
+      │    ├── xmippCore          # Core of the xmipp **git repo**
       │    │     │
-      │    │   [ . . . ]  # some coding files and dirs
+      │    │   [ . . . ]          # some coding files and dirs
       │    │
-      │    ├── xmippViz  # Vizualization programs (showJ...) **git repo**
+      │    ├── xmippViz           # Vizualization programs (showJ...) **git repo**
       │    │     │
-      │    │   [ . . . ]  # some coding files and dirs
+      │    │   [ . . . ]          # some coding files and dirs
       │    │
-      │    ├── xmipp  # EM-reconstruction code of xmipp **git repo**
+      │    ├── xmipp              # EM-reconstruction code of xmipp **git repo**
       │    │     │
-      │    │   [ . . . ]  # some coding files and dirs
+      │    │   [ . . . ]          # some coding files and dirs
       │    │ 
-      │    ├── scipion-em-xmipp  # xmipp plugin to scipion **git repo**
+      │    ├── scipion-em-xmipp   # xmipp plugin to scipion **git repo**
       │          │
-      │        [ . . . ]  # some coding files and dirs
+      │        [ . . . ]          # some coding files and dirs
       │
-      ├── build  # Compiled files directory
-           ├── bin  # Binaries
+      ├── build                   # Compiled files directory
+           ├── bin                # Binaries
            │    │
-           │  [ . . . ]  # xmipp programs
+           │  [ . . . ]           # xmipp programs
            │
-       [ . . . ]  # some libs and dirs
+       [ . . . ]                  # some libs and dirs
            │
-           ├── xmipp.bashrc  # bash script to configure the environ
+           ├── xmipp.bashrc       # bash script to configure the environ
  ```
 
 As Xmipp is installed, we can run any program after setting the environ variables by
