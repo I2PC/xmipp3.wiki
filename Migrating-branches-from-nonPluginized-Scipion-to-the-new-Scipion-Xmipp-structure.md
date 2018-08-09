@@ -83,18 +83,20 @@ After a while, it should be installed. Therefore, the installer have created the
 As Xmipp is installed, we can run any test or program after setting the environ variables by
 ```
 source build/xmipp.bashrc                       # to set the environ
-./xmipp test --show                             # to show all program tests
+./xmipp test --show                             # to show all program's tests
 ./xmipp test AngularProjectionMatching          # to run a test
 xmipp_reconstruct_significant [some-arguments]  # to run a program
 ```
 
 ### Xmipp plugin
 
-`<xmipp_bundle>/src/scipion-em-xmipp` contains the Xmipp plugin for Scipion. Therefore, Scipion needs to discover it in some way. At this point there are two options:
+`<xmipp_bundle>/src/scipion-em-xmipp` contains the Xmipp plugin for Scipion and it is outside of Scipion directory. Therefore, Scipion needs to discover it in some way. At this point, there are two options:
 1.  Making a link from the plugin to the python's site-package in scipion
     ```
     ln -s <xmipp_bundle>/src/scipion-em-xmipp/xmipp3 <pluginized-scipion>/software/lib/python/site-packages/
     ```
+or
+
 2.  Adding the path where is the plugin to the PYTHONPATH environ variable. In order to have it in all the sessions, we add the following line to the user's `.bashrc`
     ```
     gedit ~/.basrc
@@ -125,9 +127,9 @@ Let's have a look inside the plugin
       ├── build
 
  ```
-Notice that now all protocols are inside a dedicated directory, as well as the viewers.
+Notice that now all protocols are inside the dedicated directory, as well as the viewers.
 
-> We can set a pyCharm project with the Xmipp as a Scipion plugin. Therefore, open pyCharm and click on `File -> New project` and choose the location `<xmipp_bundle>/src/scipion-em-xmipp`. It's preferable (but not necessary) to choose the python from scipion as interpreter navigating to `<pluginized_scipion>/software/bin/python2.7` in the interpreter section. Finally, `Create`.
+> We can set a pyCharm project with the Xmipp as a Scipion plugin. Therefore, open pyCharm and click on `File -> New project` and choose the location `<xmipp_bundle>/src/scipion-em-xmipp`. It's preferable (but not necessary) to choose the python from scipion as interpreter by navigating to `<pluginized_scipion>/software/bin/python2.7` in the interpreter section. Finally, `Create`.
 
 > It's very useful to include the scipion as a python library to detect the imports from Scipion. To do that, `File -> Settings` and click on the wheel at right of the interpreter field and `show all`. With the python from scipion selected, we click on the last icon at right (something like a folders tree) and, there, we add the `<pluginized_scipion>` directory by the **+** simbol.
 
@@ -139,6 +141,8 @@ Scipion needs to find where the XMIPP software is installed, thus we have two op
     ln -s <scipion_bundle>/build <pluginized_scipion>/software/em/xmipp
     ```
     Notice that the final directory of the link has to coincide to the XMIPP_HOME variable in `~/.config/scipion/scipion.conf`
+
+or
 
 2.  Editing the `~/.config/scipion/scipion.conf` to point to the Xmipp build
     ```
@@ -159,7 +163,7 @@ Some test can be run to check that all work fine. For instance,
 
 # Code migration
 
-If we have code in some branches based on the _devel_ branch of the non-pluginized Scipion, we need to migrate it to the new structure. At this point the old scipion dir that we kept in the system becomes very useful. 
+If we have code in some branches based on the _devel_ branch of the non-pluginized Scipion, we need to migrate it to the new structure. At this point the old scipion dir that we kept in the system becomes very useful. We refer to that as **`<OLD_scipion>`** 
 
 The goal is to bring all the changes from our working branch (in comparison with _devel_). To clearly see these changes, it is useful to simulate a pull request in GitHub against the _devel_ branch. Thus, go to `www.github.com/<your-user>/scipion` (if you forked, if not from I2PC) and search the branch that you want to migrate. Then, click on `New pull request` and change the base to **devel**. Now, a list of changed files has to be shown.
 
