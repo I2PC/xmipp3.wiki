@@ -238,4 +238,29 @@ The main xmipp script is an static file, it can be linked to the version control
 ```
 ln -s <xmipp_bundle>/src/xmipp/xmipp .
 ```
-This script has several functions, `./xmipp --help` to show it.
+This script has several functions, `./xmipp --help` to show it
+```
+$./xmipp --help
+Usage: xmipp_installer [options]
+   all [N=processors]:   (Default) Retrieve, configure, check, compile N=8, install in build
+   get_devel_sources:    Retrieve development sources from github
+   clean:                Delete source directories
+   cleanBin:             Clean already compiled files
+   config:               Configure compilation variables
+   check_config:         Check that the configuration is correct
+   compile N:            Compile all modules with N processors
+   compile N xmippCore:  Compile xmippCore
+   compile N xmipp:      Compile xmipp
+   compile N xmippViz:   Compile xmippViz
+   install dir:          Install at dir (by default, ./build)
+   test testName:        Run tests to check Xmipp programs (by default, all).
+
+For developers:
+   create_devel_paths:   Create bashrc files for devel
+   git ...:              Git command to all 4 repositories
+   gitConfig:            Change the git config from https to git
+   tar <mode> <version>: Create a bundle of the xmipp
+                            <mode> can be 'Sources' or 'Binaries'
+                            <version> usually X.YY.MM
+
+```
