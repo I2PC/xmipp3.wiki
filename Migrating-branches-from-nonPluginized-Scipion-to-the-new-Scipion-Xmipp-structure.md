@@ -80,10 +80,12 @@ After a while, it should be installed. Therefore, the installer have created the
            ├── xmipp.bashrc       # bash script to configure the environ
  ```
 
-As Xmipp is installed, we can run any program after setting the environ variables by
+As Xmipp is installed, we can run any test or program after setting the environ variables by
 ```
-source build/xmipp.bashrc
-xmipp_reconstruct_significant [some-arguments]  # (or any other)
+source build/xmipp.bashrc                       # to set the environ
+./xmipp test --show                             # to show all program tests
+./xmipp test AngularProjectionMatching          # to run a test
+xmipp_reconstruct_significant [some-arguments]  # to run a program
 ```
 
 ### Xmipp plugin
