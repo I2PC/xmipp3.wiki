@@ -1,7 +1,7 @@
 # Introduction
 
 Scipion was allocating wrappers for the different packages (Xmipp, Relion, Eman...) until the v1.2.1 (included). From the ¿v2.0? (or v1.3) all this wrappers become external plugins allocated in independent repositories and they will be installed as pip modules.
-Thus, in this new version, the directory `<scipionHome>/pyworkflow/em/packages` disappears and the installed plugins will be added to the python's site-packages folder as the other python modules.
+Thus, in this new version, the directory `<scipion_home>/pyworkflow/em/packages` disappears and the installed plugins will be added to the python's site-packages folder as the other python modules.
 
 On the other hand, the XMIPP software (C++ and Java sources) was also allocated in the Scipion repository, so far. Now, we have split the XMIPP software in three repositories independent from Scipion (XmippCore, XmippViz and Xmipp).
 
@@ -17,7 +17,7 @@ git clone https://github.com/I2PC/scipion <pluginized_scipion>
 git checkout devel-pluginization
 ```
 
-As it is a fresh installation, Scipion needs to be reinstalled from top
+As it is a fresh installation, Scipion needs to be reinstalled from top. You can follow [this](https://github.com/I2PC/scipion/wiki/How-to-Install-1.1-sources#step3-configure-and-install), but basically 
 ```
 ./scipion config
 ./scipion install -j N=8
