@@ -54,19 +54,19 @@ After a while, it should be installed. Therefore, the installer have created the
    <xmipp_bundle>
       ├── xmipp                   # Main xmipp script
       ├── src                     # Sources directory
-      │    ├── xmippCore          # Core of the xmipp **git repo**
+      │    ├── xmippCore          # Core of the xmipp                  **git repo**
       │    │     │
       │    │   [ . . . ]          # some coding files and dirs
       │    │
-      │    ├── xmippViz           # Vizualization programs (showJ...) **git repo**
+      │    ├── xmippViz           # Vizualization programs (showJ...)  **git repo**
       │    │     │
       │    │   [ . . . ]          # some coding files and dirs
       │    │
-      │    ├── xmipp              # EM-reconstruction code of xmipp **git repo**
+      │    ├── xmipp              # EM-reconstruction code of xmipp    **git repo**
       │    │     │
       │    │   [ . . . ]          # some coding files and dirs
       │    │ 
-      │    ├── scipion-em-xmipp   # xmipp plugin to scipion **git repo**
+      │    ├── scipion-em-xmipp   # xmipp plugin to scipion            **git repo**
       │          │
       │        [ . . . ]          # some coding files and dirs
       │
