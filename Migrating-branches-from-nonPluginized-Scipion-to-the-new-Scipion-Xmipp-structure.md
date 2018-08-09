@@ -86,7 +86,7 @@ xmipp_reconstruct_significant [some-arguments]  # (or any other)
 
 ### Xmipp plugin
 
-`src/scipion-em-xmipp` contains the Xmipp plugin for Scipion. Therefore, Scipion needs to discover it in some way. At this point there are two options:
+`<xmipp_bundle>/src/scipion-em-xmipp` contains the Xmipp plugin for Scipion. Therefore, Scipion needs to discover it in some way. At this point there are two options:
 1.  Making a link from the plugin to the python's site-package in scipion
     ```
     ln -s <xmipp_bundle>/src/scipion-em-xmipp/xmipp3 <pluginized-scipion>/software/lib/python/site-packages/
