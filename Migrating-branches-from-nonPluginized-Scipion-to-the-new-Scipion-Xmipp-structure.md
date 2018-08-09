@@ -129,7 +129,7 @@ Notice that now all protocols are inside a dedicated directory, as well as the v
 
 ### Xmipp software
 
-Scipion needs to find where the XMIPP software is, thus we have two option again:
+Scipion needs to find where the XMIPP software is installed, thus we have two option again:
 1.  Making a link of the _build_ (recomended)
     ```
     ln -s <scipion_bundle>/build <pluginized_scipion>/software/em/xmipp
@@ -139,7 +139,7 @@ Scipion needs to find where the XMIPP software is, thus we have two option again
 2.  Editing the `~/.config/scipion/scipion.conf` to point to the Xmipp build
     ```
     gedit ~/.config/scipion/scipion.conf
-              \-> XMIPP_HOME = ~/xmipp_bundle/build
+              \-> XMIPP_HOME = <xmipp_bundle>/build
     ```
 ***
 
