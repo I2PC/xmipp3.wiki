@@ -3,14 +3,14 @@
 Scipion was allocating wrappers for the different packages (Xmipp, Relion, Eman...) until the v1.2.1 (included). From the ¿v2.0? (or v1.3) all this wrappers become external plugins allocated in independent repositories and they will be installed as pip modules.
 Thus, in this new version, the directory `<scipion_home>/pyworkflow/em/packages` disappears and the installed plugins will be added to the python's site-packages folder as the other python modules.
 
-On the other hand, the XMIPP software (C++ and Java sources) was also allocated in the Scipion repository, so far. Now, we have split the XMIPP software in three repositories independent from Scipion (XmippCore, XmippViz and Xmipp).
+On the other hand, the XMIPP software (C++ and Java sources) was also allocated in the Scipion repository, so far. Now, we have split the XMIPP software in three repositories independent from Scipion (XmippCore, XmippViz and Xmipp) plus the plugin repository (scipion-em-xmipp).
 
 
 # Getting ready in the new structure
 
 ## Scipion
 
-This is the easiest part. You just needs to checkout the `devel-pluginization` branch. However, in order to keep a Scipion/Xmipp backup, we strongly recommend to make a fresh installation of Scipion in a new directory. You can name the directory as you want, in this tutorial we will refer to it as `<pluginized_scipion>`
+This is the easiest part. You just needs to checkout the `devel-pluginization` branch. However, in order to keep a Scipion/Xmipp backup, we strongly recommend to make a fresh installation of Scipion in a new directory. You can name this directory as you want, in this tutorial we will refer to it as **`<pluginized_scipion>`**
 ```
 cd [where-you-want-to-install-scipion-usually-home]
 git clone https://github.com/I2PC/scipion <pluginized_scipion>
@@ -20,13 +20,15 @@ git checkout devel-pluginization
 As it is a fresh installation, Scipion needs to be reinstalled from top. You can follow [this](https://github.com/I2PC/scipion/wiki/How-to-Install-1.1-sources#step3-configure-and-install), but basically 
 ```
 ./scipion config
-./scipion install -j N=8
+./scipion install -j N
 ```
-where N is the number of the processors. Then, after a while Scipion should be installed.
+where N is the number of the processors.
+
+Then, after a while Scipion should be installed. You can lunch it by `./scipion` but with a very limited features since no plugin is installed yet.
 
 ## Xmipp
 ### Xmipp installation
-We will deal with four repositories. Thus, in order to have all together we create a directory where to work.  You can name the directory as you want, in this tutorial we will refer to it as `<xmipp_bundle>`
+We will deal with four repositories. Thus, in order to have all together we create a directory where to work.  You can name this directory as you want, in this tutorial we will refer to it as **`<xmipp_bundle>`**
 ```
 cd [where-you-want-to-install-xmipp-usually-home]
 mkdir <xmipp_bundle>
