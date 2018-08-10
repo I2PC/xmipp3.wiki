@@ -1,9 +1,9 @@
 # Introduction
 
 Scipion was allocating wrappers for the different packages (Xmipp, Relion, Eman...) until the v1.2.1 (included). From the ¿v2.0? (or v1.3) all this wrappers become external plugins allocated in independent repositories and they will be installed as pip modules.
-Thus, in this new version, the directory `<scipion_home>/pyworkflow/em/packages` disappears and the installed plugins will be added to the python's site-packages folder as the other python modules.
+Thus, in this new version, the directory `<scipion_home>/pyworkflow/em/packages` disappears and the installed plugins are added to the python's site-packages folder as the other python modules.
 
-On the other hand, the XMIPP software (C++ and Java sources) was also allocated in the Scipion repository, so far. Now, we have split the XMIPP software in three repositories independent from Scipion (XmippCore, XmippViz and Xmipp) plus the plugin repository (scipion-em-xmipp).
+On the other hand, the XMIPP software (C++ and Java sources) was also allocated in the Scipion repository, so far. Now, we have split the XMIPP software in three repositories independent from Scipion (XmippCore, XmippViz and Xmipp) plus the plugin repository (scipion-em-xmipp). All this repositories are in [I2PC gitHub](https://github.com/i2pc).
 
 
 # Getting ready in the new structure
@@ -17,14 +17,14 @@ git clone https://github.com/I2PC/scipion <pluginized_scipion>
 git checkout devel-pluginization
 ```
 
-As it is a fresh installation, Scipion needs to be reinstalled from top. You can follow [this](https://github.com/I2PC/scipion/wiki/How-to-Install-1.1-sources#step3-configure-and-install), but basically 
+As it is a fresh installation, Scipion needs to be installed from top. You can follow [this](https://github.com/I2PC/scipion/wiki/How-to-Install-1.1-sources#step3-configure-and-install), but basically 
 ```
 ./scipion config
 ./scipion install -j N
 ```
 where N is the number of the processors.
 
-Then, after a while Scipion should be installed. You can lunch it by `./scipion` but with a very limited features since no plugin is installed yet.
+After a while, Scipion should be installed. You can lunch it by `./scipion` but with a very limited features since no plugin is installed yet.
 
 ## Xmipp
 ### Xmipp installation
@@ -90,7 +90,7 @@ xmipp_reconstruct_significant [some-arguments]  # to run a program
 
 ### Xmipp plugin
 
-`<xmipp_bundle>/src/scipion-em-xmipp` contains the Xmipp plugin for Scipion and it is outside of Scipion directory. Therefore, Scipion needs to discover it in some way. At this point, there are two options:
+`<xmipp_bundle>/src/scipion-em-xmipp` contains the Xmipp plugin for Scipion and it is outside of Scipion directory. As we said at the bigining, the em-plugins are recognized by scipion as python modules. Therefore, Scipion needs to discover it in some way. At this point, there are two options:
 1.  Making a link from the plugin to the python's site-package in scipion
     ```
     ln -s <xmipp_bundle>/src/scipion-em-xmipp/xmipp3 <pluginized-scipion>/software/lib/python/site-packages/
@@ -99,8 +99,8 @@ or
 
 2.  Adding the path where is the plugin to the PYTHONPATH environ variable. In order to have it in all the sessions, we add the following line to the user's `.bashrc`
     ```
-    gedit ~/.basrc
-               \-> export PYTHONPATH=$PYTHONPATH:<xmipp_bundle>/src/scipion-em-xmipp/xmipp3
+    $gedit ~/.basrc
+    (append at file)  >>>  export PYTHONPATH=$PYTHONPATH:<xmipp_bundle>/src/scipion-em-xmipp
     ```
 
 Let's have a look inside the plugin
@@ -146,8 +146,8 @@ or
 
 2.  Editing the `~/.config/scipion/scipion.conf` to point to the Xmipp build
     ```
-    gedit ~/.config/scipion/scipion.conf
-              \-> XMIPP_HOME = <xmipp_bundle>/build
+    $gedit ~/.config/scipion/scipion.conf
+    (update the line)  >>>  XMIPP_HOME = <xmipp_bundle>/build
     ```
 ***
 
