@@ -175,7 +175,7 @@ This files may belong to scipion, scipion-em-xmipp, xmipp, xmippCore or xmippViz
 *  **xmippCore**: Low-level image-processing and EM-images definitions. Here there are the metadata_label.h/.cpp,  metadata.h/.cpp and data.h/.cpp...
 *  **xmippViz**: Basically ShowJ and Picker viewer. Java code.
 
-First of all you need a **new branch in all the repositories** where add your changes. We strongly recommend to use the same name in all the repositories! Look at the simulated pull request and evaluate if your changes affect the four repositories or just one or two. Then navigate to the repositories that must be updated and create a new branch with an appropriated name and starting with your initials. In the case of the xmipp bundle, you can do it in one step by
+First of all you need a **new branch in all the repositories** where add your changes. We strongly recommend to use the same name in all the repositories! Look at the simulated pull request and evaluate if your changes affect the five repositories or just one or two. Then navigate to the repositories that must be updated and create a new branch with an appropriated name and starting with your initials. In the case of the xmipp bundle, you can do it in one single step by
 ```
 cd <xmipp_bundle>
 ./xmipp git checkout -b xx_new-classifying-protocol
@@ -183,12 +183,12 @@ cd <xmipp_bundle>
 and then in the scipion
 ```
 cd <pluginized_scipion>
-git checkout devel-pluginization  # to make sure that your new branch is base on that
+git checkout devel-pluginization  # to make sure that your new branch will be based on that
 git checkout -b xx_new-classifying-protocol
 ```
 
 Returning to the simulated pull request in GitHub, let's suppose that we have this 5 files to migrate:
-**It's very important to merge the files instead of copy/paste it**
+**It's very important to merge the files instead of copy/paste it!!**
 1.  **`config/templates/protocols.template`**: This file is genuine from Scipion. Then, the change has to be migrated to the **scipion repository**. At this point you can use pyCharm (recomended) or meld (or any merging tool). With pyCharm, open the **_pluginized scipion_** project and, at the _project window_ (the files tree at left), find the `config/templates/protocol.templete` and `right-click -> compare with -> <OLD_scipion>/config/templates/protocol.templete` to compare the two files and take YOUR changes. Be careful to that!
 
 2.  **`pyworkflow/em/packages/xmipp3/protocol_blablabla.py`**: This file is the wrapper of the protocol, thus it belongs to the **xmipp plugin**. This file can be new or can be an improvement of an existing one. If it is **completely new**, just
@@ -248,10 +248,11 @@ cd <xmipp_bundle>
 
 ### Xmipp developers hints
 
-The main xmipp script is an static file, it can be linked to the version controlled one by
+The main xmipp script is an static file since we copied/pasted before. However, it can be linked to the version controlled one (recommended) by
 ```
 ln -s <xmipp_bundle>/src/xmipp/xmipp .
 ```
+
 This script has several functions, `./xmipp --help` to show it
 ```
 $./xmipp --help
