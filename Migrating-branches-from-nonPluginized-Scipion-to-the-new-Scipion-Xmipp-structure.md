@@ -93,7 +93,7 @@ xmipp_reconstruct_significant [some-arguments]  # to run a program
 `<xmipp_bundle>/src/scipion-em-xmipp` contains the Xmipp plugin for Scipion and it is outside of Scipion directory. As we said at the bigining, the em-plugins are recognized by scipion as python modules. Therefore, Scipion needs to discover it in some way. At this point, there are two options:
 1.  Making a link from the plugin to the python's site-package in scipion
     ```
-    ln -s <xmipp_bundle>/src/scipion-em-xmipp/xmipp3 <pluginized-scipion>/software/lib/python/site-packages/
+    ln -s <xmipp_bundle>/src/scipion-em-xmipp/xmipp3 <pluginized-scipion>/software/lib/python2.7/site-packages/
     ```
 or
 
@@ -138,7 +138,7 @@ Notice that now all protocols are inside the dedicated directory, as well as the
 Scipion needs to find where the XMIPP software is installed, thus we have two option again:
 1.  Making a link of the _build_ (recomended)
     ```
-    ln -s <scipion_bundle>/build <pluginized_scipion>/software/em/xmipp
+    ln -s <xmipp_bundle>/build <pluginized_scipion>/software/em/xmipp
     ```
     Notice that the final directory of the link has to coincide to the XMIPP_HOME variable in `~/.config/scipion/scipion.conf`
 
