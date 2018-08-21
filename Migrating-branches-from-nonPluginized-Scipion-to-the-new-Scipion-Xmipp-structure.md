@@ -14,6 +14,7 @@ This is the easiest part. You just needs to checkout the `devel-pluginization` b
 ```
 cd [where-you-want-to-install-scipion-usually-home]
 git clone https://github.com/I2PC/scipion <pluginized_scipion>
+cd <pluginized_scipion>
 git checkout devel-pluginization
 ```
 
