@@ -40,12 +40,16 @@ In order to get all the repositories automatically, we can copy the main xmipp s
 gedit xmipp  # copy and paste from link above
 ```
 and save it after copy/paste the code.
+Change file to be executable.
+chmod a+x xmipp
 
 Then we are ready to download, compile and install Xmipp in the system by
 ```
 ./xmipp all [N=8]
 ```
 where N is the number of the processors.
+
+(for this you require scons to be installed on the machine)
 
 The new version of Xmipp takes the common libraries (scons, fftw3, openmpi, hdf5, opencv...) from the system. Thus, they need to be installed and declared in the PATH.
 The installer will provide hints if something needed is not found.
