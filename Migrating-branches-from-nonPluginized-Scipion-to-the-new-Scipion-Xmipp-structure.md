@@ -183,13 +183,13 @@ This files may belong to scipion, scipion-em-xmipp, xmipp, xmippCore or xmippViz
 First of all you need a **new branch in all the repositories** where add your changes. We strongly recommend to use the same name in all the repositories! Look at the simulated pull request and evaluate if your changes affect the five repositories or just one or two. Then navigate to the repositories that must be updated and create a new branch with an appropriated name and starting with your initials. In the case of the xmipp bundle, you can do it in one single step by
 ```
 cd <xmipp_bundle>
-./xmipp git checkout -b xx_new-classifying-protocol
+./xmipp git checkout -b xx_new-feature
 ```
 and then in the scipion
 ```
 cd <pluginized_scipion>
 git checkout devel-pluginization  # to make sure that your new branch will be based on that
-git checkout -b xx_new-classifying-protocol
+git checkout -b xx_new-feature
 ```
 
 Returning to the simulated pull request in GitHub, let's suppose that we have this 5 files to migrate:
@@ -253,34 +253,51 @@ cd <xmipp_bundle>
 
 ### Xmipp developers hints
 
-The main xmipp script is an static file since we copied/pasted before. However, it can be linked to the version controlled one (recommended) by
-```
-ln -s <xmipp_bundle>/src/xmipp/xmipp .
-```
+* The main xmipp script is an static file since we copied/pasted before. However, it can be linked to the version controlled one (recommended) by
+  ```
+  cd <xmipp_bundle>
+  ln -s <xmipp_bundle>/src/xmipp/xmipp .
+  ```
 
-This script has several functions, `./xmipp --help` to show it
-```
-$./xmipp --help
-Usage: xmipp_installer [options]
-   all [N=processors]:   (Default) Retrieve, configure, check, compile N=8, install in build
-   get_devel_sources:    Retrieve development sources from github
-   clean:                Delete source directories
-   cleanBin:             Clean already compiled files
-   config:               Configure compilation variables
-   check_config:         Check that the configuration is correct
-   compile N:            Compile all modules with N processors
-   compile N xmippCore:  Compile xmippCore
-   compile N xmipp:      Compile xmipp
-   compile N xmippViz:   Compile xmippViz
-   install dir:          Install at dir (by default, ./build)
-   test testName:        Run tests to check Xmipp programs (by default, all).
+  This script has several functions, `./xmipp --help` to show it
+  ```
+  $./xmipp --help
+  Usage: xmipp_installer [options]
+     all [N=processors]:   (Default) Retrieve, configure, check, compile N=8, install in build
+     get_devel_sources:    Retrieve development sources from github
+     clean:                Delete source directories
+     cleanBin:             Clean already compiled files
+     config:               Configure compilation variables
+     check_config:         Check that the configuration is correct
+     compile N:            Compile all modules with N processors
+     compile N xmippCore:  Compile xmippCore
+     compile N xmipp:      Compile xmipp
+     compile N xmippViz:   Compile xmippViz
+     install dir:          Install at dir (by default, ./build)
+     test testName:        Run tests to check Xmipp programs (by default, all).
+  
+  For developers:
+     create_devel_paths:   Create bashrc files for devel
+     git ...:              Git command to all 4 repositories
+     gitConfig:            Change the git config from https to git
+     tar <mode> <version>: Create a bundle of the xmipp
+                              <mode> can be 'Sources' or 'Binaries'
+                              <version> usually X.YY.MM
 
-For developers:
-   create_devel_paths:   Create bashrc files for devel
-   git ...:              Git command to all 4 repositories
-   gitConfig:            Change the git config from https to git
-   tar <mode> <version>: Create a bundle of the xmipp
-                            <mode> can be 'Sources' or 'Binaries'
-                            <version> usually X.YY.MM
+  ```
 
-```
+* To recompile the code including what you are editing:
+  ```
+  ./xmipp [all N]  # whitout the [all N], 8 processors are used
+  ```
+
+* To get the newest code:
+  ```
+  ./xmipp git status
+  ```
+  check that you are in the correct branch of all the repos (`master` in xmippX and `devel` for the plugin)
+  ```
+  ./xmipp git pull
+  ./xmipp [all N]  # whitout the [all N], 8 processors are used
+  ```
+
