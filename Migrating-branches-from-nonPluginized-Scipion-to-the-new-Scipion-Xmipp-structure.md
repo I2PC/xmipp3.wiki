@@ -37,7 +37,7 @@ cd <xmipp_bundle>
 ```
 In order to get all the repositories automatically, we can copy the main xmipp script from [here](https://raw.githubusercontent.com/I2PC/xmipp/master/xmipp) to a new file called xmipp
 ```
-gedit xmipp  # copy and paste from link above
+wget https://raw.githubusercontent.com/I2PC/xmipp/devel/xmipp -O xmipp
 ```
 and save it after copy/paste the code.
 Change file to be executable.
