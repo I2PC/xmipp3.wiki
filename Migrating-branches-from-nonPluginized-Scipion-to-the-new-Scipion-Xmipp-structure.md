@@ -40,8 +40,9 @@ In order to get all the repositories automatically, we can copy the main xmipp s
 wget https://raw.githubusercontent.com/I2PC/xmipp/devel/xmipp -O xmipp
 ```
 Change file to be executable.
+```
 chmod a+x xmipp
-
+```
 Then we are ready to download, compile and install Xmipp in the system by
 ```
 ./xmipp all N=8 br=devel
