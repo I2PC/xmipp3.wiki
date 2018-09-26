@@ -43,13 +43,20 @@ Change file to be executable.
 ```
 chmod a+x xmipp
 ```
+
+Xmipp needs to know where is Scipion, therefore you must have either `SCIPION_HOME` set in the environ or `<scipion-home>` in the `PATH`.
+
+```
+export SCIPION_HOME=<scipion-home>
+```
+
 Then we are ready to download, compile and install Xmipp in the system by
 ```
 ./xmipp all N=8 br=devel
 ```
 where N is the number of the processors. If `all N` is not specified 8 processors will be used.
 
-Please note that Xmipp needs to know where is Scipion, therefore you must have either `SCIPION_HOME` set in the environ or `<scipion-home>` in the `PATH`.
+
 
 The new version of Xmipp takes the common libraries (scons, fftw3, openmpi, hdf5, opencv...) from the system. Thus, they need to be installed and declared in the PATH.
 The installer will provide hints if something needed is not found.
