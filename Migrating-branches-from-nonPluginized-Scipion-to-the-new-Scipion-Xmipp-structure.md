@@ -45,7 +45,7 @@ chmod a+x xmipp
 
 Then we are ready to download, compile and install Xmipp in the system by
 ```
-./xmipp [all N]
+./xmipp all N=8 br=devel
 ```
 where N is the number of the processors. If `all N` is not specified 8 processors will be used.
 
