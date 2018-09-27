@@ -43,8 +43,9 @@ Change file to be executable.
 ```
 chmod a+x xmipp
 ```
+**Optional**: Using libraries from Scipion
 
-Xmipp needs to know where is Scipion, therefore you must have either `SCIPION_HOME` set in the environ or `<scipion-home>` in the `PATH`.
+If we want to use Scipion's own libraries, Xmipp needs to know where is Scipion. For this we need to have either `SCIPION_HOME` set in the environ or `<scipion-home>` in the `PATH`.** Skip this to use system's libraries.**
 
 ```
 export SCIPION_HOME=<scipion-home>
