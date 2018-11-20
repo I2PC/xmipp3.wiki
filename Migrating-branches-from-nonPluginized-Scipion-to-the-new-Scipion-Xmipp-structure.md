@@ -103,17 +103,25 @@ xmipp_reconstruct_significant [some-arguments]  # to run a program
 
 ### Xmipp plugin
 
-`<xmipp_bundle>/src/scipion-em-xmipp` contains the Xmipp plugin for Scipion and it is outside of Scipion directory. As we said at the beginning, the em-plugins are recognized by scipion as python modules. Therefore, Scipion needs to discover it in some way. At this point, there are two options:
-1.  Making a link from the plugin to the python's site-package in scipion
+`<xmipp_bundle>/src/scipion-em-xmipp` contains the Xmipp plugin for Scipion and it is outside of Scipion directory. As we said at the beginning, the em-plugins are recognized by scipion as python modules. Therefore, Scipion needs to discover it in some way. At this point, there are three options:
+1.  Installing the plugin at Scipion in the devel mode (**recomended**)
+    ```
+    cd <pluginized-scipion>
+    ./scipion installp -p <xmipp_bundle>/src/scipion-em-xmipp --devel --noBin
+    ```
+    This will create a egg.link in the site-packages to the plugin folder. Thus, you can continue developing in `<xmipp-bundle>/src/scipion-em-xmipp` and getting the updates inside Scipion.
+
+    The `--noBin` flag is to skip the binaries installation. Therefore, avoid this flag if you don't want to develop the Xmipp software (C++/Java). If you are a Xmipp developer see the next section to link Xmipp software to Scipion.
+
+2.  Making a link from the plugin to the python's site-package in scipion
     ```
     ln -s <xmipp_bundle>/src/scipion-em-xmipp/xmipp3 <pluginized-scipion>/software/lib/python2.7/site-packages/
     ```
 or
 
-2.  Adding the path where is the plugin to the PYTHONPATH environ variable. In order to have it in all the sessions, we add the following line to the user's `.bashrc`
+3.  Adding the path where is the plugin to the PYTHONPATH environ variable. In order to have it in all the sessions, we add the following line to the user's `~/.bashrc`
     ```
-    $gedit ~/.basrc
-    (append at file)  >>>  export PYTHONPATH=$PYTHONPATH:<xmipp_bundle>/src/scipion-em-xmipp
+    export PYTHONPATH=$PYTHONPATH:<xmipp_bundle>/src/scipion-em-xmipp
     ```
 
 Let's have a look inside the plugin
