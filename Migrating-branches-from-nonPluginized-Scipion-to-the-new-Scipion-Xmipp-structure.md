@@ -111,7 +111,7 @@ xmipp_reconstruct_significant [some-arguments]  # to run a program
     ```
     This will create a egg.link in the site-packages to the plugin folder. Thus, you can continue developing in `<xmipp-bundle>/src/scipion-em-xmipp` and getting the updates inside Scipion.
 
-    The `--noBin` flag is to skip the binaries installation. Therefore, avoid this flag if you don't want to develop the Xmipp software (C++/Java). If you are a Xmipp developer see the next section to link Xmipp software to Scipion.
+    The `--noBin` flag is to skip the binaries installation. Therefore, avoid this flag if you don't want to develop the Xmipp software (C++/Java). If you are a Xmipp developer see [the next section](https://github.com/I2PC/xmipp/wiki/Migrating-branches-from-nonPluginized-Scipion-to-the-new-Scipion-Xmipp-structure#xmipp-software) to link Xmipp software to Scipion.
 
 2.  Making a link from the plugin to the python's site-package in scipion
     ```
