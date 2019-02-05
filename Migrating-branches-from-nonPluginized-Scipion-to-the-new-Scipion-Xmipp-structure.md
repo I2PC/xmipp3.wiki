@@ -35,7 +35,7 @@ cd [where-you-want-to-install-xmipp-usually-home]
 mkdir <xmipp_bundle>
 cd <xmipp_bundle>
 ```
-In order to get all the repositories automatically, we can copy the main xmipp script from [here](https://raw.githubusercontent.com/I2PC/xmipp/master/xmipp) to a new file called xmipp
+In order to get all the repositories automatically, we can copy the main xmipp script from [here](https://raw.githubusercontent.com/I2PC/xmipp/devel/xmipp) to a new file called xmipp
 ```
 wget https://raw.githubusercontent.com/I2PC/xmipp/devel/xmipp -O xmipp
 ```
