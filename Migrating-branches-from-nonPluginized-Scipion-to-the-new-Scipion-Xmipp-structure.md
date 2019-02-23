@@ -161,7 +161,7 @@ Scipion needs to find where the XMIPP software is installed, thus we have two op
     ```
     ln -s <xmipp_bundle>/build <pluginized_scipion>/software/em/xmipp
     ```
-    **Notice that the final directory of the link has to coincide to the XMIPP_HOME variable in `~/.config/scipion/scipion.conf**`
+    **Notice that the final directory of the link has to coincide to the XMIPP_HOME variable in `~/.config/scipion/scipion.conf`**
 
 or
 
