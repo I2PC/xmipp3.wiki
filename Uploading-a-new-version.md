@@ -1,7 +1,7 @@
-Let's assume that we want to make a new Xmipp version from the 'devel' branch.
+Let's assume that we want to make a new Xmipp version from the 'devel' branch with a version name **X.YY.ZZ** where **X=3** (to keep the main version number to be able to sort the version as usual. Also to keep the name *xmipp3*), **YY=Year** of the release, **ZZ=Month** of release. Also, we name the version following the [*** series](https://doodle.com/poll/3w47ufd9b9wpuaby?utm_campaign=poll_added_participant_admin&utm_medium=email&utm_source=poll_transactional&utm_content=gotopoll-cta#table)... 
 
 ### Make a testing branch
-Create a branch where freeze the code and fix some minor bug before to upgrade the version. The usual name for that branch is 'release-X.YY.ZZ' where X.YY.ZZ is the version number (X=3 for xmipp3, YY=Year, ZZ=Month)
+Create a branch where freeze the code and fix some minor bug before to upgrade the version. The usual name for that branch is 'release-X.YY.ZZ'.
 
 ### Set the version to the code
 There are three types of version tags. One is the plugin version (in sync with pypi), other is the software version (related with the name of the tgz hosted in the Scipion web) and, finally, the third is the linking from the plugin to the software.
