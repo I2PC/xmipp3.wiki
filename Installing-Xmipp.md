@@ -33,11 +33,13 @@ OpenSUSE Leap 15 don't supports CUDA-8.0 nor gcc-5. This is a drawback for the G
         make -j4    # substitute 4 for the number of processors to use
         sudo make install
         ```
-        Make sure that the recently installed gcc/g++ is in `/usr/local/bin` and edit the `xmipp.conf` in such a way to be
+        Make sure that the recently installed gcc/g++ is in `/usr/local/bin/g++-5` and edit the `xmipp.conf` in such a way to be
         ```
-        NVCC_CXXFLAGS=--x cu -D_FORCE_INLINES -Xcompiler -fPIC -Wno-deprecated-gpu-targets --ccbin /usr/local/bin/g++ -std=c++11
+        NVCC_CXXFLAGS=--x cu -D_FORCE_INLINES -Xcompiler -fPIC -Wno-deprecated-gpu-targets --ccbin /usr/local/bin/g++-5 -std=c++11
         ```
-        
+
+        We have found some issues when installing gcc-5 in openSUSE15. See below some hints:
+
         > Bug fixed related to [md-unwind-support.h](https://stackoverflow.com/questions/46999900/how-to-compile-gcc-6-4-0-with-gcc-7-2-in-archlinux) file.
         
         > Bug fixed related to [sanitizer_stoptheworld_linux_libcdep.cc](https://reviews.llvm.org/D35246) file.
