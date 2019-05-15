@@ -1,11 +1,15 @@
-### Ubuntu 16.04
+## From precompiled Bundles
 
+### - xmippBin_Debian-3.xx.xx.tgz bundle
+The **xmippBin_Debian-3.xx.xx** package is checked on Ubuntu16, Ubuntu18, OpenSUSE42.3, ***.
 
-### Ubuntu 18.04
+This package is compiled with the default configuration of Ubuntu-16.04 and being added the dependencies pointed out [by Scipion](https://scipion-em.github.io/docs/release-2.0.0/docs/scipion-modes/install-from-sources). Additionally, the CUDA code is compiled with the Nvidia **CUDA-8.0** toolkit.
 
-
-### OpenSUSE Leap 42.3
-
+Moreover, OpenCV code is compiled using the OpenCV library provided by Scipion. If you are experimenting troubles related with OpenCV, you can try to install the OpenCV trough Scipion by
+```
+scipion install opencv -j 4
+```
+where -j 4 means using 4 processors, adjust this to your system to save time (it takes a while).
 
 ### OpenSUSE Leap 15
 OpenSUSE Leap 15 don't supports CUDA-8.0 nor gcc-5. This is a drawback for the GPU code compilation. At this point, we have two options:
