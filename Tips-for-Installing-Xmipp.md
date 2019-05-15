@@ -11,6 +11,10 @@ scipion install opencv -j 4
 ```
 where -j 4 means using 4 processors, adjust this to your system to save time (it takes a while).
 
+
+## From Xmipp Sources
+
+
 ### OpenSUSE Leap 15
 OpenSUSE Leap 15 don't supports CUDA-8.0 nor gcc-5. This is a drawback for the GPU code compilation. At this point, we have two options:
  
