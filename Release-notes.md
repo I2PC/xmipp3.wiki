@@ -28,7 +28,7 @@
 
 - New features:
   - Highres can now take a global alignment performed by any other method
-  - A short presentation with some of the new algorithms can be seen [**here**](drive.google.com/file/d/1r3RnOw8pkp-BH5KvCxvAdoe-HUPtCddo/view?usp=sharing).
+  - A short presentation with some of the new algorithms can be seen [here](https://drive.google.com/file/d/1r3RnOw8pkp-BH5KvCxvAdoe-HUPtCddo/view?usp=sharing).
 
 - New code structure:
 
