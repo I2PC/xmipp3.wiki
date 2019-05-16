@@ -3,7 +3,7 @@
 ### - xmippBin_Debian-3.19.xx.tgz bundle
 The **xmippBin_Debian-3.19.xx** package is checked on Ubuntu16, Ubuntu18, OpenSUSE42.3*, ***.
 
-> (*) We have observed that **libjbig.so.0** is not found in **OpenSUSE42.3**. However, OpenSUSE42.3 contains libjbig.so.2 and it is also valid. Therefore, please copy one to the other by `sudo cp /usr/lib64/libjbig.so.2 /usr/lib64/libjbig.so.0`.
+> (*) We have observed that **libjbig.so.0** is not found in **OpenSUSE42.3**. However, OpenSUSE42.3 contains libjbig.so.2 and it is also valid. Therefore, please link one to the other by `sudo ln -s /usr/lib64/libjbig.so.2 /usr/lib64/libjbig.so.0`.
 
 This package is compiled with the default configuration of Ubuntu-16.04 and being added the dependencies pointed out [by Scipion](https://scipion-em.github.io/docs/release-2.0.0/docs/scipion-modes/install-from-sources). Additionally, the CUDA code is compiled with the Nvidia **CUDA-8.0** toolkit.
 
