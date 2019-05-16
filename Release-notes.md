@@ -31,9 +31,9 @@
 
 - New code structure:
 
-This release is the first one after a big re-factorization of the code in several repositories. The previous version was inside the [Scipion's repository](www.github.com/i2pc/scipion). However, now we have split the code in 4 Xmipp repositories:
+This release is the first one after a big re-factorization of the code in several repositories. The previous Xmipp version was inside the [Scipion's repository](www.github.com/i2pc/scipion). However, we have now splited the code in 4 Xmipp repositories:
 
- - [**Xmipp Core**](www.github.com/i2pc/xmippCore): This repository contains the most basic software for cryo-EM (coded in C++), such us multidimensianl matrice, image definition, Fast Fourier Transform, metadata management, symmetries groups, xmipp programs...
+ - [**Xmipp Core**](www.github.com/i2pc/xmippCore): This repository contains the most basic software for cryo-EM (coded in C++), such us multidimensional matrices, image definition, Fast Fourier Transform, metadata management, symmetry groups, Xmipp programs...
  - [**Xmipp Software**](www.github.com/i2pc/xmipp): This repository contains image processing methods for cryo-EM, data management... (mostly coded in C++)
  - [**Xmipp Viz**](www.github.com/i2pc/xmippViz): This repository contains visualizations programs for cryo-EM data, such us Movies, Micrographs, Particles, Coordinates, stack of images... (coded in java).
  - [**Xmipp plugin**](www.github.com/i2pc/scipion-em-xmipp): This is the plugin to be installed in Scipion.
