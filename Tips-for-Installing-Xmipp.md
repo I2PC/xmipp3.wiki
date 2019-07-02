@@ -16,6 +16,9 @@ where -j 4 means using 4 processors, adjust this to your system to save time (it
 
 ## From Xmipp Sources
 
+### Performance optimization
+We use `-mtune=native` and `-march=native` compilation flags to optimize performance for the machine which compiles the code. If you need to get transferable binaries (in e.g. cluster environment), please remove these flags from the config file.
+
 
 ### OpenSUSE Leap 15
 OpenSUSE Leap 15 don't supports CUDA-8.0 nor gcc-5. This is a drawback for the GPU code compilation. At this point, we have two options:
