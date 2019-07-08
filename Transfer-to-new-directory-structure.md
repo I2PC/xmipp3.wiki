@@ -6,7 +6,7 @@ We want to simplify the installation and allow external tools to analyze our cod
 
 ### What does it mean for me as a user?
 We recommend you to remove the current installation and replace it with a new version:
-* In Scipion: remove Xmipp plugin and add it again
+* In Scipion: Nothing to do. Just update the plugin version and the binaries when available.
 * In Standalone: remove entire Xmipp folder, clone the repository again and run `xmipp` script in the root
 
 
