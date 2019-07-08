@@ -1,0 +1,25 @@
+## New directory structure
+With the pull request [169](https://github.com/I2PC/xmipp/pull/169), we have changed the directory structure of the Xmipp repository.
+
+### Why?
+We want to simplify the installation and allow external tools to analyze our code
+
+### What does it mean for me as a user?
+We recommend you to remove the current installation and replace it with a new version:
+* In Scipion: remove Xmipp plugin and add it again
+* In Standalone: remove entire Xmipp folder, clone the repository again and run `xmipp` script in the root
+
+
+### What does it mean for me as a developer?
+In case you have an existing branch (with old directory structure), you might experience merge conflict while creating a PR to the new directory structure. First, try if this affects you:
+
+1. `git checkout devel`
+1. `git pull`
+1. `git checkout -` # change to your original branch
+1. `git merge`
+
+If you don't get any merge conflict, then you are good to go. Otherwise:
+* try to resolve the merge conflict using `mergetool` of your choice (e.g. KDiff3).
+* try to create a patch with your changes, and manually change the file paths, as described [here](https://stackoverflow.com/a/3493881/5484355) 
+
+If none of this works, please contact us at `i2pc@cnb.csic.es`
