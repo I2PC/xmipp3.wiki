@@ -11,13 +11,18 @@ We recommend you to remove the current installation and replace it with a new ve
 
 
 ### What does it mean for me as a developer?
-To avoid possible issues, we recommend you to remove entire Xmipp folder, clone the repository again and run `xmipp` script in the root.
+To avoid possible issues, we recommend you to move entire Xmipp folder to a backup directory, clone the repository again and run `xmipp` script in the root.
+```
+cd
+mv xmipp-bundle xmipp-bundle-BKUP
+git clone https://github.com/I2PC/xmipp xmipp-bundle
+```
 
 In case you have an existing branch (with old directory structure), you might experience merge conflict while creating a PR to the new directory structure. First, try if this affects you:
 
 1. `git checkout devel`
 1. `git pull`
-1. `git checkout -` # change to your original branch
+1. `git checkout myDevelBranch`  # change to your original branch
 1. `git merge`
 
 If you don't get any merge conflict, then you are good to go. Otherwise:
