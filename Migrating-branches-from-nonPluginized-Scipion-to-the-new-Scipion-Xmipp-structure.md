@@ -57,9 +57,12 @@ Then we are ready to download, compile and install Xmipp in the system by
 ```
 where N is the number of the processors. If `all N` is not specified 8 processors will be used.
 
+**Note**: If some program (like `nvcc`) is not visible from your terminal (`which nvcc` returns nothing), but it is visible by Scipion (`$SCIPION_HOME/scipion run which nvcc` returns the nvcc path). Then, you can use Scipion as wrapper to install Xmipp:
+```
+$SCIPION_HOME/scipion run ./xmipp all N=8 br=devel
+```
 
-
-The new version of Xmipp takes the common libraries (scons, fftw3, openmpi, hdf5, opencv...) from the system. Thus, they need to be installed and declared in the PATH.
+The new version of Xmipp takes the common libraries (scons, fftw3, openmpi, hdf5, opencv...) from the system. Thus, they need to be installed and declared in the PATH (see [dependencies](https://scipion-em.github.io/docs/docs/scipion-modes/dependencies)).
 The installer will provide hints if something needed is not found.
 
 After a while, it should be installed. Therefore, the installer have created the **_src_** and **_build_** directories as follow 
