@@ -11,6 +11,8 @@ We recommend you to remove the current installation and replace it with a new ve
 
 
 ### What does it mean for me as a developer?
+To avoid possible issues, we recommend you to remove entire Xmipp folder, clone the repository again and run `xmipp` script in the root.
+
 In case you have an existing branch (with old directory structure), you might experience merge conflict while creating a PR to the new directory structure. First, try if this affects you:
 
 1. `git checkout devel`
