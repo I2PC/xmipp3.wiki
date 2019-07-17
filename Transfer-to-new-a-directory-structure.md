@@ -2,7 +2,9 @@
 With the pull request [169](https://github.com/I2PC/xmipp/pull/169), we have changed the directory structure of the Xmipp repository.
 
 ### Why?
-We want to simplify the installation and allow external tools to analyze our code
+We want to simplify the installation and allow external tools to analyze our code.
+
+It will also allow you to use `git` directly from the root directory.
 
 ### What does it mean for me as a user?
 We recommend you to remove the current installation and replace it with a new version:
