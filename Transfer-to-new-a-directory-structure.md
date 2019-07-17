@@ -14,21 +14,14 @@ We recommend you to remove the current installation and replace it with a new ve
 To avoid possible issues, we recommend you to move entire Xmipp folder to a backup directory, clone the repository again and run `xmipp` script in the root.
 ```
 cd
-mv xmipp-bundle xmipp-bundle-BKUP
+mv xmipp-bundle xmipp-bundle-BCKP
 git clone https://github.com/I2PC/xmipp xmipp-bundle
 ```
 
-In case you have an existing branch (with old directory structure), you might experience merge conflict while creating a PR to the new directory structure. First, try if this affects you:
+In case you have an existing branch (with old directory structure), you might experience merge conflict while creating a PR to the new directory structure. 
 
-1. `git checkout devel`
-1. `git pull`
-1. `git checkout myDevelBranch`  # change to your original branch
-1. `git merge`
+We recommend you to create a patch, manually alter the paths to the files (with accordance to the new repository layout), and apply the patch in the new repository, as described [here](https://stackoverflow.com/a/3493881/5484355) 
 
-If you don't get any merge conflict, then you are good to go. Otherwise:
-* try to resolve the merge conflict using `mergetool` of your choice (e.g. KDiff3).
-* try to create a patch with your changes, and manually change the file paths, as described [here](https://stackoverflow.com/a/3493881/5484355) 
-
-Make sure that any deleted / newly created file is in the proper location. If you do merge, git will not automatically move your new files to the proper location, but the files will be staged anyway. This can lead to the wrong impression that they have been put into a correct location. 
+Make sure that any deleted / newly created file is in the proper location. 
 
 If none of this works, please contact us at `i2pc@cnb.csic.es`
