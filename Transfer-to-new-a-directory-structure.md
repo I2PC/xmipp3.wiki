@@ -6,6 +6,45 @@ We want to simplify the installation and allow external tools to analyze our cod
 
 It will also allow you to use `git` directly from the root directory.
 
+
+### What has changed?
+We moved majority of the repository files from the root directory to the _src/xmipp_ directory.
+Commit [543c48a](https://github.com/I2PC/xmipp/tree/543c48a726c827bae1a2366323ef980a172a7b67) shows the repository with the original layout:  
+<pre>
+.  
+├── applications/  
+├── bindings/  
+├── CHANGELOG.md  
+├── external/    
+├── install/   
+├── libraries/  
+├── LICENSE  
+├── README.md  
+├── resources/  
+├── SConscript  
+├── SConstruct  
+├── scripts/  
+├── sonar-project.properties  
+├── tar.py  
+├── tests/  
+└── xmipp  
+</pre>
+**Layout after the change:**
+<pre>
+.  
+├── CHANGELOG.md  
+├── LICENSE  
+├── README.md  
+├── scripts/  
+├── sonar-project.properties  
+├── src/  
+│   └── xmipp/
+│       ├── applications/  
+│       ├── ...   
+│       └── tests/  
+└── xmipp
+</pre>
+
 ### What does it mean for me as a user?
 We recommend you to remove the current installation and replace it with a new version:
 * In Scipion: Nothing to do. Just update the plugin version and the binaries when available.
