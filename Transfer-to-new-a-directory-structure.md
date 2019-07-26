@@ -63,6 +63,36 @@ In case you have an existing branch (with old directory structure), you might ex
 
 We recommend you to create a patch, manually alter the paths to the files (with accordance to the new repository layout), and apply the patch in the new repository, as described [here](https://stackoverflow.com/a/3493881/5484355) 
 
-Make sure that any deleted / newly created file is in the proper location. 
+```
+git clone -b devel https://github.com/I2PC/xmipp.git new_repo
+cd new_repo
+git checkout your_old_branch
+git diff devel...your_old_branch > patch.txt
+```
+Now, in the patch.txt you will have a git diff with only your changes. 
+Open the file with the text editor of your preference. Each patch starts with a header like this:
+```
+diff --git a/applications/programs/my_new_program/my_new_program.cpp b/applications/programs/my_new_program/my_new_program.cpp
+new file mode 100644
+index 0000000..8fcef13
+--- /dev/null
++++ b/applications/programs/my_new_program/my_new_program.cpp
+```
+Change the file name where appropriate (the file names starts with _a/_ and _b/_):
+```
+diff --git a_/applications/programs/my_new_program/my_program.cpp_ b_/applications/programs/my_new_program/my_program.cpp_
+->
+diff --git a/src/xmipp/applications/programs/my_new_program/my_program.cpp b/src/xmipp/applications/programs/my_new_program/my_program.cpp
+
+(replace all 'a/path_to_file' and 'b/path_to_file' with 'a/src/xmipp/path_to_file' and 'b/src/xmipp/path_to_file')
+```
+Save the patch, and apply it to new repo layout:
+```
+git checkout devel
+git pull
+git checkout -b your_new_branch_with_new_layout
+git apply patch.txt
+```
+Make sure that any deleted / newly created file is in the proper location before committing.
 
 If none of this works, please contact us at `i2pc@cnb.csic.es`
