@@ -28,7 +28,7 @@ where N is the number of the processors.
 After a while, Scipion should be installed. You can lunch it by `./scipion` but with a very limited features since no plugin is installed yet.
 
 ## Xmipp Installation
-See [how to install Xmipp for developers](https://github.com/I2PC/xmipp/wiki/Xmipp-bundle-installtion).
+See [how to install Xmipp for developers](https://github.com/i2pc/xmipp#getting-started).
 
 # Code migration
 
