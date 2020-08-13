@@ -2,7 +2,7 @@ The main command `./xmipp` will try to make the properly configuration according
 
 > If your Xmipp is intended to run under **Scipion**, you should run `scipion3 run` as a wrapper (i.e. `scipion3 run ./xmipp` or `scipion3 run ./xmipp config`)
 
-The Xmipp configuration is to set mainly six items: [C++ compiler](#c-configuration), [MPI](#mpi-configuration), [Java](#java-configuration), [Cuda](#cuda-configuration) (optional but recommended), [Matlab](#matlab-configuration) (optional), [OpenCV](#opencv-configuration) (optional, not recommended).
+The Xmipp configuration is to set mainly six compiling blocks: [C++](#c-configuration), [MPI](#mpi-configuration), [Java](#java-configuration), [Cuda](#cuda-configuration) (optional but recommended), [Matlab](#matlab-configuration) (optional), [OpenCV](#opencv-configuration) (optional, not recommended).
 
 The idea is always the same, Xmipp will try to find compilers in the PATH (similar to the `which` command) and from them taking their libraries and headers. If some compiler is not found in the PATH, Xmipp will look for the default installing paths on the majority of the Linux distros. You can bypass this automatic searching by means of manually setting the environment variables described in the sections below.
 
@@ -60,8 +60,15 @@ Find below a list of tuneable variables regarding to the MPI compilation. Keep i
 
 ### Java configuration
 
+Xmipp ensures that `java` command is visible and take its location in order to get the `jar` and `javac` compilers. If `java` is not present in the PATH, Xmipp look for it at `/usr/lib/jvm/java-*/bin`. If still not found and a specific conda environ is present, **Xmipp will try to install `openjdk` under that conda-environ by using conda.
 
+Find below a list of tuneable variables regarding to the Java compilation. Keep in mind that they are automatically set by `./xmipp config`. However, you can bypass this automatic setting by exporting them (e.g. `export JAVA_HOME=/my/own/java`) prior to launch the command or, even, you can update the resulting `xmipp.conf` file once created.
 
+· **JAVA_HOME**: Path where java is loacated. `dirname $(dirname $(realpath $(which java)))` by default (`jre` is pull out if present).\
+· **JAVA_BINDIR**: Path where `jar` and `javac` are located. `%(JAVA_HOME)s/bin` by default. \
+· **JAVAC**: JavaC compiler. `%(JAVA_BIN)s/javac` by default. \
+· **JAR**: Jar compiler. `%(JAVA_BIN)s/jar` by default. \
+· **JNI_CPPPATH**: Include paths during the Java compilation. `%(JAVA_HOME)s/include:%(JAVA_HOME)s/include/linux` by default.
 
 
 ### Cuda configuration
@@ -79,5 +86,5 @@ Find below a list of tuneable variables regarding to the MPI compilation. Keep i
 
 ,,'NVCC','CXX_CUDA','NVCC_CXXFLAGS','NVCC_LINKFLAGS',
               'MATLAB_DIR','CUDA','DEBUG','MATLAB','OPENCV','OPENCVSUPPORTSCUDA','OPENCV3',
-              'JAVA_HOME','JAVA_BINDIR','JAVAC','JAR','JNI_CPPPATH', 'USE_DL', 'VERIFIED',
+              'USE_DL', 'VERIFIED',
               'CONFIG_VERSION',
