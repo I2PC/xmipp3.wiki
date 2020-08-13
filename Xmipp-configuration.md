@@ -2,7 +2,7 @@ The main command `./xmipp` will try to make the properly configuration according
 
 > If your Xmipp is intended to run under **Scipion**, you should run `scipion3 run` as a wrapper (i.e. `scipion3 run ./xmipp` or `scipion3 run ./xmipp config`)
 
-The Xmipp configuration is to set mainly five items: [C++ compiler](#c-configuration), [MPI](#mpi-configuration), [Java](#java-configuration), [Cuda](#cuda-configuration) (optional but recommended), [Matlab](#matlab-configuration) (optional).
+The Xmipp configuration is to set mainly six items: [C++ compiler](#c-configuration), [MPI](#mpi-configuration), [Java](#java-configuration), [Cuda](#cuda-configuration) (optional but recommended), [Matlab](#matlab-configuration) (optional), [OpenCV](#opencv-configuration) (optional, not recommended).
 
 The idea is always the same, Xmipp will try to find compilers in the PATH (similar to the `which` command) and from them taking their libraries and headers. If some compiler is not found in the PATH, Xmipp will look for the default installing paths on the majority of the Linux distros. You can bypass this automatic searching by means of manually setting the environment variables described in the sections below.
 
@@ -41,6 +41,20 @@ Find below a list of tuneable variables regarding to the C and C++ compilation. 
 
 ### MPI configuration
 
+The default MPI compiler for C is `mpicc` while `mpicxx` is for C++ code and C++ library links. Then Xmipp will ensure that they are visible prior to assign them to the configuration. You can set any other compilers by setting the `MPI_CC`, `MPI_CXX` and `MPI_LINKERFORPROGRAMS` variables.
+
+Additionally, `mpirun` is the default program to run mpi programs. If not found, `mpiexec` becomes an option. Then Xmipp will ensure that they are visible prior to assign them to the configuration. You can set any other mpi executor by setting the `MPI_RUN` variable.
+
+If `mpicc`, `mpicxx` or `mpirun` are not found, Xmipp look for them in the Linux default paths: `/usr/lib/openmpi/bin` or `/usr/lib64/openmpi/bin`.
+
+Find below a list of tuneable variables regarding to the MPI compilation. Keep in mind that they are automatically set by `./xmipp config`. However, you can bypass this automatic setting by exporting them (e.g. `export MPI_CXX=mpi2-intel`) prior to launch the command or, even, you can update the resulting `xmipp.conf` file once created.
+
+· **MPI_RUN**: Executor to run MPI programs. `mpirun` by default. \
+· **MPI_CC**: MPI compiler for C code. `mpicc` by default. \
+· **MPI_CXX**: MPI compiler for C++ code. `mpicxx` by default. \
+· **MPI_CXXFLAGS**: Flags to add during the MPI compilation. Empty by default. \
+· **MPI_LINKERFORPROGRAMS**: MPI compiler to link C++ libraries. `mpicxx` by default. \
+· **MPI_LINKFLAGS**: Flags to add during the MPI linking. Empty by default.
 
 
 
@@ -61,8 +75,9 @@ Find below a list of tuneable variables regarding to the C and C++ compilation. 
 
 
 
-,'MPI_CC','MPI_CXX','MPI_RUN','MPI_LINKERFORPROGRAMS','MPI_CXXFLAGS',
-              'MPI_LINKFLAGS','NVCC','CXX_CUDA','NVCC_CXXFLAGS','NVCC_LINKFLAGS',
+### OpenCV configuration
+
+,,'NVCC','CXX_CUDA','NVCC_CXXFLAGS','NVCC_LINKFLAGS',
               'MATLAB_DIR','CUDA','DEBUG','MATLAB','OPENCV','OPENCVSUPPORTSCUDA','OPENCV3',
               'JAVA_HOME','JAVA_BINDIR','JAVAC','JAR','JNI_CPPPATH', 'USE_DL', 'VERIFIED',
-              'CONFIG_VERSION', 'PYTHON_LIB'
+              'CONFIG_VERSION',
