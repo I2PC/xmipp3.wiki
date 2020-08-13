@@ -9,7 +9,7 @@ The idea is always the same, Xmipp will try to find compilers in the PATH (simil
 > If your Xmipp is intended to run under **Scipion**, you can add that environment variables in the `scipion3/config/scipion.conf`.
 
 
-### C++ configuration
+# C++ configuration
 
 The default C compiler is `gcc` while `g++` compiler is for C++ code and C++ library links. Then Xmipp will ensure that they are visible prior to assign them to the configuration. You can set any other compilers by setting the `CC`, `CXX` and `LINKERFORPROGRAMS` variables.
 
@@ -39,7 +39,7 @@ Find below a list of tuneable variables regarding to the C and C++ compilation. 
   Moreover, if `fftw3` or `tiff` libraries are not found and a specific conda environ is present, **Xmipp will try to install them** under that conda-environ by using conda.
 
 
-### MPI configuration
+# MPI configuration
 
 The default MPI compiler for C is `mpicc` while `mpicxx` is for C++ code and C++ library links. Then Xmipp will ensure that they are visible prior to assign them to the configuration. You can set any other compilers by setting the `MPI_CC`, `MPI_CXX` and `MPI_LINKERFORPROGRAMS` variables.
 
@@ -58,7 +58,7 @@ Find below a list of tuneable variables regarding to the MPI compilation. Keep i
 
 
 
-### Java configuration
+# Java configuration
 
 Xmipp ensures that `java` command is visible and take its location in order to get the `jar` and `javac` compilers. If `java` is not present in the PATH, Xmipp look for it at `/usr/lib/jvm/java-*/bin`. If still not found and a specific conda environ is present, **Xmipp will try to install `openjdk` under that conda-environ by using conda.
 
@@ -71,20 +71,31 @@ Find below a list of tuneable variables regarding to the Java compilation. Keep 
 · **JNI_CPPPATH**: Include paths during the Java compilation. `%(JAVA_HOME)s/include:%(JAVA_HOME)s/include/linux` by default.
 
 
-### Cuda configuration
+# Cuda configuration
+
+· **CUDA**: \
+· **NVCC**: \
+· **CXX_CUDA**: \
+· **NVCC_CXXFLAGS**: \
+· **NVCC_LINKFLAGS**:
 
 
 
+# Matlab configuration
+
+· **MATLAB**: \
+· **MATLAB_DIR**: 
 
 
-### Matlab configuration
+# OpenCV configuration
+
+· **OPENCV**: \
+· **OPENCVSUPPORTSCUDA**: \
+· **OPENCV3**: 
 
 
-
-
-### OpenCV configuration
-
-,,'NVCC','CXX_CUDA','NVCC_CXXFLAGS','NVCC_LINKFLAGS',
-              'MATLAB_DIR','CUDA','DEBUG','MATLAB','OPENCV','OPENCVSUPPORTSCUDA','OPENCV3',
+# Others
+,,
+              '',,'DEBUG','','','','',
               'USE_DL', 'VERIFIED',
               'CONFIG_VERSION',
