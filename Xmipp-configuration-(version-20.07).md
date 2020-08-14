@@ -72,15 +72,38 @@ Find below a list of tuneable variables regarding to the Java compilation. Keep 
 
 ## Cuda configuration
 
-Cuda compilation is optional in Xmipp, but strongly recommended. Xmipp will find the `nvcc` compiler in the PATH and will take its corresponding cuda toolkit. If no `nvcc` is found in the PATH, Xmipp look for it in the default Linux locations: `/usr/local/cuda*/bin`. In addition, you can add a target path by `export CUDA_BIN=/my/own/cuda/bin` or even `export XMIPP_CUDA_BIN=/my/own/cuda/bin`.
+Cuda compilation is optional in Xmipp, but strongly recommended. Xmipp will find the `nvcc` compiler in the PATH and will take its corresponding cuda toolkit. If no `nvcc` is found in the PATH, Xmipp look for it in the default Linux locations: `/usr/local/cuda*/bin`. In addition, following the Scipion syntax, you can manually set a certain path where to find the `nvcc` by `export CUDA_BIN=/my/own/cuda/bin` or even `export XMIPP_CUDA_BIN=/my/own/cuda/bin` (or include it in the `scipion3/config/scipion.conf` if you are under Scipion structure).
 
-· **CUDA**:  \
-· **NVCC**: \
-· **CXX_CUDA**: \
-· **NVCC_CXXFLAGS**: \
-· **NVCC_LINKFLAGS**:
+Check below the preference list looking for a `nvcc` compiler:
 
+1. in `XMIPP_CUDA_BIN`.
+1. in `CUDA_BIN`
+1. in `PATH`
+1. in `/usr/local/cuda/bin`
+1. in `/usr/local/cuda*/bin` (in this case, the order will be defined by the OS)
 
+At the end, Xmipp will take as `CUDA_HOME` the directory (resolving any eventual linking) of the `nvcc` found. If it is found using assumption 4. or 5., Xmipp asks users if they agree (use `noAsk` option in the command launching for an unattended behavior).
+
+Find below a list of tuneable variables regarding to the CUDA compilation. Keep in mind that they are automatically set by `./xmipp config` according to that described above. However, you can bypass this automatic setting by exporting them (e.g. `export NVCC=/my/own/cuda/bin/nvcc`) prior to launch the command or, even, you can update the resulting `xmipp.conf` file once created.
+
+· **CUDA**: Main flag to enable/disable CUDA compilation, set to `True`/`False` accordingly. By default is set to `True` if a `nvcc` is found. \
+· **NVCC**: Path to the Cuda compiler (it can be just the command if it is in the PATH). `nvcc` (or the real path to it) by default. \
+· **CXX_CUDA**: C++ compiler to compile Cuda code. Notice that Cuda-8.0 is incompatible with `g++>5`, then this can be set to `g++-5` whereas the main C++ compiler still `g++-8`. By default is the same `g++`, if compatible. \
+· **NVCC_CXXFLAGS**: Cuda compilation flags. `--x cu -D_FORCE_INLINES -Xcompiler -fPIC -ccbin %(CXX_CUDA)s -std=c++11 --expt-extended-lambda -gencode=arch=compute_30,code=compute_30 -gencode=arch=compute_35,code=compute_35 -gencode=arch=compute_50,code=compute_50 -gencode=arch=compute_60,code=compute_60 -gencode=arch=compute_61,code=compute_61` by default. \
+· **NVCC_LINKFLAGS**: Cuda linking flags. `-L/usr/local/cuda-X.Y/targets/x86_64-linux/lib -L/usr/local/cuda-X.Y/targets/x86_64-linux/lib/stubs` by default.
+
+Notice that `NVCC_LINKFLAGS` contain the libraries according to the `nvcc` found (in the default example there is `cuda-X.Y` indicating a certain cuda version). That libraries are set by looking for the `libcudart.so` lib in following preference list:
+
+1. in `$CUDA_HOME/lib`
+1. in `$CUDA_HOME/lib64`
+1. in `$CUDA_HOME/targets/x86_64-linux/lib`
+1. in `$CUDA_HOME/lib/x86_64-linux-gnu`
+1. in `/usr/lib`
+1. in `/usr/lib64`
+1. in `/usr/targets/x86_64-linux/lib`
+1. in `/usr/lib/x86_64-linux-gnu`
+
+If it is found using assumptions from 5. to 8., Xmipp asks users if they agree (use `noAsk` option in the command launching for an unattended behavior).
 
 ## Matlab configuration
 
