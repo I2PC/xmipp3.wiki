@@ -109,8 +109,12 @@ If it is found using assumptions from 5. to 8., Xmipp asks users if they agree (
 
 ## Matlab configuration
 
-· **MATLAB**: \
-· **MATLAB_DIR**: 
+Some programs in Xmipp are coded in Matlab and needs to be compiled with. (TODO: list those programs)
+
+Find below a list of tuneable variables regarding to the Matlab compilation. Keep in mind that they are automatically set by `./xmipp config`. However, you can bypass this automatic setting by exporting them (e.g. `export MATLAB_DIR=/my/own/matlab`) prior to launch the command or, even, you can update the resulting `xmipp.conf` file once created.
+
+· **MATLAB**: Main flag to enable/disable Matlab compilation, set to `True`/`False` accordingly. By default is set to `True` if a `matlab` is found in the PATH. \ \
+· **MATLAB_DIR**: Matlab home directory where `bin/mex` is expected to compile Matlab code. `dirname $(dirname $(which matlab))` by default.
 
 
 ## OpenCV configuration
