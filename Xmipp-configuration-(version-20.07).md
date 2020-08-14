@@ -1,12 +1,14 @@
-The main command `./xmipp` will try to make the properly configuration according to your system generating a config file named `xmipp.conf`. Afterwards, XMIPP well be built. You can run `./xmipp config` to only set the configuration.
+The main command `./xmipp` will try to make the properly configuration according to your system, generating a config file named `xmipp.conf`. Afterwards, XMIPP well be built. You can run `./xmipp config` to only set the configuration.
 
 > If your Xmipp is intended to run under **Scipion**, you should run `scipion3 run` as a wrapper (i.e. `scipion3 run ./xmipp` or `scipion3 run ./xmipp config`)
 
-The Xmipp configuration is to set mainly six compiling blocks: [C++](#c-configuration), [MPI](#mpi-configuration), [Java](#java-configuration), [Cuda](#cuda-configuration) (optional but recommended), [Matlab](#matlab-configuration) (optional), [OpenCV](#opencv-configuration) (optional, not recommended).
+The Xmipp configuration sets mainly six compiling blocks: [C++](#c-configuration), [MPI](#mpi-configuration), [Java](#java-configuration), [Cuda](#cuda-configuration) (optional but recommended), [Matlab](#matlab-configuration) (optional), [OpenCV](#opencv-configuration) (optional, not recommended).
 
-The idea is always the same, Xmipp will try to find compilers in the PATH (similar to the `which` command) and from them taking their libraries and headers. If some compiler is not found in the PATH, Xmipp will look for the default installing paths on the majority of the Linux distros. You can bypass this automatic searching by means of manually setting the environment variables described in the sections below.
+The idea is always the same, Xmipp will try to find compilers in the PATH (similar to the `which` command) and will take the libraries and headers from them. If some compiler is not found in the PATH, Xmipp will look for the default installing paths on the majority of the Linux distros. You can bypass this automatic searching by means of manually setting the environment variables described in the sections below.
 
-> If your Xmipp is intended to run under **Scipion**, you can add that environment variables in the `scipion3/config/scipion.conf`.
+> If your Xmipp is intended to run under **Scipion**, you can add that environment variables in the `scipion3/config/scipion.conf` before launching `scipion3 installb xmippSrc`.
+
+> Note that `scipion3 installb xmippSrc` regenerates the `xmipp.conf`, then if you want to manually set the `xmipp.conf`, include `XMIPP_NOCONFIG=True` in `scipion3/config/scipion.conf` to skip the config regeneration.
 
 
 ## C++ configuration
@@ -29,13 +31,13 @@ Find below a list of tuneable variables regarding to the C and C++ compilation. 
 · **PYTHON_LIB**: Python library to make the python binding. Xmipp automatically discovers the current python (e.g. `python3.5m`). \
 · **PYTHONINCFLAGS**: Flags to add during the binding compilation. Usually to include the python header and the numpy header (e.g. `-I/usr/include/python3.5m -I/home/david/scipion3/.scipion3env/lib/python3.5/site-packages/numpy/core/include`)
 
-* **INCDIRFLAGS** and **LIBDIRFLAGS**
+* Note regarding **INCDIRFLAGS** and **LIBDIRFLAGS**
 
-  Xmipp adds the `include` and `lib` from the current environ (using the python function `sysconfig.get_path('data')`) in order to take 'system' headers and libs.
+  Xmipp adds the `include` and `lib` from the current environ (using the python function `sysconfig.get_path('data')`) in order to take system or environ headers and libs.
 
-  In addition, if `hdf5` is not found there, **Xmipp will look for it in `/usr/lib` and `/usr/include/hdf5/serial`**. If found it, the paths are append to the `INCDIRFLAGS` and `LIBDIRFLAGS`. If not and a specific conda environ is present, **Xmipp will try to install hdf5** under that conda-environ by using conda.
+  In addition, if `hdf5` is not found there, **Xmipp will look for it in `/usr/lib` and `/usr/include/hdf5/serial`**. If found it, the paths are appended to the `INCDIRFLAGS` and `LIBDIRFLAGS`. If not found and a specific conda environ is present, **Xmipp will try to install hdf5 through conda** under the current conda-environ.
 
-  Moreover, if `fftw3` or `tiff` libraries are not found and a specific conda environ is present, **Xmipp will try to install them** under that conda-environ by using conda.
+  Moreover, if `fftw3` or `tiff` libraries are not found and a specific conda environ is present, **Xmipp will try to install them through conda** under the current conda-environ..
 
 
 ## MPI configuration
@@ -80,7 +82,7 @@ Check below the preference list looking for a `nvcc` compiler:
 1. in `CUDA_BIN`
 1. in `PATH`
 1. in `/usr/local/cuda/bin`
-1. in `/usr/local/cuda*/bin` (in this case, the order will be defined by the OS)
+1. in `/usr/local/cuda*/bin` (in this case, the glob-expanding order will be defined by the OS)
 
 At the end, Xmipp will take as `CUDA_HOME` the directory (resolving any eventual linking) of the `nvcc` found. If it is found using assumption 4. or 5., Xmipp asks users if they agree (use `noAsk` option in the command launching for an unattended behavior).
 
