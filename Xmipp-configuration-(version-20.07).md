@@ -125,7 +125,7 @@ Find below a list of tuneable variables regarding to the OpenCV compilation. Kee
 
 
 · **OPENCV**: Main flag to enable/disable OpenCV compilation, set to `True`/`False` accordingly. By default, it is set to `True` if a basic code including the `opencv2/core/core.hpp` header compiles. \
-· **OPENCV3**: Flag to indicate if openCV-v3 is present, set to `True`/`False` accordingly. By default, it is set to `True` if a basic code including the `cudaoptflow.hpp` header compiles (if OpenCV-v3 is used, the `cuda.hpp` is used to check it). \
+· **OPENCV3**: Flag to indicate if openCV-v3 is present, set to `True`/`False` accordingly. By default, it is set to `True` if the `CV_MAJOR_VERSION >= 3` in the `opencv2/core/version.hpp`.  \
 · **OPENCVSUPPORTSCUDA**: Flag to enable/disable OpenCV compilation against CUDA, set to `True`/`False` accordingly. By default, it is set to `True` if a basic code including the `cudaoptflow.hpp` header compiles (if OpenCV-v3 is used, the `cuda.hpp` is used to check it).
 
 ## Others
