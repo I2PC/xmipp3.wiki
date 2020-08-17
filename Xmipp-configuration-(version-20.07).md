@@ -132,7 +132,7 @@ Find below a list of tuneable variables regarding to the OpenCV compilation. Kee
 
 ## Others
 
-· **`VERIFIED`**: \
-· **`CONFIG_VERSION`**: \
-· **`USE_DL`**:  \
-· **`DEBUG`**:
+· **`VERIFIED`**: Firstly set to `False` and `./xmipp check_config` swap it to `True` if checks passes. \
+· **`CONFIG_VERSION`**: Config generator (`xmipp` script) hash version. An error is raised if trying to compile Xmipp with a different hash that the current in the github repository. \
+· **`USE_DL`**: Flag to download deep learning models during the compilation process. `False` by default. \
+· **`DEBUG`**: Flag to compile the code under the debug mode. `False` by default.
