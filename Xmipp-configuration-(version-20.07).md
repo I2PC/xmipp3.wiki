@@ -61,7 +61,7 @@ Find below a list of tuneable variables regarding to the MPI compilation. Keep i
 
 ## Java configuration
 
-Xmipp ensures that `javac` command is visible and takes its location in order to get the `jar` and `java` programs. If `javac` is not present in the PATH, Xmipp look for it at `/usr/lib/jvm/java-*/bin`. If still not found and a specific conda environ is present, **Xmipp will try to install `openjdk` under that conda-environ by using conda.
+Xmipp ensures that `javac` command is visible and takes its location in order to get the `jar` and `java` programs. If `javac` is not present in the PATH, Xmipp look for it at `/usr/lib/jvm/java-*/bin`. If still not found and a specific conda environ is present, **Xmipp will try to install `openjdk`** under that conda-environ by using conda.
 
 Find below a list of tuneable variables regarding to the Java compilation. Keep in mind that they are automatically set by `./xmipp config`. However, you can bypass this automatic setting by exporting them (e.g. `export JAVA_HOME=/my/own/java`) prior to launch the command or, even, you can update the resulting `xmipp.conf` file once created.
 
