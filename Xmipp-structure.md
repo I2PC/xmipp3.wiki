@@ -8,4 +8,4 @@ XMIPP software is split in three repositories (XmippCore, XmippViz and Xmipp) pl
 *  **xmippViz**: Basically ShowJ and Picker viewer. Java code.
 
 
-*Put here tree diagrams and explanation of the whole xmipp-bundle*
+*TODO: Put here tree diagrams and explanation of the whole xmipp-bundle*
