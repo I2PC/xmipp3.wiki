@@ -14,9 +14,14 @@ xmipp-bundle                  # This is the https://github.com/I2PC/xmipp reposi
 ├── CHANGELOG.md
 ├── LICENSE
 ├── README.md
+│
+├── xmipp          # Main script
+├── xmipp.conf     # Config file
+│
 ├── scripts
 │   └── (...)
 ├── sonar-project.properties
+│
 ├── src
 │   ├── scipion-em-xmipp      # This is the https://github.com/I2PC/scipion-em-xmipp repository
 │   │   └── (...)
@@ -26,8 +31,20 @@ xmipp-bundle                  # This is the https://github.com/I2PC/xmipp reposi
 │   │   └── (...)
 │   └── xmippViz              # This is the https://github.com/I2PC/xmippViz repository
 │       └── (...)
-├── xmipp          # Main script
-└── xmipp.conf     # Config file
+│
+└── build
+    ├── bin
+    │   └── (...)
+    ├── bindings
+    │   └── (...)
+    ├── lib
+    │   └── (...)
+    └── pylib
+    │   └── (...)
+    ├── v3.20.07         # Installation token containing the version number
+    ├── xmipp.bashrc     # bash script to set Xmipp env. vars. (run 'source xmipp.basrc')
+    ├── xmippEnv.json    # Variables to set environ for Xmipp in running time
+    └── xmipp.fish       # fish script to set Xmipp env. vars. (run 'fish xmipp.basrc')
 ```
 
 To get this structure in a certain directory, run
