@@ -9,9 +9,10 @@ XMIPP software is split in three repositories (XmippCore, XmippViz and Xmipp) pl
 
 ```
 xmipp-bundle
-├── xmipp
-├── xmipp.conf
-├── xmippEnv.json
+│
+├── xmipp            # Main script
+├── xmipp.conf       # Config file
+├── xmippEnv.json    # Temporary compilation environ saving for runtime uses
 ├── CHANGELOG.md
 ├── LICENSE
 ├── README.md
@@ -20,9 +21,9 @@ xmipp-bundle
 │   └── tar.py
 ├── sonar-project.properties
 │
-├── src
+├── src     # Main sources folder containing subrepos (scipion-em-xmipp, xmippCore and xmippViz).
 │   │
-│   ├── scipion-em-xmipp
+│   ├── scipion-em-xmipp        # Repository of the Scipion's plugin     -> specific git repository <-
 │   │   ├── CHANGES.txt
 │   │   ├── LICENSE
 │   │   ├── MANIFEST.in
@@ -50,7 +51,8 @@ xmipp-bundle
 │   │       ├── wizards.py
 │   │       └── xmipp_logo.png
 │   │
-│   ├── xmipp
+│   ├── xmipp        # Main sources for Xmipp
+│   │   │
 │   │   ├── applications
 │   │   │   ├── programs
 │   │   │   │   ├── angular_accuracy_pca
@@ -187,7 +189,8 @@ xmipp-bundle
 │   │       ├── test.py
 │   │       └── _test_pythoninferface_xmipp.py
 │   │
-│   ├── xmippCore
+│   ├── xmippCore        # Repository of the Core           -> specific git repository <-
+│   │   │
 │   │   ├── bindings
 │   │   │   └── python
 │   │   │       ├── python_image.h
@@ -226,7 +229,8 @@ xmipp-bundle
 │   │   ├── SConscript
 │   │   └── SConstruct
 │   │
-│   └── xmippViz
+│   └── xmippViz        # Repository of the Core           -> specific git repository <-
+│       │
 │       ├── applications
 │       │   └── scripts
 │       │       ├── metadata_plot
@@ -278,7 +282,7 @@ xmipp-bundle
 │       ├── SConstruct
 │       └── xmipp_MetaData.cpp
 │
-└── build
+└── build        # After compilation, all binaries ends up to the self-contained build folder
     ├── bin
     │   ├── xmipp_angular_accuracy_pca
     │   ├── (...)
