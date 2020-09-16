@@ -56,7 +56,7 @@ xmipp-bundle                -> this is the https://github.com/I2PC/xmipp reposit
 │   └── tar.py
 ├── sonar-project.properties
 │
-├── src     # Main sources folder containing subrepos (scipion-em-xmipp, xmippCore and xmippViz).
+├── src     # Main folder containing sources subrepos (scipion-em-xmipp, xmippCore and xmippViz).
 │   │
 │   ├── scipion-em-xmipp    # Repository of the Scipion's plugin   -> this is the https://github.com/I2PC/scipion-em-xmipp repository <-
 │   │   ├── CHANGES.txt
