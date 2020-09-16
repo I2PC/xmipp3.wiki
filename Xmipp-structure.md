@@ -39,7 +39,7 @@ xmipp-bundle                  # This is the https://github.com/I2PC/xmipp reposi
     │   └── (...)
     ├── lib
     │   └── (...)
-    └── pylib
+    ├── pylib
     │   └── (...)
     ├── v3.20.07         # Installation token containing the version number
     ├── xmipp.bashrc     # bash script to set Xmipp env. vars. (run 'source xmipp.basrc')
