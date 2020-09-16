@@ -40,7 +40,7 @@ cd xmipp-bundle
 
 ---
 
-Check below a detailed structure of Xmipp.
+Check below a detailed structure of Xmipp. Please, check also the [Xmipp API](https://scipion-em.github.io/docs/docs/api/xmipp-API.html).
 
 ```
 xmipp-bundle
