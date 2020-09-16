@@ -43,7 +43,7 @@ cd xmipp-bundle
 Check below a detailed structure of Xmipp. Please, check also the [Xmipp API](https://scipion-em.github.io/docs/docs/api/xmipp-API.html).
 
 ```
-xmipp-bundle
+xmipp-bundle                -> this is the https://github.com/I2PC/xmipp repository <-
 │
 ├── xmipp            # Main script
 ├── xmipp.conf       # Config file
@@ -58,7 +58,7 @@ xmipp-bundle
 │
 ├── src     # Main sources folder containing subrepos (scipion-em-xmipp, xmippCore and xmippViz).
 │   │
-│   ├── scipion-em-xmipp        # Repository of the Scipion's plugin     -> specific git repository <-
+│   ├── scipion-em-xmipp        # Repository of the Scipion's plugin     -> this is the https://github.com/I2PC/scipion-em-xmipp repository <-
 │   │   ├── CHANGES.txt
 │   │   ├── LICENSE
 │   │   ├── MANIFEST.in
@@ -224,7 +224,7 @@ xmipp-bundle
 │   │       ├── test.py
 │   │       └── _test_pythoninferface_xmipp.py
 │   │
-│   ├── xmippCore        # Repository of the Core           -> specific git repository <-
+│   ├── xmippCore        # Repository of the Core               -> this is the https://github.com/I2PC/xmippCore repository <-
 │   │   │
 │   │   ├── bindings
 │   │   │   └── python
@@ -264,7 +264,7 @@ xmipp-bundle
 │   │   ├── SConscript
 │   │   └── SConstruct
 │   │
-│   └── xmippViz        # Repository of the Core           -> specific git repository <-
+│   └── xmippViz        # Repository of the Core               -> this is the https://github.com/I2PC/xmippViz repository <-
 │       │
 │       ├── applications
 │       │   └── scripts
