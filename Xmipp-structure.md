@@ -67,7 +67,7 @@ xmipp-bundle                -> this is the https://github.com/I2PC/xmipp reposit
 │   │   ├── scipion_em_xmipp.egg-info
 │   │   ├── setup.py
 │   │   ├── sonar-project.properties
-│   │   └── xmipp3
+│   │   └── xmipp3               # Xmipp plugin for Scipion
 │   │       ├── base.py
 │   │       ├── bibtex.py
 │   │       ├── constants.py
@@ -89,24 +89,24 @@ xmipp-bundle                -> this is the https://github.com/I2PC/xmipp reposit
 │   ├── xmipp        # Main sources for Xmipp
 │   │   │
 │   │   ├── applications
-│   │   │   ├── programs
+│   │   │   ├── programs  # This contains the main fuctions for the Xmipp progrmas
 │   │   │   │   ├── angular_accuracy_pca
 │   │   │   │   ├── (...)
 │   │   │   │   └── xray_psf_create
-│   │   │   ├── scripts
+│   │   │   ├── scripts  # This contains programs coded in non-compiling lenguage (e.g. python)
 │   │   │   │   ├── apropos
 │   │   │   │   ├── (...)
 │   │   │   │   └── volume_align
-│   │   │   └── tests
+│   │   │   └── tests    # This contains some tests
 │   │   │       └── function_tests
 │   │   │           ├── aft_tests.h
 │   │   │           ├── (...)
 │   │   │           └── test_funcs_main.cpp
-│   │   ├── bin
+│   │   ├── bin  # This is created in compilation time
 │   │   │   ├── xmipp_angular_accuracy_pca
 │   │   │   ├── (...)
 │   │   │   └── xmipp_xray_psf_create
-│   │   ├── bindings
+│   │   ├── bindings    # This contains binding for other lenguages
 │   │   │   ├── matlab
 │   │   │   │   ├── mirt3D_mexinterp.cpp
 │   │   │   │   ├── (...)
@@ -135,14 +135,14 @@ xmipp-bundle                -> this is the https://github.com/I2PC/xmipp reposit
 │   │   │       ├── frm.cpp
 │   │   │       ├── (...)
 │   │   │       └── swig_frm.py
-│   │   ├── install
+│   │   ├── install    # This is created in compilation time
 │   │   │   ├── scons-tools
 │   │   │   │   ├── AutoConfig.py
 │   │   │   │   ├── Make.py
 │   │   │   │   └── __pycache__
 │   │   │   ├── xmipp.conf
 │   │   │   └── xmipp.template
-│   │   ├── lib
+│   │   ├── lib    # This contains the compiled final libraries
 │   │   │   ├── libcuFFTAdvisor.so
 │   │   │   ├── libXmippCuda.a
 │   │   │   ├── libXmippInterfaceCuda.so
@@ -151,7 +151,7 @@ xmipp-bundle                -> this is the https://github.com/I2PC/xmipp reposit
 │   │   │   ├── libXmipp.so
 │   │   │   ├── _swig_frm.so
 │   │   │   └── xmippLib.so
-│   │   ├── libraries
+│   │   ├── libraries    # This contains the hard code of Xmipp (xmipp is made of C++ libraries)
 │   │   │   ├── classification
 │   │   │   │   ├── ahc_classifier.cpp
 │   │   │   │   ├── (...)
@@ -207,9 +207,9 @@ xmipp-bundle                -> this is the https://github.com/I2PC/xmipp reposit
 │   │   │       ├── polynomials
 │   │   │       ├── pythoninterface
 │   │   │       └── sampling
-│   │   ├── SConscript
-│   │   ├── SConstruct
-│   │   └── tests
+│   │   ├── SConscript           # This contains the instructions to compile Xmipp (SConscript)
+│   │   ├── SConstruct           # This contains the instructions to compile Xmipp (SConstruct)
+│   │   └── tests  # This is created in testing time
 │   │       ├── data
 │   │       │   ├── gold
 │   │       │   │   └── (...)
@@ -226,12 +226,12 @@ xmipp-bundle                -> this is the https://github.com/I2PC/xmipp reposit
 │   │
 │   ├── xmippCore        # Repository of the Core               -> this is the https://github.com/I2PC/xmippCore repository <-
 │   │   │
-│   │   ├── bindings
+│   │   ├── bindings  # This contains bindings to other lenguages
 │   │   │   └── python
 │   │   │       ├── python_image.h
 │   │   │       └── xmippmoduleCore.h
 │   │   ├── CHANGELOG.md
-│   │   ├── core
+│   │   ├── core   # This contains the Xmipp CORE code
 │   │   │   ├── alglib
 │   │   │   │   ├── alglibinternal.cpp
 │   │   │   │   ├── (...)
@@ -249,20 +249,20 @@ xmipp-bundle                -> this is the https://github.com/I2PC/xmipp reposit
 │   │   │   ├── xmipp_color.cpp
 │   │   │   ├── (...)
 │   │   │   └── xvsmooth.os
-│   │   ├── install
+│   │   ├── install  # This is created in compilation time
 │   │   │   ├── scons-tools
 │   │   │   │   ├── AutoConfig.py
 │   │   │   │   ├── Make.py
 │   │   │   │   └── __pycache__
 │   │   │   ├── xmipp.conf
 │   │   │   └── xmipp.template
-│   │   ├── lib
+│   │   ├── lib    # Where the final libraries ends up
 │   │   │   ├── libXmippCore.so
 │   │   │   └── xmippCore.so
 │   │   ├── LICENSE
 │   │   ├── README.md
-│   │   ├── SConscript
-│   │   └── SConstruct
+│   │   ├── SConscript           # This contains the instructions to compile XmippCore (SConscript)
+│   │   └── SConstruct           # This contains the instructions to compile XmippCore (SConstruct)
 │   │
 │   └── xmippViz        # Repository of the Core               -> this is the https://github.com/I2PC/xmippViz repository <-
 │       │
@@ -302,9 +302,10 @@ xmipp-bundle                -> this is the https://github.com/I2PC/xmipp reposit
 │       │   │   ├── commons-cli-1.1.jar
 │       │   │   ├── (...)
 │       │   │   └── XmippViewer.jar
-│       │   └── src
+│       │   └── src          # This contains the hard code of xmippViz (coded in Java)
 │       │       ├── HandleExtraFileTypes.java
 │       │       └── xmipp
+│       │           └── (...)
 │       ├── lib
 │       │   └── libXmippJNI.so
 │       ├── LICENSE
@@ -313,20 +314,20 @@ xmipp-bundle                -> this is the https://github.com/I2PC/xmipp reposit
 │       │   ├── add.gif
 │       │   ├── (...)
 │       │   └── zoom.png
-│       ├── SConscript
-│       ├── SConstruct
+│       ├── SConscript           # This contains the instructions to compile XmippViz (SConscript)
+│       ├── SConstruct           # This contains the instructions to compile XmippViz (SConstruct)
 │       └── xmipp_MetaData.cpp
 │
 └── build        # After compilation, all binaries ends up to the self-contained build folder
-    ├── bin
+    ├── bin   # This contains the binaries to be launched
     │   ├── xmipp_angular_accuracy_pca
     │   ├── (...)
     │   └── xmipp_xray_psf_create
-    ├── bindings
+    ├── bindings  # This contains the compiled bindings to other lenguages
     │   ├── java
     │   ├── matlab
     │   └── python
-    ├── lib
+    ├── lib    # This contains the compiled libraries (needed to launch binaries in the bin folder)
     │   ├── libcuFFTAdvisor.so
     │   ├── libXmippCore.so
     │   ├── libXmippCuda.a
@@ -335,7 +336,7 @@ xmipp-bundle                -> this is the https://github.com/I2PC/xmipp reposit
     │   ├── libXmippParallelCuda.so
     │   ├── libXmippParallel.so
     │   └── libXmipp.so
-    ├── pylib
+    ├── pylib    # Python modules to use in running time
     │   └── xmippPyModules
     │       └── xmippPyModules
     │       ├── coordinatesTools
@@ -352,8 +353,8 @@ xmipp-bundle                -> this is the https://github.com/I2PC/xmipp reposit
     │   ├── brush.png
     │   ├── (...)
     │   └── zoom.png
-    ├── v3.20.07b1
-    ├── xmipp.bashrc
-    ├── xmippEnv.json
-    └── xmipp.fish
+    ├── v3.20.07         # Installation token containing the version number
+    ├── xmipp.bashrc     # bash script to set Xmipp env. vars. (run 'source xmipp.basrc')
+    ├── xmippEnv.json    # Variables to set environ for Xmipp in running time
+    └── xmipp.fish       # fish script to set Xmipp env. vars. (run 'fish xmipp.basrc')
 ```
