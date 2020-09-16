@@ -1,11 +1,311 @@
 # Introduction
 
-XMIPP software is split in three repositories (XmippCore, XmippViz and Xmipp) plus the plugin repository (scipion-em-xmipp). All this four repositories are in [I2PC gitHub](https://github.com/i2pc).
+XMIPP software is split in three repositories (XmippCore, XmippViz and Xmipp) plus the repository regarding to the Scipion's plugin (scipion-em-xmipp). All this four repositories are in [I2PC gitHub](https://github.com/i2pc).
 
-*  **scipion-em-xmipp**: It is the plugin. The protocol (wrapper), the viewer, the test...
+*  **scipion-em-xmipp**: It is the Scipion's plugin. Protocol (wrappers), viewers, tests... are there. All Xmipp regarding Scipion is there.
 *  **xmipp**: EM-reconstraction methods. Usually wrote in C++.
-*  **xmippCore**: Low-level image-processing and EM-images definitions. Here there are the metadata_label.h/.cpp,  metadata.h/.cpp and data.h/.cpp...
-*  **xmippViz**: Basically ShowJ and Picker viewer. Java code.
+*  **xmippCore**: Low-level image-processing and EM-images definitions. In addition, metadata_labels, metadata and data are there.
+*  **xmippViz**: Basically ShowJ, coordinates viewer and Xmipp Picker. Java code.
 
-
-*TODO: Put here tree diagrams and explanation of the whole xmipp-bundle*
+```
+xmipp-bundle
+├── CHANGELOG.md
+├── LICENSE
+├── README.md
+├── scripts
+│   ├── install_cuda_travis.sh
+│   └── tar.py
+├── sonar-project.properties
+├── src
+│   ├── scipion-em-xmipp
+│   │   ├── CHANGES.txt
+│   │   ├── LICENSE
+│   │   ├── MANIFEST.in
+│   │   ├── README.md
+│   │   ├── requirements.txt
+│   │   ├── scipion_em_xmipp.egg-info
+│   │   ├── setup.py
+│   │   ├── sonar-project.properties
+│   │   └── xmipp3
+│   │       ├── base.py
+│   │       ├── bibtex.py
+│   │       ├── constants.py
+│   │       ├── convert
+│   │       ├── __init__.py
+│   │       ├── programs.py
+│   │       ├── protocols
+│   │       ├── protocols.conf
+│   │       ├── tests
+│   │       ├── utils.py
+│   │       ├── viewers
+│   │       ├── wizards.py
+│   │       └── xmipp_logo.png
+│   ├── xmipp
+│   │   ├── applications
+│   │   │   ├── programs
+│   │   │   │   ├── angular_accuracy_pca
+│   │   │   │   ├── (...)
+│   │   │   │   └── xray_psf_create
+│   │   │   ├── scripts
+│   │   │   │   ├── apropos
+│   │   │   │   ├── (...)
+│   │   │   │   └── volume_align
+│   │   │   └── tests
+│   │   │       └── function_tests
+│   │   │           ├── aft_tests.h
+│   │   │           ├── (...)
+│   │   │           └── test_funcs_main.cpp
+│   │   ├── bin
+│   │   │   ├── xmipp_angular_accuracy_pca
+│   │   │   ├── (...)
+│   │   │   └── xmipp_xray_psf_create
+│   │   ├── bindings
+│   │   │   ├── matlab
+│   │   │   │   ├── mirt3D_mexinterp.cpp
+│   │   │   │   ├── (...)
+│   │   │   │   └── xmipp_write.m
+│   │   │   └── python
+│   │   │       ├── python_constants.cpp
+│   │   │       ├── (...)
+│   │   │       ├── xmipp_base.py
+│   │   │       ├── xmipp_conda_envs.py
+│   │   │       ├── xmippmodule.cpp
+│   │   │       ├── xmippmodule.h
+│   │   │       ├── xmippmodule.os
+│   │   │       └── xmipp.py
+│   │   ├── external
+│   │   │   ├── condor
+│   │   │   │   ├── CNLSolver.cpp
+│   │   │   │   ├── (...)
+│   │   │   │   └── Vector.cpp
+│   │   │   ├── delaunay
+│   │   │   │   ├── dcel.cpp
+│   │   │   │   ├── (...)
+│   │   │   │   └── voronoi.cpp
+│   │   │   ├── gtest
+│   │   │   │   └── (...)
+│   │   │   └── sh_alignment
+│   │   │       ├── frm.cpp
+│   │   │       ├── (...)
+│   │   │       └── swig_frm.py
+│   │   ├── install
+│   │   │   ├── scons-tools
+│   │   │   │   ├── AutoConfig.py
+│   │   │   │   ├── Make.py
+│   │   │   │   └── __pycache__
+│   │   │   ├── xmipp.conf
+│   │   │   └── xmipp.template
+│   │   ├── lib
+│   │   │   ├── libcuFFTAdvisor.so
+│   │   │   ├── libXmippCuda.a
+│   │   │   ├── libXmippInterfaceCuda.so
+│   │   │   ├── libXmippParallelCuda.so
+│   │   │   ├── libXmippParallel.so
+│   │   │   ├── libXmipp.so
+│   │   │   ├── _swig_frm.so
+│   │   │   └── xmippLib.so
+│   │   ├── libraries
+│   │   │   ├── classification
+│   │   │   │   ├── ahc_classifier.cpp
+│   │   │   │   ├── (...)
+│   │   │   │   └── vector_ops.h
+│   │   │   ├── data
+│   │   │   │   ├── aft.h
+│   │   │   │   ├── (...)
+│   │   │   │   └── xmipp_polynomials.cpp
+│   │   │   ├── dimred
+│   │   │   │   ├── diffusionMaps.cpp
+│   │   │   │   ├── (...)
+│   │   │   │   └── transform_dimred.cpp
+│   │   │   ├── interface
+│   │   │   │   ├── docfile.cpp
+│   │   │   │   ├── (...)
+│   │   │   │   └── virus.h
+│   │   │   ├── parallel
+│   │   │   │   ├── mpi_angular_accuracy_pca.cpp
+│   │   │   │   ├── (...)
+│   │   │   │   └── xmipp_mpi.cpp
+│   │   │   ├── parallel_adapt_cuda
+│   │   │   │   ├── mpi_reconstruct_fourier_gpu.cpp
+│   │   │   │   ├── mpi_reconstruct_fourier_gpu.h
+│   │   │   │   └── mpi_reconstruct_fourier_gpu.os
+│   │   │   ├── py_xmipp
+│   │   │   │   ├── coordinatesTools
+│   │   │   │   ├── deepConsensusWorkers
+│   │   │   │   ├── deepDenoising
+│   │   │   │   ├── deepLearningToolkitUtils
+│   │   │   │   ├── deepResLearner
+│   │   │   │   ├── example_module2
+│   │   │   │   └── example_module.py
+│   │   │   ├── reconstruction
+│   │   │   │   ├── aalign_significant.cpp
+│   │   │   │   ├── (...)
+│   │   │   │   └── xray_psf_create.cpp
+│   │   │   ├── reconstruction_adapt_cuda
+│   │   │   │   ├── align_significant_gpu.cpp
+│   │   │   │   ├── (...)
+│   │   │   │   └── xmipp_gpu_utils.cpp
+│   │   │   └── reconstruction_cuda
+│   │   │       ├── cuda_all.cpp
+│   │   │       ├── (...)
+│   │   │       └── gpu.cpp
+│   │   ├── resources
+│   │   │   └── test
+│   │   │       ├── dimred
+│   │   │       ├── EMX
+│   │   │       ├── filters
+│   │   │       ├── funcs
+│   │   │       ├── image
+│   │   │       ├── metadata
+│   │   │       ├── polynomials
+│   │   │       ├── pythoninterface
+│   │   │       └── sampling
+│   │   ├── SConscript
+│   │   ├── SConstruct
+│   │   └── tests
+│   │       ├── data
+│   │       │   ├── gold
+│   │       │   │   └── (...)
+│   │       │   ├── input
+│   │       │   │   └── (...)
+│   │       │   ├── MANIFEST
+│   │       │   ├── temp.txt
+│   │       │   └── tmpLink
+│   │       ├── __init__.py
+│   │       ├── _test_internal.py
+│   │       ├── test_programs_xmipp.py
+│   │       ├── test.py
+│   │       └── _test_pythoninferface_xmipp.py
+│   ├── xmippCore
+│   │   ├── bindings
+│   │   │   └── python
+│   │   │       ├── python_image.h
+│   │   │       └── xmippmoduleCore.h
+│   │   ├── CHANGELOG.md
+│   │   ├── core
+│   │   │   ├── alglib
+│   │   │   │   ├── alglibinternal.cpp
+│   │   │   │   ├── (...)
+│   │   │   │   └── stdafx.h
+│   │   │   ├── args.cpp
+│   │   │   ├── (...)
+│   │   │   ├── bilib
+│   │   │   │   ├── changebasis.cc
+│   │   │   │   ├── (...)
+│   │   │   │   └── window.CC
+│   │   │   ├── gcc_version.h
+│   │   │   ├── (...)
+│   │   │   ├── utils
+│   │   │   │   └── (...)
+│   │   │   ├── xmipp_color.cpp
+│   │   │   ├── (...)
+│   │   │   └── xvsmooth.os
+│   │   ├── install
+│   │   │   ├── scons-tools
+│   │   │   │   ├── AutoConfig.py
+│   │   │   │   ├── Make.py
+│   │   │   │   └── __pycache__
+│   │   │   ├── xmipp.conf
+│   │   │   └── xmipp.template
+│   │   ├── lib
+│   │   │   ├── libXmippCore.so
+│   │   │   └── xmippCore.so
+│   │   ├── LICENSE
+│   │   ├── README.md
+│   │   ├── SConscript
+│   │   └── SConstruct
+│   └── xmippViz
+│       ├── applications
+│       │   └── scripts
+│       │       ├── metadata_plot
+│       │       └── showj
+│       ├── bin
+│       │   ├── xmipp_metadata_plot
+│       │   └── xmipp_showj
+│       ├── bindings
+│       │   ├── java
+│       │   │   ├── src
+│       │   │   │   └── (...)
+│       │   │   ├── xmipp_Aux.cpp
+│       │   │   ├── (...)
+│       │   │   └── xmipp_TiltPairAligner.cpp
+│       │   └── python
+│       │       └── xmippViz.py
+│       ├── CHANGELOG.md
+│       ├── external
+│       │   ├── imagej
+│       │   │   └── (...)
+│       │   └── imagej.tgz
+│       ├── install
+│       │   ├── scons-tools
+│       │   │   ├── AutoConfig.py
+│       │   │   └── Make.py
+│       │   ├── xmipp.conf
+│       │   └── xmipp.template
+│       ├── java
+│       │   ├── build
+│       │   │   ├── HandleExtraFileTypes.class
+│       │   │   ├── (...)
+│       │   │   └── XmippViewer.jar_source.txt
+│       │   ├── lib
+│       │   │   ├── commons-cli-1.1.jar
+│       │   │   ├── (...)
+│       │   │   └── XmippViewer.jar
+│       │   └── src
+│       │       ├── HandleExtraFileTypes.java
+│       │       └── xmipp
+│       ├── lib
+│       │   └── libXmippJNI.so
+│       ├── LICENSE
+│       ├── README.md
+│       ├── resources
+│       │   ├── add.gif
+│       │   ├── (...)
+│       │   └── zoom.png
+│       ├── SConscript
+│       ├── SConstruct
+│       └── xmipp_MetaData.cpp
+├── build
+│   ├── bin
+│   │   ├── xmipp_angular_accuracy_pca
+│   │   ├── (...)
+│   │   └── xmipp_xray_psf_create
+│   ├── bindings
+│   │   ├── java
+│   │   ├── matlab
+│   │   └── python
+│   ├── lib
+│   │   ├── libcuFFTAdvisor.so
+│   │   ├── libXmippCore.so
+│   │   ├── libXmippCuda.a
+│   │   ├── libXmippInterfaceCuda.so
+│   │   ├── libXmippJNI.so
+│   │   ├── libXmippParallelCuda.so
+│   │   ├── libXmippParallel.so
+│   │   └── libXmipp.so
+│   ├── pylib
+│   │   └── xmippPyModules
+│   │       └── xmippPyModules
+│   │       ├── coordinatesTools
+│   │       ├── deepConsensusWorkers
+│   │       ├── deepDenoising
+│   │       ├── deepLearningToolkitUtils
+│   │       ├── deepResLearner
+│   │       ├── example_module2
+│   │       ├── example_module.py
+│   │       └── __init__.py
+│   ├── resources
+│   │   ├── add.gif
+│   │   ├── binocular.png
+│   │   ├── brush.png
+│   │   ├── (...)
+│   │   └── zoom.png
+│   ├── v3.20.07b1
+│   ├── xmipp.bashrc
+│   ├── xmippEnv.json
+│   └── xmipp.fish
+├── xmipp
+├── xmipp.conf
+├── xmipp.conf_old
+└── xmippEnv.json
+```
