@@ -58,7 +58,7 @@ xmipp-bundle                -> this is the https://github.com/I2PC/xmipp reposit
 │
 ├── src     # Main sources folder containing subrepos (scipion-em-xmipp, xmippCore and xmippViz).
 │   │
-│   ├── scipion-em-xmipp        # Repository of the Scipion's plugin     -> this is the https://github.com/I2PC/scipion-em-xmipp repository <-
+│   ├── scipion-em-xmipp    # Repository of the Scipion's plugin   -> this is the https://github.com/I2PC/scipion-em-xmipp repository <-
 │   │   ├── CHANGES.txt
 │   │   ├── LICENSE
 │   │   ├── MANIFEST.in
@@ -224,7 +224,7 @@ xmipp-bundle                -> this is the https://github.com/I2PC/xmipp reposit
 │   │       ├── test.py
 │   │       └── _test_pythoninferface_xmipp.py
 │   │
-│   ├── xmippCore        # Repository of the Core               -> this is the https://github.com/I2PC/xmippCore repository <-
+│   ├── xmippCore        # Repository of the Core        -> this is the https://github.com/I2PC/xmippCore repository <-
 │   │   │
 │   │   ├── bindings  # This contains bindings to other lenguages
 │   │   │   └── python
@@ -264,7 +264,7 @@ xmipp-bundle                -> this is the https://github.com/I2PC/xmipp reposit
 │   │   ├── SConscript           # This contains the instructions to compile XmippCore (SConscript)
 │   │   └── SConstruct           # This contains the instructions to compile XmippCore (SConstruct)
 │   │
-│   └── xmippViz        # Repository of the Core               -> this is the https://github.com/I2PC/xmippViz repository <-
+│   └── xmippViz        # Repository of the Core       -> this is the https://github.com/I2PC/xmippViz repository <-
 │       │
 │       ├── applications
 │       │   └── scripts
