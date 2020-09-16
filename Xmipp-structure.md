@@ -7,6 +7,41 @@ XMIPP software is split in three repositories (XmippCore, XmippViz and Xmipp) pl
 *  **xmippCore**: Low-level image-processing and EM-images definitions. In addition, metadata_labels, metadata and data are there.
 *  **xmippViz**: Basically ShowJ, coordinates viewer and Xmipp Picker. Java code.
 
+We call `xmipp-bundle` to the folder that contains the four repositories listed above in the following structure.
+
+```
+xmipp-bundle                  # This is the https://github.com/I2PC/xmipp repository
+├── CHANGELOG.md
+├── LICENSE
+├── README.md
+├── scripts
+│   └── (...)
+├── sonar-project.properties
+├── src
+│   ├── scipion-em-xmipp      # This is the https://github.com/I2PC/scipion-em-xmipp repository
+│   │   └── (...)
+│   ├── xmipp
+│   │   └── (...)
+│   ├── xmippCore             # This is the https://github.com/I2PC/xmippCore repository
+│   │   └── (...)
+│   └── xmippViz              # This is the https://github.com/I2PC/xmippViz repository
+│       └── (...)
+├── xmipp          # Main script
+└── xmipp.conf     # Config file
+```
+
+To get this structure in a certain directory, run
+```
+cd certain_directory
+git clone https://github.com/I2PC/xmipp xmipp-bundle
+cd xmipp-bundle
+./xmipp get_devel_sources
+```
+
+---
+
+Check below a detailed structure of Xmipp.
+
 ```
 xmipp-bundle
 │
