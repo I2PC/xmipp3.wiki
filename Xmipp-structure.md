@@ -9,6 +9,9 @@ XMIPP software is split in three repositories (XmippCore, XmippViz and Xmipp) pl
 
 ```
 xmipp-bundle
+├── xmipp
+├── xmipp.conf
+├── xmippEnv.json
 ├── CHANGELOG.md
 ├── LICENSE
 ├── README.md
@@ -16,7 +19,9 @@ xmipp-bundle
 │   ├── install_cuda_travis.sh
 │   └── tar.py
 ├── sonar-project.properties
+│
 ├── src
+│   │
 │   ├── scipion-em-xmipp
 │   │   ├── CHANGES.txt
 │   │   ├── LICENSE
@@ -31,15 +36,20 @@ xmipp-bundle
 │   │       ├── bibtex.py
 │   │       ├── constants.py
 │   │       ├── convert
+│   │       │   └── (...)
 │   │       ├── __init__.py
 │   │       ├── programs.py
 │   │       ├── protocols
+│   │       │   └── (...)
 │   │       ├── protocols.conf
 │   │       ├── tests
+│   │       │   └── (...)
 │   │       ├── utils.py
 │   │       ├── viewers
+│   │       │   └── (...)
 │   │       ├── wizards.py
 │   │       └── xmipp_logo.png
+│   │
 │   ├── xmipp
 │   │   ├── applications
 │   │   │   ├── programs
@@ -176,6 +186,7 @@ xmipp-bundle
 │   │       ├── test_programs_xmipp.py
 │   │       ├── test.py
 │   │       └── _test_pythoninferface_xmipp.py
+│   │
 │   ├── xmippCore
 │   │   ├── bindings
 │   │   │   └── python
@@ -214,6 +225,7 @@ xmipp-bundle
 │   │   ├── README.md
 │   │   ├── SConscript
 │   │   └── SConstruct
+│   │
 │   └── xmippViz
 │       ├── applications
 │       │   └── scripts
@@ -265,47 +277,44 @@ xmipp-bundle
 │       ├── SConscript
 │       ├── SConstruct
 │       └── xmipp_MetaData.cpp
-├── build
-│   ├── bin
-│   │   ├── xmipp_angular_accuracy_pca
-│   │   ├── (...)
-│   │   └── xmipp_xray_psf_create
-│   ├── bindings
-│   │   ├── java
-│   │   ├── matlab
-│   │   └── python
-│   ├── lib
-│   │   ├── libcuFFTAdvisor.so
-│   │   ├── libXmippCore.so
-│   │   ├── libXmippCuda.a
-│   │   ├── libXmippInterfaceCuda.so
-│   │   ├── libXmippJNI.so
-│   │   ├── libXmippParallelCuda.so
-│   │   ├── libXmippParallel.so
-│   │   └── libXmipp.so
-│   ├── pylib
-│   │   └── xmippPyModules
-│   │       └── xmippPyModules
-│   │       ├── coordinatesTools
-│   │       ├── deepConsensusWorkers
-│   │       ├── deepDenoising
-│   │       ├── deepLearningToolkitUtils
-│   │       ├── deepResLearner
-│   │       ├── example_module2
-│   │       ├── example_module.py
-│   │       └── __init__.py
-│   ├── resources
-│   │   ├── add.gif
-│   │   ├── binocular.png
-│   │   ├── brush.png
-│   │   ├── (...)
-│   │   └── zoom.png
-│   ├── v3.20.07b1
-│   ├── xmipp.bashrc
-│   ├── xmippEnv.json
-│   └── xmipp.fish
-├── xmipp
-├── xmipp.conf
-├── xmipp.conf_old
-└── xmippEnv.json
+│
+└── build
+    ├── bin
+    │   ├── xmipp_angular_accuracy_pca
+    │   ├── (...)
+    │   └── xmipp_xray_psf_create
+    ├── bindings
+    │   ├── java
+    │   ├── matlab
+    │   └── python
+    ├── lib
+    │   ├── libcuFFTAdvisor.so
+    │   ├── libXmippCore.so
+    │   ├── libXmippCuda.a
+    │   ├── libXmippInterfaceCuda.so
+    │   ├── libXmippJNI.so
+    │   ├── libXmippParallelCuda.so
+    │   ├── libXmippParallel.so
+    │   └── libXmipp.so
+    ├── pylib
+    │   └── xmippPyModules
+    │       └── xmippPyModules
+    │       ├── coordinatesTools
+    │       ├── deepConsensusWorkers
+    │       ├── deepDenoising
+    │       ├── deepLearningToolkitUtils
+    │       ├── deepResLearner
+    │       ├── example_module2
+    │       ├── example_module.py
+    │       └── __init__.py
+    ├── resources
+    │   ├── add.gif
+    │   ├── binocular.png
+    │   ├── brush.png
+    │   ├── (...)
+    │   └── zoom.png
+    ├── v3.20.07b1
+    ├── xmipp.bashrc
+    ├── xmippEnv.json
+    └── xmipp.fish
 ```
