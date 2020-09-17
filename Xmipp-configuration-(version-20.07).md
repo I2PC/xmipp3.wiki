@@ -68,7 +68,7 @@ Xmipp ensures that `javac` command is visible and takes its location in order to
 
 Find below a list of tuneable variables regarding to Java compilations. Keep in mind that they are automatically set by Xmipp. However, you can bypass this automatic setting by exporting them (e.g. `export JAVA_HOME=/my/own/java`) prior to launch the command or, even, you can update the resulting `xmipp.conf` file, once created.
 
-· **`JAVA_HOME`**: Path where java is loacated. `dirname $(dirname $(realpath $(which java)))` by default (`jre` is pull out if present).\
+· **`JAVA_HOME`**: Path where java is loacated. `dirname $(dirname $(realpath $(which javac)))` by default (`jre/bin` is pull out if present).\
 · **`JAVA_BINDIR`**: Path where `jar` and `javac` are located. `%(JAVA_HOME)s/bin` by default. \
 · **`JAVAC`**: JavaC compiler. `%(JAVA_BIN)s/javac` by default. \
 · **`JAR`**: Jar compiler. `%(JAVA_BIN)s/jar` by default. \
