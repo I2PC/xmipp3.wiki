@@ -4,7 +4,7 @@ The main command `./xmipp` will try to make the properly configuration according
 
 The Xmipp configuration sets mainly six compiling blocks: [C++](#c-configuration), [MPI](#mpi-configuration), [Java](#java-configuration), [Cuda](#cuda-configuration) (optional but recommended), [Matlab](#matlab-configuration) (optional), [OpenCV](#opencv-configuration) (optional, not recommended).
 
-The idea is always the same, Xmipp will try to find compilers in the PATH (similar to the `which` command) and will take the libraries and headers from them. If some compiler is not found in the PATH, Xmipp will look for the default installing paths on the majority of the Linux distros. You can bypass this automatic searching by means of manually setting the environment variables described in the sections below.
+The idea is always the same, Xmipp will try to find compilers in the PATH (similar to the `which` command) and will take the libraries and headers from them. If some compiler is not found in the PATH, Xmipp will look for the default paths on the majority of the Linux distros. You can bypass this automatic searching by means of manually setting the environment variables described in the sections below.
 
 Xmipp asks users if agree on using found paths in the system. Include the `noAsk` option to the config command in order to launch an unattended configuration.  
 
