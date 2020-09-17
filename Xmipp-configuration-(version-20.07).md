@@ -18,7 +18,7 @@ Xmipp asks users if agree on using automatically found paths in the system. Incl
 
 The default C compiler is `gcc` while `g++` compiler is for C++ code and C++ library links. Then Xmipp will ensure that they are visible prior to assign them to the configuration. You can set any other compilers by setting the `CC`, `CXX` and `LINKERFORPROGRAMS` variables.
 
-Find below a list of tuneable variables regarding to the C and C++ compilation. Keep in mind that they are automatically set by `./xmipp config`. However, you can bypass this automatic setting by exporting them (e.g. `export CXX=icc`) prior to launch the command or, even, you can update the resulting `xmipp.conf` file once created.
+Find below a list of tuneable variables regarding to C and C++ compilation. Keep in mind that they are automatically set by `./xmipp config`. However, you can bypass this automatic setting by exporting them (e.g. `export CXX=icc`) prior to launch the command or, even, you can update the resulting `xmipp.conf` file once created.
 
 · **`CC`**: C compiler. `gcc` by default. \
 · **`CCFLAGS`**: Flags to add during the C compilations. `-std=c99` by default
