@@ -32,7 +32,7 @@ xmipp-bundle                  # This is the https://github.com/I2PC/xmipp reposi
 │   └── xmippViz              # This is the https://github.com/I2PC/xmippViz repository
 │       └── (...)
 │
-└── build    # Self-contained directory with all Xmipp (created during the installation)
+└── build    # Self-contained directory with all runnable Xmipp (created during the installation)
     ├── bin        # All binaries of Xmipp
     │   └── (...)
     ├── bindings   # Bindings to other languages
