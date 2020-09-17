@@ -77,9 +77,9 @@ Find below a list of tuneable variables regarding to Java compilations. Keep in 
 
 ## Cuda configuration
 
-Cuda compilation is optional in Xmipp, but strongly recommended. Xmipp will find the `nvcc` compiler in the PATH and will take its corresponding cuda toolkit. If no `nvcc` is found in the PATH, Xmipp look for it in the default Linux locations: `/usr/local/cuda*/bin`. In addition, following the Scipion syntax, you can manually set a certain path where to find the `nvcc` by `export CUDA_BIN=/my/own/cuda/bin` or even `export XMIPP_CUDA_BIN=/my/own/cuda/bin` (or include it in the `scipion3/config/scipion.conf` if you are under Scipion structure).
+Cuda compilation is optional in Xmipp, but strongly recommended. Xmipp will find the `nvcc` compiler in the PATH and will take its corresponding cuda toolkit. If no `nvcc` is found in the PATH, Xmipp looks for it in the default Linux locations: `/usr/local/cuda*/bin`. In addition, following the Scipion syntax, you can manually set a certain path where to find the `nvcc` by `export CUDA_BIN=/my/own/cuda/bin` or even `export XMIPP_CUDA_BIN=/my/own/cuda/bin` (or include it in the `scipion3/config/scipion.conf` if you are under Scipion structure).
 
-Check below the preference list looking for a `nvcc` compiler:
+Check below the preference list while looking for a `nvcc` compiler:
 
 1. in `XMIPP_CUDA_BIN`.
 1. in `CUDA_BIN`
