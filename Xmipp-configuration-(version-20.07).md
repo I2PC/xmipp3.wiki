@@ -6,7 +6,7 @@ The Xmipp configuration sets mainly six compiling blocks: [C++](#c-configuration
 
 The idea is always the same, Xmipp will try to find compilers in the PATH (similar to the `which` command) and will take the libraries and headers from them. If some compiler is not found in the PATH, Xmipp will look for the default paths on the majority of the Linux distros. You can bypass this automatic searching by means of manually setting the environment variables described in the sections below.
 
-Xmipp asks users if agree on using found paths in the system. Include the `noAsk` option to the config command in order to launch an unattended configuration.  
+Xmipp asks users if agree on using automatically found paths in the system. Include the `noAsk` option to the config command in order to launch an unattended configuration.  
 
 > If your Xmipp is intended to run under **Scipion**, you can add that environment variables in the `scipion3/config/scipion.conf` before launching `scipion3 installb xmippSrc`.
 
