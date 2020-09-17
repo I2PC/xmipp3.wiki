@@ -21,10 +21,10 @@ The default C compiler is `gcc` while `g++` compiler is for C++ code and C++ lib
 Find below a list of tuneable variables regarding to C and C++ compilation. Keep in mind that they are automatically set by Xmipp. However, you can bypass this automatic setting by exporting them (e.g. `export CXX=icc`) prior to launch the command or, even, you can update the resulting `xmipp.conf` file once created.
 
 · **`CC`**: C compiler. `gcc` by default. \
-· **`CCFLAGS`**: Flags to add during the C compilations. `-std=c99` by default
+· **`CCFLAGS`**: Flags to add during C compilations. `-std=c99` by default
 
 · **`CXX`**: C++ compiler. `g++` by default. \
-· **`CXXFLAGS`**: Flags to add during the C++ compilations. `-mtune=native -march=native -std=c++11 -O3` by default. \
+· **`CXXFLAGS`**: Flags to add during C++ compilations. `-mtune=native -march=native -std=c++11 -O3` by default. \
 · **`INCDIRFLAGS`**: Flags to add headers directories. See note below. \
 · **`LIBDIRFLAGS`**: Flags to add libraries directories. See note below.
 
@@ -47,7 +47,7 @@ Find below a list of tuneable variables regarding to C and C++ compilation. Keep
 
 The default MPI compiler for C is `mpicc` while `mpicxx` is for C++ code and C++ library links. Then Xmipp will ensure that they are visible prior to assign them to the configuration. You can set any other compilers by setting the `MPI_CC`, `MPI_CXX` and `MPI_LINKERFORPROGRAMS` variables.
 
-Additionally, `mpirun` is the default program to run mpi programs. If not found, `mpiexec` becomes an option. Then Xmipp will ensure that they are visible prior to assign them to the configuration (any other mpi executor by setting the `MPI_RUN` variable). You can set a given MPI toolkit by setting `MPI_BINDIR`, `MPI_LIBDIR` and `MPI_INCLUDE` (see [Scipion-config doc](https://scipion-em.github.io/docs/release-3.0.0/docs/scipion-modes/scipion-configuration.html#mpi-variables)).
+Additionally, `mpirun` is the default program to run mpi programs. If not found, `mpiexec` becomes an option. Then, Xmipp will ensure that they are visible prior to assign them to the configuration (any other mpi executor can be used by setting the `MPI_RUN` variable). You can set a given MPI toolkit by setting `MPI_BINDIR`, `MPI_LIBDIR` and `MPI_INCLUDE` (see [Scipion-config doc](https://scipion-em.github.io/docs/release-3.0.0/docs/scipion-modes/scipion-configuration.html#mpi-variables)).
 
 If `mpicc`, `mpicxx` or `mpirun` are not found following instructions above, Xmipp look for them in the Linux default paths: `/usr/lib/openmpi/bin` or `/usr/lib64/openmpi/bin`.
 
