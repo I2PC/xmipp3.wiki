@@ -8,9 +8,9 @@ The idea is always the same, Xmipp will try to find compilers in the PATH (simil
 
 Xmipp asks users if agree on using automatically found paths in the system. Include the `noAsk` option to the config command in order to launch an unattended configuration.  
 
-> If your Xmipp is intended to run under **Scipion**, you can add that environment variables in the `scipion3/config/scipion.conf` before launching `scipion3 installb xmippSrc` (or your compilation command).
+> If your Xmipp is intended to run under **Scipion**, the environment variables described in sections below can be added in the `scipion3/config/scipion.conf` before launching `scipion3 installb xmippSrc` (or your compilation command).
 
-> Note that `scipion3 installb xmippSrc` regenerates the `xmipp.conf`, then if you want to manually set the `xmipp.conf`, include `XMIPP_NOCONFIG=True` in `scipion3/config/scipion.conf` to skip the config regeneration.
+> Note that `scipion3 installb xmippSrc` (or other Xmipp compilation commands in Scipion) regenerates the `xmipp.conf`. Therefore, if you want to manually set some variables in the `xmipp.conf`, ´export XMIPP_NOCONFIG=True` or include `XMIPP_NOCONFIG=True` in `scipion3/config/scipion.conf` to skip that config regeneration.
 
 
 ## C++ configuration
