@@ -122,7 +122,7 @@ Find below a list of tuneable variables regarding to Matlab compilations. Keep i
 
 ## OpenCV configuration
 
-Some programs in Xmipp are coded using the OpenCV library and they needs to be compiled against it. (*TODO: list those programs*)
+A few programs in Xmipp are coded using the OpenCV library and they needs to be compiled against it. (*TODO: list those programs*)
 
 Find below a list of tuneable variables regarding to OpenCV compilations. Keep in mind that they are automatically set by Xmipp. However, you can bypass this automatic setting by exporting them (e.g. `export OPENCV=False`) prior to launch the command or, even, you can update the resulting `xmipp.conf` file, once created.
 
