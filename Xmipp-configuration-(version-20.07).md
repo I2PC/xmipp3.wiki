@@ -91,13 +91,13 @@ At the end, Xmipp will take as `CUDA_HOME` the directory (resolving any eventual
 
 Find below a list of tuneable variables regarding to CUDA compilations. Keep in mind that they are automatically set by Xmipp according to that described above. However, you can bypass this automatic setting by exporting them (e.g. `export NVCC=/my/own/cuda/bin/nvcc`) prior to launch the command or, even, you can update the resulting `xmipp.conf` file, once created.
 
-· **`CUDA`**: Main flag to enable/disable CUDA compilation, set to `True`/`False` accordingly. By default is set to `True` if a `nvcc` is found. \
+· **`CUDA`**: Main flag to enable/disable CUDA compilation, set to `True`/`False` accordingly. By default, it is set to `True` if a `nvcc` is found. \
 · **`NVCC`**: Path to the Cuda compiler (it can be just the command if it is in the PATH). `nvcc` (or the real path to it) by default. \
-· **`CXX_CUDA`**: C++ compiler to compile Cuda code. Notice that Cuda-8.0 is incompatible with `g++>5`, then this can be set to `g++-5` whereas the main C++ compiler still `g++-8`. By default is the same `g++`, if compatible. \
-· **`NVCC_CXXFLAGS`**: Cuda compilation flags. `--x cu -D_FORCE_INLINES -Xcompiler -fPIC -ccbin %(CXX_CUDA)s -std=c++11 --expt-extended-lambda -gencode=arch=compute_30,code=compute_30 -gencode=arch=compute_35,code=compute_35 -gencode=arch=compute_50,code=compute_50 -gencode=arch=compute_60,code=compute_60 -gencode=arch=compute_61,code=compute_61` by default. \
+· **`CXX_CUDA`**: C++ compiler to compile Cuda code. Notice that Cuda-8.0 is incompatible with `g++>5`, then this can be set to `g++-5`, whereas the main C++ compiler still `g++-8`. By default, it is `g++` (if compatible). \
+· **`NVCC_CXXFLAGS`**: Cuda compilation flags. `--x cu -D_FORCE_INLINES -Xcompiler -fPIC -ccbin %(CXX_CUDA)s -std=c++11 --expt-extended-lambda -gencode=arch=compute_30,code=compute_30 -gencode=arch=compute_35,code=compute_35 -gencode=arch=compute_50,code=compute_50 -gencode=arch=compute_60,code=compute_60 -gencode=arch=compute_61,code=compute_61`, by default. \
 · **`NVCC_LINKFLAGS`**: Cuda linking flags. `-L/usr/local/cuda-X.Y/targets/x86_64-linux/lib -L/usr/local/cuda-X.Y/targets/x86_64-linux/lib/stubs` by default.
 
-Notice that `NVCC_LINKFLAGS` contain the libraries according to the `nvcc` found (in the default example there is `cuda-X.Y` indicating a certain cuda version). That libraries are set by looking for the `libcudart.so` lib in following preference list:
+Notice that `NVCC_LINKFLAGS` contain the libraries according to the `nvcc` found (in the default example there is `cuda-X.Y` indicating a certain cuda version). That libraries are set by looking for the `libcudart.so` lib following the preference list below:
 
 1. in `$CUDA_HOME/lib`
 1. in `$CUDA_HOME/lib64`
