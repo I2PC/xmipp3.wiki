@@ -18,7 +18,7 @@ Xmipp asks users if agree on using automatically found paths in the system. Incl
 
 The default C compiler is `gcc` while `g++` compiler is for C++ code and C++ library links. Then Xmipp will ensure that they are visible prior to assign them to the configuration. You can set any other compilers by setting the `CC`, `CXX` and `LINKERFORPROGRAMS` variables.
 
-Find below a list of tuneable variables regarding to C and C++ compilation. Keep in mind that they are automatically set by `./xmipp config`. However, you can bypass this automatic setting by exporting them (e.g. `export CXX=icc`) prior to launch the command or, even, you can update the resulting `xmipp.conf` file once created.
+Find below a list of tuneable variables regarding to C and C++ compilation. Keep in mind that they are automatically set by Xmipp. However, you can bypass this automatic setting by exporting them (e.g. `export CXX=icc`) prior to launch the command or, even, you can update the resulting `xmipp.conf` file once created.
 
 · **`CC`**: C compiler. `gcc` by default. \
 · **`CCFLAGS`**: Flags to add during the C compilations. `-std=c99` by default
@@ -51,7 +51,7 @@ Additionally, `mpirun` is the default program to run mpi programs. If not found,
 
 If `mpicc`, `mpicxx` or `mpirun` are not found following instructions above, Xmipp look for them in the Linux default paths: `/usr/lib/openmpi/bin` or `/usr/lib64/openmpi/bin`.
 
-Find below a list of tuneable variables regarding to the MPI compilation. Keep in mind that they are automatically set by `./xmipp config`. However, you can bypass this automatic setting by exporting them (e.g. `export MPI_CXX=mpi2-intel`) prior to launch the command or, even, you can update the resulting `xmipp.conf` file once created.
+Find below a list of tuneable variables regarding to MPI compilations. Keep in mind that they are automatically set by Xmipp. However, you can bypass this automatic setting by exporting them (e.g. `export MPI_CXX=mpi2-intel`) prior to launch the command or, even, you can update the resulting `xmipp.conf` file once created.
 
 · **`MPI_RUN`**: Executor to run MPI programs. `mpirun` by default. \
 · **`MPI_CC`**: MPI compiler for C code. `mpicc` by default. \
@@ -66,7 +66,7 @@ Find below a list of tuneable variables regarding to the MPI compilation. Keep i
 
 Xmipp ensures that `javac` command is visible and takes its location in order to get the `jar` and `java` programs. If `javac` is not present in the PATH, Xmipp look for it at `/usr/lib/jvm/java-*/bin`. If still not found and a specific conda environ is present, **Xmipp will try to install `openjdk` through conda** under that conda-environ.
 
-Find below a list of tuneable variables regarding to the Java compilation. Keep in mind that they are automatically set by `./xmipp config`. However, you can bypass this automatic setting by exporting them (e.g. `export JAVA_HOME=/my/own/java`) prior to launch the command or, even, you can update the resulting `xmipp.conf` file once created.
+Find below a list of tuneable variables regarding to Java compilations. Keep in mind that they are automatically set by Xmipp. However, you can bypass this automatic setting by exporting them (e.g. `export JAVA_HOME=/my/own/java`) prior to launch the command or, even, you can update the resulting `xmipp.conf` file once created.
 
 · **`JAVA_HOME`**: Path where java is loacated. `dirname $(dirname $(realpath $(which java)))` by default (`jre` is pull out if present).\
 · **`JAVA_BINDIR`**: Path where `jar` and `javac` are located. `%(JAVA_HOME)s/bin` by default. \
@@ -89,7 +89,7 @@ Check below the preference list looking for a `nvcc` compiler:
 
 At the end, Xmipp will take as `CUDA_HOME` the directory (resolving any eventual linking) of the `nvcc` found. If it is found using assumption 4. or 5., Xmipp asks users if they agree (use `noAsk` option in the command launching for an unattended behavior).
 
-Find below a list of tuneable variables regarding to the CUDA compilation. Keep in mind that they are automatically set by `./xmipp config` according to that described above. However, you can bypass this automatic setting by exporting them (e.g. `export NVCC=/my/own/cuda/bin/nvcc`) prior to launch the command or, even, you can update the resulting `xmipp.conf` file once created.
+Find below a list of tuneable variables regarding to CUDA compilations. Keep in mind that they are automatically set by Xmipp according to that described above. However, you can bypass this automatic setting by exporting them (e.g. `export NVCC=/my/own/cuda/bin/nvcc`) prior to launch the command or, even, you can update the resulting `xmipp.conf` file once created.
 
 · **`CUDA`**: Main flag to enable/disable CUDA compilation, set to `True`/`False` accordingly. By default is set to `True` if a `nvcc` is found. \
 · **`NVCC`**: Path to the Cuda compiler (it can be just the command if it is in the PATH). `nvcc` (or the real path to it) by default. \
@@ -114,7 +114,7 @@ If it is found using assumptions from 5. to 8., Xmipp asks users if they agree (
 
 Some programs in Xmipp are coded in Matlab and they needs to be compiled with. (*TODO: list those programs*)
 
-Find below a list of tuneable variables regarding to the Matlab compilation. Keep in mind that they are automatically set by `./xmipp config`. However, you can bypass this automatic setting by exporting them (e.g. `export MATLAB_DIR=/my/own/matlab`) prior to launch the command or, even, you can update the resulting `xmipp.conf` file once created.
+Find below a list of tuneable variables regarding to Matlab compilations. Keep in mind that they are automatically set by Xmipp. However, you can bypass this automatic setting by exporting them (e.g. `export MATLAB_DIR=/my/own/matlab`) prior to launch the command or, even, you can update the resulting `xmipp.conf` file once created.
 
 · **`MATLAB`**: Main flag to enable/disable Matlab compilation, set to `True`/`False` accordingly. By default is set to `True` if a `matlab` is found in the PATH. \
 · **`MATLAB_DIR`**: Matlab home directory where `bin/mex` is expected to compile Matlab code. `dirname $(dirname $(which matlab))` by default.
@@ -124,7 +124,7 @@ Find below a list of tuneable variables regarding to the Matlab compilation. Kee
 
 Some programs in Xmipp are coded using the OpenCV library and they needs to be compiled against it. (*TODO: list those programs*)
 
-Find below a list of tuneable variables regarding to the OpenCV compilation. Keep in mind that they are automatically set by `./xmipp config`. However, you can bypass this automatic setting by exporting them (e.g. `export OPENCV=False`) prior to launch the command or, even, you can update the resulting `xmipp.conf` file once created.
+Find below a list of tuneable variables regarding to OpenCV compilations. Keep in mind that they are automatically set by Xmipp. However, you can bypass this automatic setting by exporting them (e.g. `export OPENCV=False`) prior to launch the command or, even, you can update the resulting `xmipp.conf` file once created.
 
 
 · **`OPENCV`**: Main flag to enable/disable OpenCV compilation, set to `True`/`False` accordingly. By default, it is set to `True` if a basic code including the `opencv2/core/core.hpp` header compiles. \
