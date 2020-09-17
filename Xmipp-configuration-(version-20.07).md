@@ -1,6 +1,6 @@
 The main command `./xmipp` will try to make the properly configuration according to your system, generating a config file named `xmipp.conf`. Afterwards, XMIPP will be built. You can run `./xmipp config` to only set the configuration.
 
-> If your Xmipp is intended to run under **Scipion**, you should run `scipion3 run` as a wrapper (i.e. `scipion3 run ./xmipp` or `scipion3 run ./xmipp config`). However, the Scipion's installation includes the Xmipp installation, by default. Check [this (for non-developers)](https://scipion-em.github.io/docs/docs/user/troubleshooting.html#general-error-while-installing-compiling-xmipp-non-development-installations) or [this (for developers)](https://scipion-em.github.io/docs/docs/user/troubleshooting.html#general-error-while-installing-compiling-xmipp-development-installations) to learn how to trigger a compilation through Scipion.
+ * If your Xmipp is intended to run under **Scipion**, you should run `scipion3 run` as a wrapper (i.e. `scipion3 run ./xmipp` or `scipion3 run ./xmipp config`). However, the Scipion's installation includes the Xmipp installation, by default. Check [this (for non-developers)](https://scipion-em.github.io/docs/docs/user/troubleshooting.html#general-error-while-installing-compiling-xmipp-non-development-installations) or [this (for developers)](https://scipion-em.github.io/docs/docs/user/troubleshooting.html#general-error-while-installing-compiling-xmipp-development-installations) to learn how to trigger a compilation through Scipion.
 
 The Xmipp configuration sets mainly six compiling blocks: [C++](#c-configuration), [MPI](#mpi-configuration), [Java](#java-configuration), [Cuda](#cuda-configuration) (optional but recommended), [Matlab](#matlab-configuration) (optional), [OpenCV](#opencv-configuration) (optional, not recommended).
 
@@ -8,9 +8,9 @@ The idea is always the same, Xmipp will try to find compilers in the PATH (simil
 
 Xmipp asks users if agree on using automatically found paths in the system. Include the `noAsk` option to the config command in order to launch an unattended configuration.  
 
-> If your Xmipp is intended to run under **Scipion**, the environment variables described in sections below can be added in the `scipion3/config/scipion.conf` before launching `scipion3 installb xmippSrc` (or your compilation command).
+ *  If your Xmipp is intended to run under **Scipion**, the environment variables described in sections below can be added in the `scipion3/config/scipion.conf` before launching `scipion3 installb xmippSrc` (or your compilation command).
 
-> Note that `scipion3 installb xmippSrc` (or other Xmipp compilation commands in Scipion) regenerates the `xmipp.conf`. Therefore, if you want to manually set some variables in the `xmipp.conf`, `export XMIPP_NOCONFIG=True` or include `XMIPP_NOCONFIG=True` in `scipion3/config/scipion.conf` to skip that config regeneration.
+ *  Note that `scipion3 installb xmippSrc` (or other Xmipp compilation commands in Scipion) regenerates the `xmipp.conf`. Therefore, if you want to manually set some variables in the `xmipp.conf`, `export XMIPP_NOCONFIG=True` or include `XMIPP_NOCONFIG=True` in `scipion3/config/scipion.conf` to skip that config regeneration.
 
 
 ## C++ configuration
