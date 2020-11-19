@@ -40,7 +40,16 @@ Find below a list of tuneable variables regarding to C and C++ compilation. Keep
 
   In addition, if `hdf5` is not found there, **Xmipp will look for it in `/usr/lib` and `/usr/include/hdf5/serial`**. If found it, the paths are appended to the `INCDIRFLAGS` and `LIBDIRFLAGS`. If not found and a specific conda environ is present, **Xmipp will try to install hdf5 through conda** under the current conda-environ.
 
-  Moreover, if `fftw3` or `tiff` libraries are not found and a specific conda environ is present, **Xmipp will try to install them through conda** under the current conda-environ..
+  Moreover, if `fftw3` or `tiff` libraries are not found and a specific conda environ is present, **Xmipp will try to install them through conda** under the current conda-environ.
+
+* Note that **`CXXFLAGS`** is optimizing the compilation to the architecture found during in compilation time. This will make Xmipp incompatible to be run under another architecture.
+
+  To make more flexible this optimization in order to make Xmipp compatible on both, Intel and AMD cores, please consider to 
+
+  ```
+  export CXXFLAGS="-mfma -mavx2 -m3dnow -fomit-frame-pointer -std=c++11 -O3"
+  ```
+  or edit the `xmipp.conf` file in such a way, before compiling Xmipp.
 
 
 ## MPI configuration
