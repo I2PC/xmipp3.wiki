@@ -68,7 +68,7 @@ rm -rf dist/*    # To clean the already uploaded modules
 python setup.py sdist
 twine upload dist/* -c "scipion-X.Y"
 ```
-after `-c` flag must be the lowest Scipion's compatible version.
+after **`-c` flag have to be the lowest Scipion's compatible version**.
 
 
 ## Making a git-TAG and promoting the code to MASTER
