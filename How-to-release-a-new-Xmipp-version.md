@@ -59,7 +59,15 @@ If all seems fine means that bundle `xmippSrc-vX.YY.ZZ.tgz` is compatible to wor
 
 ## Creating the PyPi module
 
-**First of all make sure** that the [release information](https://github.com/I2PC/scipion-em-xmipp/blob/fa78fc12536b814275b9a1790e3570f69bf5f0fd/setup.py#L43) is updated and match with those above.
+Before creation the Pypi module, it is worth it to start a beta tester stage to be sure that all is working well. Take into account that, once thew pypi module is uploaded, the current available version will be this. The following command is the command you should share with beta testers
+
+```
+./scipion3 run pip install git+https://github.com/I2PC/scipion-em-xmipp.git@release-X.YY.MM   # What is after '@' is the release branch.
+./scipion3 installb xmippSrc -j 4
+
+```
+
+In addition, ensures that the [release information](https://github.com/I2PC/scipion-em-xmipp/blob/fa78fc12536b814275b9a1790e3570f69bf5f0fd/setup.py#L43) is updated and match with those above.
 
 Then, follow [this](https://scipion-em.github.io/docs/docs/developer/creating-a-plugin#create-and-upload-distribution), which basically is
 ```
@@ -73,7 +81,7 @@ after **`-c` flag have to be the lowest Scipion's compatible version**.
 
 ## Making a git-TAG and promoting the code to MASTER
 
-After concluding the two section above, the new Xmipp version is already released. Congrats! Publish it in mailing list, Twitter... but also we want to keep this checkpoint in the git history by a TAG and we must promote the code to the master branch.
+After concluding the two section above, the new Xmipp version is already released. Congrats! Publish it in mailing list, Twitter... but also we want to keep this checkpoint in the git history by a TAG and we must promote the code to the master branch:
 
 ```
 cd ~/xmipp2release
@@ -85,7 +93,7 @@ we name the version following Greek gods ([Apollo, Boreas...](https://greekgodsa
 Finally, **merge the Pull Requests at the 4 repositories** to conclude the release!
 
 ## Final considerations
-Probably, you want all the bug fixings during the release also in the `devel` branch.
+Probably, you want all the bug fixings during the release procedure also in the `devel` branch.
 
 To do so, **make a Pull Request from `release-X.MM.YY` to `devel`**.
 
