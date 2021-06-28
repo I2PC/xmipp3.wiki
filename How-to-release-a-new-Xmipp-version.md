@@ -59,7 +59,7 @@ If all seems fine means that bundle `xmippSrc-vX.YY.ZZ.tgz` is compatible to wor
 
 ## Creating the PyPi module
 
-Before creation the Pypi module, it is worth it to start a beta tester stage to be sure that all is working well. Take into account that, once thew pypi module is uploaded, the current available version will be this. The following command is the command you should share with beta testers
+Before creation the Pypi module, **it is worth it to start a testing stage** to be sure that all is working well. Take into account that, once the Pypi module is uploaded, the current available version will automaticly be this. The following command is what you should share with beta testers
 
 ```
 ./scipion3 run pip install git+https://github.com/I2PC/scipion-em-xmipp.git@release-X.YY.MM   # What is after '@' is the release branch.
@@ -67,9 +67,9 @@ Before creation the Pypi module, it is worth it to start a beta tester stage to 
 
 ```
 
-In addition, ensures that the [release information](https://github.com/I2PC/scipion-em-xmipp/blob/fa78fc12536b814275b9a1790e3570f69bf5f0fd/setup.py#L43) is updated and match with those above.
+> In addition, ensures that the [release information](https://github.com/I2PC/scipion-em-xmipp/blob/fa78fc12536b814275b9a1790e3570f69bf5f0fd/setup.py#L43) is updated and match with those above.
 
-Then, follow [this](https://scipion-em.github.io/docs/docs/developer/creating-a-plugin#create-and-upload-distribution), which basically is
+When all is checked, create and upload the Pypi module by (check [this](https://scipion-em.github.io/docs/docs/developer/creating-a-plugin#create-and-upload-distribution) for more information)
 ```
 cd src/scipion-em-xmipp
 rm -rf dist/*    # To clean the already uploaded modules
