@@ -16,7 +16,8 @@ ln -s  [path_get_typing "which g++"]  /usr/bin/g++
 ```
 **Other dependencies**
 
-`sudo apt install -y scons libfftw3-dev libopenmpi-dev libhdf5-dev python3-numpy python3-dev libtiff5-dev libsqlite3-dev default-jdk git cmake`
+`sudo apt install -y scons libfftw3-dev libopenmpi-dev libhdf5-dev python3-numpy python3-dev libtiff5-dev libsqlite3-dev default-jdk git cmake python3-devel python3-tkinter wget fftw-devel  libjpeg-devel java-1.8.0-openjdk-devel`
+
 
 ## Optional dependencies
 **CUDA**
