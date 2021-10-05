@@ -19,7 +19,8 @@ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-8 50
 
 ## Optional dependencies
 **CUDA**
-Follow official [install instructions](https://developer.nvidia.com/cuda-toolkit-archive)  
+Follow official [install instructions](https://developer.nvidia.com/cuda-toolkit-archive).
+We recommend you to follow the guide for installation of CUDA 11.4 (deb (local)), but then install `sudo apt install cuda-10-2`
 
 **OpenCV**
 OpenCV is currently not properly supported. See https://github.com/I2PC/xmipp/issues/436 for details.
