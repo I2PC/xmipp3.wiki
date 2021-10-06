@@ -4,7 +4,7 @@
 **Compiler**
 ```
 sudo yum install openmpi-devel 
-export PATH=$PATH:[path_get_typing_"which mpicc"]
+export PATH=$PATH:["which mpicc"]
 
 yum install centos-release-scl
 yum install devtoolset-8-gcc devtoolset-8-gcc-c++
