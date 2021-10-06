@@ -10,8 +10,8 @@ yum install centos-release-scl
 yum install devtoolset-8-gcc devtoolset-8-gcc-c++
 scl enable devtoolset-8 -- bash
 
-ln -s  [path_get_typing "which gcc"]  /usr/bin/gcc
-ln -s  [path_get_typing "which g++"]  /usr/bin/g++
+ln -s  ["which gcc"]  /usr/bin/gcc
+ln -s  ["which g++"]  /usr/bin/g++
 
 ```
 **Other dependencies**
@@ -24,7 +24,7 @@ ln -s  [path_get_typing "which g++"]  /usr/bin/g++
 Follow official [install instructions](https://developer.nvidia.com/cuda-toolkit-archive)  
 
 **OpenCV**
-`sudo apt install libopencv-dev`
+`sudo yum install opencv-devel`
 
 ## Installation
 `git clone https://github.com/I2PC/xmipp.git && cd xmipp && ./xmipp`
