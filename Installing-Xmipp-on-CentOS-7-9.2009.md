@@ -24,7 +24,7 @@ ln -s  [`which -a g++ | head -n 1`]  /usr/bin/g++
 
 **Other dependencies**
 
-`sudo yum install -y scons libfftw3-dev libopenmpi-dev libhdf5-dev python3-numpy python3-dev libtiff5-dev libsqlite3-dev default-jdk git cmake python3-devel python3-tkinter wget fftw-devel  libjpeg-devel java-1.8.0-openjdk-devel`
+`sudo yum install -y scons fftw-dev libopenmpi-devel hdf5-devel  libtiff-devel sqlite3-devel default-jdk git cmake python3-devel python3-tkinter wget libjpeg-devel java-1.8.0-openjdk-devel python3-numpy`
 
 
 ## Optional dependencies
