@@ -18,8 +18,8 @@ which -a g++
 ```
 Create the symbolic link to devtoolset-8-gXX 
 ```
-ln -s  [`which -a gcc | head -n 1`]  /usr/bin/gcc
-ln -s  [`which -a g++ | head -n 1`]  /usr/bin/g++
+ln -s $(which -a gcc | head -n 1)]  /usr/bin/gcc
+ln -s $(which -a g++ | head -n 1)]  /usr/bin/g++
 ```
 
 **Other dependencies**
