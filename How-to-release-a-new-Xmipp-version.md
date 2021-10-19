@@ -45,31 +45,57 @@ Then, we are able to create the bundle
 ```
 ./xmipp tar Sources br=release-YY.ZZ
 ```
-A `xmippSrc-vX.YY.ZZ.tgz` should be crated, where `YY.ZZ` is according to the version info set above. To test it, move it to the Scipion's `software-em` directory and try to install it.
+A `xmippSrc-vX.YY.ZZ.tgz` should be crated, where `YY.ZZ` is according to the version info set above. 
+
+### Test the archive in the Scipion
+
+To test the archive, install new Scipion following the guide here:
+https://scipion-em.github.io/docs/docs/scipion-modes/how-to-install.html#installing-other-plugins
+
+Install Scipion without Xmipp. First thing that needs to be done is to install Xmipp plugin.
+Follow the guide here: 
+https://scipion-em.github.io/docs/docs/scipion-modes/install-plugins-command-line
+
+Once the plugin is installed, you should see Xmipp sources available for installation:
+
 ```
-mv xmippSrc-vX.YY.ZZ.tgz $scipionMASTER/software/em/
-rm -rf $scipionMASTER/software/em/xmipp   # just in case
-$scipionMASTER/scipion installb xmippSrc-vX.YY.ZZ -j 8
-$scipionMASTER/scipion test xmipp3.tests.test_protocols_xmipp_2d  # to check if all is fine
+$ ./scipion3 installb
+...
+xmippSrc                 3.21.09.0[ ]   
 ```
-If the installation doesn't work, make sure that [the version number in the plugin](https://github.com/I2PC/scipion-em-xmipp/blob/fa78fc12536b814275b9a1790e3570f69bf5f0fd/xmipp3/__init__.py#L41) match with the above one.
+
+Now install the binaries and run some test to verify that everything works.
+Typical problem is not matching version number in the _scipion-em-xmipp_ plugin.
+
 
 If all seems fine means that bundle `xmippSrc-vX.YY.ZZ.tgz` is compatible to work with the Scipion under `$scipionMASTER` and under the plugin at `~/xmipp2release/src/scipion-em-xmipp`, thus upload the `.tgz` to Nolan to be able to get it remotely. If you don't know how to do it, please [ask Scipion's people](mailto:scipion@cnb.csic.es).
 
 
 ## Creating the PyPi module
 
-Before creation the Pypi module, **it is worth it to start a testing stage** to be sure that all is working well. Take into account that, once the Pypi module is uploaded, the current available version will automaticly be this. The following command is what you should share with beta testers
+### Testing the installation with source archive from Nolan
+
+Before creation the Pypi module, **it is worth it to start a testing stage** to be sure that all is working well. Take into account that, once the Pypi module is uploaded, the current available version will automaticly be this. 
+
+Make sure that you remove existing Xmipp installation from the Scipion. The easiest way is to do so via the Plugin manager.
+Make also sure that there is no Xmipp archive in the `software/em` folder.
+
+Install the Scipion-em-xmipp plugin directly from the Github:
 
 ```
-./scipion3 run pip install git+https://github.com/I2PC/scipion-em-xmipp.git@release-X.YY.MM   # What is after '@' is the release branch.
-./scipion3 installb xmippSrc -j 4
+./scipion3 run pip install git+https://github.com/I2PC/scipion-em-xmipp.git@release-YY.MM   # What is after '@' is the release branch.
+./scipion3 installb xmippSrc -j 8
 
 ```
 
-> In addition, ensures that the [release information](https://github.com/I2PC/scipion-em-xmipp/blob/fa78fc12536b814275b9a1790e3570f69bf5f0fd/setup.py#L43) is updated and match with those above.
+During the installation, the source file archive should be downloaded from Nolan.
+
+### Update PyPi module
+
+Ensures that the [release information](https://github.com/I2PC/scipion-em-xmipp/blob/fa78fc12536b814275b9a1790e3570f69bf5f0fd/setup.py#L43) is updated and match with those above.
 
 When all is checked, create and upload the Pypi module by (check [this](https://scipion-em.github.io/docs/docs/developer/creating-a-plugin#create-and-upload-distribution) for more information)
+Notice that you should have the Scipion virtual environment active.
 ```
 cd src/scipion-em-xmipp
 rm -rf dist/*    # To clean the already uploaded modules
