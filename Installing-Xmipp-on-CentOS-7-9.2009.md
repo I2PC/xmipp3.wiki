@@ -36,3 +36,6 @@ Follow official [install instructions](https://developer.nvidia.com/cuda-toolkit
 
 ## Installation
 `git clone https://github.com/I2PC/xmipp.git && cd xmipp && ./xmipp`
+
+## Virtual Machine requirements
+Assign two processors to the virtual machine
