@@ -46,7 +46,7 @@ Then, we are able to create the bundle
 ```
 ./xmipp tar Sources br=release-YY.ZZ
 ```
-A `xmippSrc-vX.YY.ZZ.tgz` should be crated, where `YY.ZZ` is according to the version info set above. 
+A `xmippSrc-vX.YY.ZZ.tgz` should be created, where `YY.ZZ` is according to the version info set above. 
 
 ### Test the archive in the Scipion
 
