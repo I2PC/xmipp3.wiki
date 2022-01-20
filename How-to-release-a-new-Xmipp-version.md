@@ -2,6 +2,7 @@ Let's assume that we want to make a new Xmipp version from the 'devel' branch wi
 
 ## Make release branches
 Create a branch where freeze the code and fix some minor bug before to upgrade the version for all Xmipp repositories. The usual name for that branch is `release-X.YY.ZZ`.
+ > Branches with 'release' word are protected, to unprotect it create a PR from an other branch and get the aprove from other developer
 
  > If some Xmipp repository has not to be uploaded (scipion-em-xmipp, xmipp, xmippViz, xmippCore), please make this `release-X.YY.ZZ` branch from the `master` one in order to make sure that the update from other repos is compatible. In this way, we will also be able to include some bug fixing during the release procedure.
 
