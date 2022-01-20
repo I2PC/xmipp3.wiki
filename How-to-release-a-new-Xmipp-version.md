@@ -52,7 +52,8 @@ A `xmippSrc-vX.YY.ZZ.tgz` should be created, where `YY.ZZ` is according to the v
 
 To test the archive, install new Scipion without Xmipp following the guide here:
 https://scipion-em.github.io/docs/docs/scipion-modes/how-to-install.html#
-First thing that needs to be done is to install Xmipp plugin.Follow the guide here: 
+
+First thing that needs to be done is to install Xmipp plugin. Follow the guide here: 
 https://scipion-em.github.io/docs/docs/scipion-modes/install-plugins-command-line
 
 Once the plugin is installed, you should see Xmipp sources available for installation:
