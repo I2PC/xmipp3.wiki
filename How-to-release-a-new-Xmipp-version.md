@@ -38,8 +38,8 @@ $scipionMASTER/scipion installp -p ./xmipp2release/src/scipion-em-xmipp --devel
 
 rm -rf $scipionMASTER/software/em/xmipp
 ln -s ~/xmipp2release/build $scipionMASTER/software/em/xmipp
-$scipionMASTER test --grep xmipp 
 
+$scipionMASTER test --grep xmipp 
 $scipionMASTER test xmipp3.tests.XXX
 $scipionMASTER test xmipp3.tests.XXY
 ```
