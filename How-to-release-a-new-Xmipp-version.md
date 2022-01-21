@@ -33,7 +33,8 @@ cd xmipp2release
 $scipionMASTER/scipion run ./xmipp all br=release-X.YY.ZZ N=8
 
 $scipionMASTER/scipion uninstallp -p scipion-em-xmipp
-$scipionMASTER/scipion installp -p ~/xmipp2release/src/scipion-em-xmipp --devel
+git checkout release-X.YY.ZZ
+$scipionMASTER/scipion installp -p ./xmipp2release/src/scipion-em-xmipp --devel
 
 rm -rf $scipionMASTER/software/em/xmipp
 ln -s ~/xmipp2release/build $scipionMASTER/software/em/xmipp
