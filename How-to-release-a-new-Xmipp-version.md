@@ -128,4 +128,3 @@ Probably, you want all the bug fixings during the release procedure also in the 
 
 To do so, **make a Pull Request from `release-X.MM.YY` to `devel`**.
 
-Once all code is migrated to `master` and `devel`, we are able to delete the branch.
