@@ -22,14 +22,18 @@ ln -s $(which -a gcc | head -n 1)  /usr/bin/gcc
 ln -s $(which -a g++ | head -n 1)  /usr/bin/g++
 ```
 
-**hdf5**
+**hdf5 trobleshorting**
 
 We recommend removing all hdf5 versions and install just `sudo yum install hdf5-devel`
-After installation of hdf5-devel, if Xmipp is not able to find it running ./xmipp, please verify that libhdf5* is in `/usr/lib64`, also verify that hdf5.h is in `/usr/include`. If true, please add those paths to the [xmipp.config](https://github.com/I2PC/xmipp/wiki/Xmipp-configuration-(version-20.07)) file as:
 
-`LIBDIRFLAGS= ... -L/usr/lib64`
-
-`INCDIRFLAGS= ... -I/usr/include`
+To do that: 
+```
+sudo yum remove hdf5
+sudo yum remove hdf5
+pip uninstall h5py
+```
+remove all files related to hdf5 in anaconda environment (anaconda/include/...) and install hdf5-devel
+`sudo yum install hdf5-devel`
 
 **Other dependencies**
 
