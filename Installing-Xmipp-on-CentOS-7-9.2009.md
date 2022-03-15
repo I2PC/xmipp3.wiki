@@ -24,7 +24,7 @@ ln -s $(which -a g++ | head -n 1)  /usr/bin/g++
 
 **hdf5 trobleshorting**
 
-We recommend removing all hdf5 versions and install just `sudo yum install hdf5-devel`. To do that: 
+We recommend removing all hdf5 versions and install just hdf5-devel. To do that: 
 ```
 sudo yum remove hdf5
 sudo yum remove hdf5
