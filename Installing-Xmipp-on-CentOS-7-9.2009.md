@@ -23,6 +23,7 @@ ln -s $(which -a g++ | head -n 1)  /usr/bin/g++
 ```
 
 **hdf5**
+
 We recommend removing all hdf5 versions and install just sudo yum install hdf5-devel
 After installation of hdf5-devel, if Xmipp is not able to find it running ./xmipp, please verify that libhdf5* is in `/usr/lib64`, also verify that hdf5.h is in `/usr/include`. If true, please add those paths to the [xmipp.config](https://github.com/I2PC/xmipp/wiki/Xmipp-configuration-(version-20.07)) file as:
 
