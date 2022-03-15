@@ -27,7 +27,7 @@ ln -s $(which -a g++ | head -n 1)  /usr/bin/g++
 We recommend removing all hdf5 versions and install just hdf5-devel. To do that: 
 ```
 sudo yum remove hdf5
-sudo yum remove hdf5
+sudo yum remove hdf5-devel
 pip uninstall h5py
 ```
 remove all files related to hdf5 in anaconda environment (anaconda/include/...) and install hdf5-devel
