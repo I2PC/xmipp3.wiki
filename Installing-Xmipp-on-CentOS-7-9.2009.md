@@ -30,7 +30,7 @@ sudo yum remove hdf5
 sudo yum remove hdf5-devel
 pip uninstall h5py
 ```
-remove all files related to hdf5 in _/usr/lib64/libhdf5*, /usr/include/hdf5*_ and _.../anaconda3/include_ and install hdf5-devel
+remove all files related to hdf5 in _/usr/lib64/libhdf5*, /usr/include/hdf5*_ and _.../anaconda3/include/hdf5*_ and install hdf5-devel
 `sudo yum install hdf5-devel`
 
 **Other dependencies**
