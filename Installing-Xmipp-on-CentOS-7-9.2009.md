@@ -22,7 +22,7 @@ ln -s $(which -a gcc | head -n 1)  /usr/bin/gcc
 ln -s $(which -a g++ | head -n 1)  /usr/bin/g++
 ```
 
-**hdf5 trobleshorting**
+**hdf5 troubleshooting**
 
 We recommend removing all hdf5 versions and install just hdf5-devel. To do that: 
 ```
