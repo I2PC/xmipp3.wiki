@@ -42,9 +42,9 @@ $scipionMASTER/scipion3 installp -p ./xmipp2release/src/scipion-em-xmipp --devel
 rm -rf $scipionMASTER/software/em/xmipp
 ln -s ~/xmipp2release/build $scipionMASTER/software/em/xmipp
 
-$scipionMASTER test --grep xmipp 
-$scipionMASTER test xmipp3.tests.XXX
-$scipionMASTER test xmipp3.tests.XXY
+$scipionMASTER scipion3 test --grep xmipp 
+$scipionMASTER scipion3 test xmipp3.tests.XXX
+$scipionMASTER scipion3 test xmipp3.tests.XXY
 ```
 If all goes well (no error should be in the tests, however we assume some ones... at least all those at [Buildbot](http://scipion-test.cnb.csic.es:9980/#/builders)) (look for Builders with Xmipp in the name) then, we can make the Xmipp bundle.
 
