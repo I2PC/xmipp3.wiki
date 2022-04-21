@@ -1,5 +1,8 @@
 Let's assume that we want to make a new Xmipp version from the 'devel' branch with a version name **X.YY.ZZ** where **X=3** (to keep the main version number to be able to sort the version as usual. Also to keep the name *xmipp3*), **YY=Year** of the release, **ZZ=Month** of release. Also, we name the version following Greek gods/goddess ([Apollo, Boreas...](https://www.gods-and-monsters.com/list-of-greek-gods-goddesses.html)), see the [TAGging section below](https://github.com/I2PC/scipion-em-xmipp/wiki/How-to-release-a-new-Xmipp-version#making-a-git-tag-and-promoting-the-code-to-master).
 
+### Create the release notes
+Add all the information about the release [here](https://github.com/I2PC/xmipp/blob/devel/CHANGELOG.md)
+
 ## Make release branches
 Create a branch where freeze the code and fix some minor bug before to upgrade the version for all Xmipp repositories. The usual name for that branch is `release-X.YY.ZZ`.
  > Branches with 'release' word are protected, to unprotect it create a PR from an other branch and get the aprove from other developer
@@ -13,8 +16,6 @@ There are three types of version tags. One is the plugin version (in sync with p
  * **Software version**: It must be set at `$XMIPP_BUNDLE/xmipp` --> [XMIPP_VERSION=X.YY.ZZ](https://github.com/I2PC/xmipp/blob/f152af31ff8ab6400b77c7fb513aa3319901b3a3/xmipp#L41). This version is used when the software is compiled and the `xmipp_version` is done, to create the end-of-installation token (`$XMIPP_HOME/vX.YY.ZZ`) and when the bundle is created using `./xmipp tar ...` with an automatic version.
  * **Linking version**:It must be set at `$XMIPP_BUNDLE/src/scipion-em-xmipp/xmipp3/__init__.py` --> [_currentVersion = 'X.YY.ZZ'](https://github.com/I2PC/scipion-em-xmipp/blob/c12a1115f268ec77edd34bf5c84e6ffad256a818/xmipp3/__init__.py#L41). This is used to find the binaries to install.
 
-### Create the release notes
-Add all the information about the release [here](https://github.com/I2PC/xmipp/blob/devel/CHANGELOG.md)
 
 ## Creating the Xmipp software bundle
 
