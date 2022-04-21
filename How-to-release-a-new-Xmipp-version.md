@@ -76,8 +76,9 @@ xmippSrc                 3.YY.ZZ.0[ ]
 ```
 Copy (overwrite) the compressed file `xmippSrc-vX.YY.ZZ.tgz` to the _/software/em_ path of the Scipion installation. Now install the binaries and run some test to verify that everything works.
 Typical problem is not matching version number in the _scipion-em-xmipp_ plugin.
-
-
+```
+./scipion3 installb xmippSrc
+```
 If all seems fine means that bundle `xmippSrc-vX.YY.ZZ.tgz` is compatible to work with the Scipion under `$scipionMASTER` and under the plugin at `~/xmipp2release/src/scipion-em-xmipp`, thus upload the `.tgz` to Nolan to be able to get it remotely. If you don't know how to do it, please [ask Scipion's people](mailto:scipion@cnb.csic.es).
 
 
