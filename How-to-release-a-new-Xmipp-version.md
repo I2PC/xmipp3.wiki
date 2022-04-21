@@ -132,5 +132,5 @@ Finally, **merge the Pull Requests at the 4 repositories** to conclude the relea
 ## Final considerations
 Probably, you want all the bug fixings during the release procedure also in the `devel` branch.
 
-To do so, **make a Pull Request from `release-X.MM.YY` to `devel`**.
+To do so, **make a Pull Request from `master` to `devel`**.
 
