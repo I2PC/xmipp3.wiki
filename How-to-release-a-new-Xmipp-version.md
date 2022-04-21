@@ -74,8 +74,7 @@ $ ./scipion3 installb
 ...
 xmippSrc                 3.YY.ZZ.0[ ]   
 ```
-Copy (overwrite) the compressed file `xmippSrc-vX.YY.ZZ.tgz` to the software/em path of the Scipion installation
-Now install the binaries and run some test to verify that everything works.
+Copy (overwrite) the compressed file `xmippSrc-vX.YY.ZZ.tgz` to the _/software/em_ path of the Scipion installation. Now install the binaries and run some test to verify that everything works.
 Typical problem is not matching version number in the _scipion-em-xmipp_ plugin.
 
 
