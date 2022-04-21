@@ -33,11 +33,11 @@ cd
 git clone https://github.com/I2PC/xmipp xmipp2release
 cd xmipp2release
 
-$scipionMASTER/scipion run ./xmipp all br=release-X.YY.ZZ N=8
+$scipionMASTER/scipion3 run ./xmipp all br=release-X.YY.ZZ N=8
 
-$scipionMASTER/scipion uninstallp -p scipion-em-xmipp
+$scipionMASTER/scipion3 uninstallp -p scipion-em-xmipp
 git checkout release-X.YY.ZZ
-$scipionMASTER/scipion installp -p ./xmipp2release/src/scipion-em-xmipp --devel
+$scipionMASTER/scipion3 installp -p ./xmipp2release/src/scipion-em-xmipp --devel
 
 rm -rf $scipionMASTER/software/em/xmipp
 ln -s ~/xmipp2release/build $scipionMASTER/software/em/xmipp
