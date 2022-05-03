@@ -11,6 +11,7 @@ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-8 50
 ```
 
 **Compiler (for CUDA 11.2 or without CUDA)**
+
 `sudo apt install gcc-10 g++-10`
 
 **Other dependencies**
