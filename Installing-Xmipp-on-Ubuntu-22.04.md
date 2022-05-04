@@ -16,7 +16,7 @@ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-8 50
 
 **GCC version compatible-11**
 
-GCC-11 is not supported currently. (undefined reference to `std::...). Please install gcc-10 or older
+GCC-11 is currently not supported. (undefined reference to `std::...). Please install gcc-10 or older
 `sudo apt install gcc-8 g++-8`
 
 
