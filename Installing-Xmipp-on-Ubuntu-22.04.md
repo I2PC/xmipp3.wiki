@@ -12,8 +12,11 @@ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-8 50
 
 **Compiler (for CUDA 11.2 or without CUDA)**
 
-`sudo apt install gcc-10 g++-10`
-
+```
+sudo apt install gcc-10 g++-10
+sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-10 50
+sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-10 50
+```
 **GCC version compatible-11**
 
 GCC-11 is currently not supported. (undefined reference to `std::...). Please install gcc-10 or older
