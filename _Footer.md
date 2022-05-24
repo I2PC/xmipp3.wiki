@@ -1,1 +1,1 @@
-developed by xmipp team
+_developed by xmipp team_
