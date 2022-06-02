@@ -19,7 +19,7 @@ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-10 50
 ```
 **GCC version compatible-11**
 
-GCC-11 is currently not supported. (undefined reference to `std::...). Please install gcc-10 or older
+GCC-11 has some problems in the installation; if appear: _undefined reference to `std::..._ Please follow those instructions: https://github.com/I2PC/xmipp/issues/583 or use gcc-10 or older
 
 
 **Other dependencies**
