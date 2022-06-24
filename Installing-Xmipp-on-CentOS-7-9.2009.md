@@ -35,7 +35,7 @@ remove all files related to hdf5 in _/usr/lib64/libhdf5*, /usr/include/hdf5*_ an
 
 **Other dependencies**
 
-`sudo yum install scons fftw-dev libopenmpi-devel libtiff-devel sqlite3-devel default-jdk git cmake python3-devel python3-tkinter wget libjpeg-devel java-1.8.0-openjdk-devel python3-numpy`
+`sudo yum install scons fftw-dev libopenmpi-devel libtiff-devel sqlite3-devel default-jdk git cmake python3 python3-devel python3-numpy python3-tkinter wget libjpeg-devel java-1.8.0-openjdk-devel libsq3-devel libzstd`
 
 
 ## Optional dependencies
