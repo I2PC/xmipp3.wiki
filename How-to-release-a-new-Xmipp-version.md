@@ -18,6 +18,7 @@ There are three types of version tags. One is the plugin version (in sync with p
 
  * **Linking version**:It must be set at `$XMIPP_BUNDLE/src/scipion-em-xmipp/xmipp3/__init__.py` --> [_currentVersion = 'X.YY.ZZ'](https://github.com/I2PC/scipion-em-xmipp/blob/c12a1115f268ec77edd34bf5c84e6ffad256a818/xmipp3/__init__.py#L41). This is used to find the binaries to install.
 
+* **XMIPP_VERNAME** Replace devel for the name of the release [here](https://github.com/I2PC/xmipp/blob/7e5aea662c93bbfbb6bcd3729850b95914a722f4/xmipp#L38)
 
 ## Creating the Xmipp software bundle
 
@@ -127,10 +128,10 @@ cd ~/xmipp2release
 ```
 we name the version following Greek gods ([Apollo, Boreas...](https://greekgodsandgoddesses.net/gods/))
 
-Finally, **merge the Pull Requests at the 4 repositories** to conclude the release!
+Finally, **merge the Pull Requests at the 4 repositories** to conclude the release! 
 
 ## Final considerations
 Probably, you want all the bug fixings during the release procedure also in the `devel` branch.
 
-To do so, **make a Pull Request from `release` to `devel`**.
+To do so, **make a Pull Request from `release` to `devel`**. Also replace the name of the version for devel[here](https://github.com/I2PC/xmipp/blob/7e5aea662c93bbfbb6bcd3729850b95914a722f4/xmipp#L38)
 
