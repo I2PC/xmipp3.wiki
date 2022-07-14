@@ -26,7 +26,7 @@ There are three types of version tags. One is the plugin version (in sync with p
 
 When the `release-X.YY.ZZ` branch is ready and all bugs seem fixed, **we must do a Pull Request** for each Xmipp repository from `release-X.YY.ZZ` to `master`. Once approved but **not merged yet**, we can start with the release procedure.
 
- > If the Pull Request contain conflicts, merge Marter into your release branch and resolve it.
+ > If the Pull Request contain conflicts, merge Master into your release branch and resolve it.
  > If the release only contain changes in the plugin (not in the rest of the Xmipp repositories), you can go to the next section below.
 
 Make sure that all is self-contained (keep in mind the rest of the Xmipp's repositories) and compatible with the current Scipion version. To do that, go for a fresh compilation as follow
@@ -56,7 +56,7 @@ First ensures that the new version info is well set at the [Xmipp main script](h
 
 Then, we are able to create the bundle
 ```
-./xmipp tar Sources br=release-YY.ZZ
+./xmipp tar Sources br=release-X.YY.ZZ
 ```
 A `xmippSrc-vX.YY.ZZ.tgz` should be created, where `YY.ZZ` is according to the version info set above. 
 
