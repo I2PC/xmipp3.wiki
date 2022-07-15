@@ -1,3 +1,5 @@
+Reviewed for version 20.07
+
 The main command `./xmipp` will try to make the properly configuration according to your system, generating a config file named `xmipp.conf`. Afterwards, XMIPP will be built. You can run `./xmipp config` to only set the configuration.
 
  * If your Xmipp is intended to run under **Scipion**, you should run `scipion3 run` as a wrapper (i.e. `scipion3 run ./xmipp` or `scipion3 run ./xmipp config`). However, Scipion's installation includes the Xmipp installation, by default.\
