@@ -1,16 +1,11 @@
 # Installing Xmipp on Ubuntu 22.04
 
 ## Required dependencies
-**Compiler (when using CUDA 10.2)**
-```
-sudo apt install gcc-8 g++-8
-sudo update-alternatives --remove-all gcc
-sudo update-alternatives --remove-all g++
-sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-8 50
-sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-8 50
-```
+**CUDA version**
 
-**Compiler (for CUDA 11.2 or without CUDA)**
+We recomend CUDA >=11.2. Older version requires an older gcc (gcc-8 or older)
+
+**Compiler**
 
 ```
 sudo apt install gcc-10 g++-10
