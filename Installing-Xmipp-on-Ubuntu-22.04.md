@@ -3,7 +3,7 @@
 ## Required dependencies
 **CUDA version**
 
-We recomend CUDA >=11.2. Older version requires an older gcc (gcc-8 or older)
+We recomend CUDA >=11.2. Older version of CUDA requires an older gcc (gcc-8 and could cause issues with the OS)
 
 **Compiler**
 
