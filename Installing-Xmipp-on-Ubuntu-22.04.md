@@ -1,9 +1,7 @@
 # Installing Xmipp on Ubuntu 22.04
 
 ## Required dependencies
-**CUDA version**
 
-We recomend CUDA >=11.2. Older version of CUDA requires an older gcc (gcc-8 could be difficult to install and cause issues with the OS)
 
 **Compiler**
 
@@ -25,6 +23,8 @@ GCC-11 has some problems in the installation; if appear: _undefined reference to
 
 ## Optional dependencies
 **CUDA**
+
+We recomend CUDA >=11.2. Older version of CUDA requires an older gcc (gcc-8 could be difficult to install and cause issues with the OS).
 Follow official [install instructions](https://developer.nvidia.com/cuda-toolkit-archive).
 We recommend you to follow the guide for installation of CUDA 11.4 (deb (local))
 
