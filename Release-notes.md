@@ -1,3 +1,5 @@
+
+***
 ## Release 3.22.07 - Helios
 
 ### Scripts Xmipp
@@ -79,7 +81,9 @@
   - Removed field shadowing
   - Destructors should not throw exceptions
 
-## Release 3.22.01 - Eris
+##
+
+ Release 3.22.01 - Eris
 
 
 - Updating to C++17
@@ -215,3 +219,6 @@ This release is the first one after a big re-factorization of the code in severa
  - [**Xmipp Software**](www.github.com/i2pc/xmipp): This repository contains image processing methods for cryo-EM, data management... (mostly coded in C++)
  - [**Xmipp Viz**](www.github.com/i2pc/xmippViz): This repository contains visualizations programs for cryo-EM data, such us Movies, Micrographs, Particles, Coordinates, stack of images... (coded in java).
  - [**Xmipp plugin**](www.github.com/i2pc/scipion-em-xmipp): This is the plugin to be installed in Scipion.
+
+
+
