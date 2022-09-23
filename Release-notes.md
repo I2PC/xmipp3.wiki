@@ -86,9 +86,7 @@
   - Removed field shadowing
   - Destructors should not throw exceptions
 
-##
-
- Release 3.22.01 - Eris
+## Release 3.22.01 - Eris
 
 
 - Updating to C++17
