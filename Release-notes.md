@@ -2,7 +2,7 @@
 * [Release 3.22.04 - Gaia](https://github.com/I2PC/xmipp/wiki/Release-notes#release-32204---Gaia)
 * [Release 3.22.01 - Eris](https://github.com/I2PC/xmipp/wiki/Release-notes#release-32201---eris)
 * [Release 3.21.06 - Caerus](https://github.com/I2PC/xmipp/wiki/Release-notes#release-32106---Caerus)
-* [Release 3.20.07 - Boreas](https://github.com/I2PC/xmipp/wiki/Release-notes#release-32007---boreas)
+* [Release 3.20.07 - Boreas](https://github.com/I2PC/xmipp/wiki/Release-notes#release-31904---boreas)
 
 ***
 ## Release 3.22.07 - Helios
