@@ -33,6 +33,7 @@ pip uninstall h5py
 remove all files related to hdf5 in:
 * `_/usr/lib64/libhdf5*_`
 *  `_/usr/include/hdf5*_ `
+*  `_/usr/lib/x86_64-linux-gnu/hdf5_*`
 *  `_.../anaconda3/include/H5*.h_ `
 *  `_.../anaconda3/include/hdf5*.h_ `
 *  `_.../anaconda3/lib/libhdf5*_ `
