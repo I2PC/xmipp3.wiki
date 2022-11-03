@@ -109,6 +109,10 @@ Install the Scipion-em-xmipp plugin directly from the Github:
 During the installation, the source file archive should be downloaded from Nolan.
 
 ### Update PyPi module
+New way:
+When the PR from release to master will be merged, one action will manage the update to pypi, also will create a tag that we hav to remove (will be managed in the next step)
+
+Old way:
 
 Ensures that the [release information](https://github.com/I2PC/scipion-em-xmipp/blob/fa78fc12536b814275b9a1790e3570f69bf5f0fd/setup.py#L43) is updated and match with those above.
 
