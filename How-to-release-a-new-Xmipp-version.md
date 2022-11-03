@@ -109,12 +109,14 @@ Install the Scipion-em-xmipp plugin directly from the Github:
 During the installation, the source file archive should be downloaded from Nolan.
 
 ### Update PyPi module
-New way:
-When the PR from release to master will be merged, one action will manage the update to pypi, also will create a tag that we hav to remove (will be managed in the next step)
-
-Old way:
-
 Ensures that the [release information](https://github.com/I2PC/scipion-em-xmipp/blob/fa78fc12536b814275b9a1790e3570f69bf5f0fd/setup.py#L43) is updated and match with those above.
+
+**New way:**
+
+Merge the PR from release to master, one action will manage the update to pypi, also will create a tag that we have to remove (will be managed in the next step)
+`git push --delete origin tagname`
+
+**Old way:**
 
 When all is checked, create and upload the Pypi module by (check [this](https://scipion-em.github.io/docs/docs/developer/creating-a-plugin#create-and-upload-distribution) for more information)
 Notice that you should have the Scipion virtual environment active.
@@ -138,7 +140,7 @@ cd ~/xmipp2release
 ```
 we name the version following Greek gods ([Apollo, Boreas...](https://greekgodsandgoddesses.net/gods/))
 
-Finally, **merge the Pull Requests at the 4 repositories** to conclude the release! 
+Finally, **merge the rest 3 Pull Requests** to conclude the release! 
 
 ## Final considerations
 Probably, you want all the bug fixings during the release procedure also in the `devel` branch.
