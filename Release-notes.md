@@ -13,7 +13,7 @@
   -  New Zernike3D programs
   -  angular_project_library: Report some error if there are no images in the range
   -  angular_discrete_assign.cpp: removing memory leak and uninitialized values
-  -  angular_distance: fixing condition to avoid iteration behind the end of the MD, in case when input data have different sizes, optimizied performance
+  -  angular_distance: fixing condition to avoid iteration behind the end of the MD, in case when input data have different sizes, optimized performance
   -  PdbReducePseudoatoms: produced pdb is one-based indexed
   -  xmipp_micrograph_automatic_picking: fixing memory leak
   -  Removal of an artifact of symmetrization related to the z pitch
@@ -27,18 +27,18 @@
   - Protocol center particles and Gl2d (all options): fix streaming
   - Protocol_create_3d_mask: allows volume Null=True
   - Protocol_reconstruct_fourier: Set pixel size
-  - GL2D static: correct bug
-  - Protocol_trigger_data: Fix bug
-  - Protocol_crop_resize: set sampling rate of mrc files when croping resizing volumes or particles
+  - GL2D static: bug fixing
+  - Protocol_trigger_data: bug fixing
+  - Protocol_crop_resize: set sampling rate of mrc files when cropping resizing volumes or particles
 
   - **New tests:** deep_hand, pick_noise, screen_deep_learning, ResolutionBfactor
   - Fixed TestHighres test
   
   ### Installation and user guide
-  - Bugs fixed returning errors
+  - Various bug fixing
   - More information about hdf5 library
-  - Updating CUDA - GCC compability. Added CUDA 11.7 (no tested)
-  - Update Readme
+  - Updating CUDA - GCC compability. Added CUDA 11.7 (not tested)
+  - Updating Readme
   
   ### Others
   - Performance optimization (metadata binding)
