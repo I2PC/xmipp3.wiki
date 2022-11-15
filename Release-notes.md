@@ -16,6 +16,7 @@
   -  angular_distance: Fixing condition to avoid iteration behind the end of the MD in cases when input data have different sizes. Optimized performance
   -  Pdb_reduce_pseudoatoms: Produced pdb is one-based indexed
   -  xmipp_micrograph_automatic_picking: Fixing memory leak
+  -  subtract_projection: Fixed several bugs (improved results), added circular mask to avoid edge artifacts, added option to boost particles instead of subtract
 
 
   ### Protocols scipion-em-xmipp
@@ -30,6 +31,7 @@
   - GL2D static: Bug fixing
   - Protocol_trigger_data: Bug fixing
   - Protocol_crop_resize: Set sampling rate of mrc files when cropping resizing volumes or particles
+  - subtract_projection: New protocol for boosting particles. Add protocol to wizard XmippParticleMaskRadiusWizard as now the protocol uses it
 
   - **New tests:** deep_hand, pick_noise, screen_deep_learning, resolution_B_factor
   - Fixed TestHighres test
