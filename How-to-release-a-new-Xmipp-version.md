@@ -136,12 +136,14 @@ after **`-c` flag have to be the lowest Scipion's compatible version** (e.g. `"s
 
 After concluding the two section above, the new Xmipp version is already released. Congrats! Publish it in mailing list, Twitter... but also we want to keep this checkpoint in the git history by a TAG and we must promote the code to the master branch:
 
+
 ```
 cd ~/xmipp2release
 ./xmipp git tag 'vX.YY.ZZ-GreekGod'   # replace GreekGod for one in the list below
 ./xmipp git push origin 'vX.YY.ZZ-GreekGod'
 ```
 we name the version following Greek gods ([Apollo, Boreas...](https://greekgodsandgoddesses.net/gods/))
+ > If you have no permissions to push, clone each repository with `git clone git@github.com:I2PC/xmippCore.git`
 
 Finally, **merge the rest 3 Pull Requests** to conclude the release! 
 
