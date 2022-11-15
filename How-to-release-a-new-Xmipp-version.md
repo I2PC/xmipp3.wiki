@@ -3,6 +3,9 @@ Let's assume that we want to make a new Xmipp version from the 'devel' branch wi
 ### Create the release notes
 Add all the information about the release [here](https://github.com/I2PC/xmipp/blob/devel/CHANGELOG.md)
 
+### Schedule the releasing
+Prepare everything, but post the release at the beginning of your workday.
+
 ## Make release branches
 Create a branch where freeze the code and fix some minor bug before to upgrade the version for all Xmipp repositories. The usual name for that branch is `release-X.YY.ZZ`.
  > Branches with 'release' word are protected, to unprotect it create a PR from an other branch and get the aprove from other developer
