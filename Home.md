@@ -8,6 +8,7 @@ If you don't find an answer to your question, please contact us at `i2pc@cnb.csi
 * [Checkout to a specific date](https://github.com/I2PC/xmipp/wiki/Checkout-to-a-specific-date)
 * [Compilling Xmipp with Matlab](https://github.com/I2PC/xmipp/wiki/Compilling-Xmipp-with-Matlab)
 * [DeepRes local resolution](https://github.com/I2PC/xmipp/wiki/DeepRes-local-resolution)
+* [Deprecating programs](https://github.com/I2PC/xmipp/wiki/Deprecating-programs)
 * [FSO Fourier Shell Occupancy](https://github.com/I2PC/xmipp/wiki/FSO---Fourier-Shell-Occupancy)
 * [How to release a new Xmipp version](https://github.com/I2PC/xmipp/wiki/How-to-release-a-new-Xmipp-version)
 * [Installing Xmipp on CentOS 7 9.2009](https://github.com/I2PC/xmipp/wiki/Installing-Xmipp-on-CentOS-7-9.2009)
