@@ -10,5 +10,5 @@ Go to the legacy folder and
 - Search in the _applications/programs_ folder, the folder of your program
 - Search in _libraries_ folder the script of your program
 - The most of the programs deprecated had a test, go to the commit and search in _tests_programs_xmipp.py_ the test of your program
-- The las step is to remove the program recovered from this list (see listDeprecatedFiles() in utils.py)
+- The last step is to remove the program recovered from this list (see listDeprecatedFiles() in utils.py)
 
