@@ -24,6 +24,7 @@ There are three types of version tags. One is the plugin version (in sync with p
 * **XMIPP_VERNAME** Replace devel for the name of the release [here](https://github.com/I2PC/xmipp/blob/7e5aea662c93bbfbb6bcd3729850b95914a722f4/xmipp#L38)
 
 * Replace the logo for the protocols: replace [scipion-em-xmipp](https://github.com/I2PC/scipion-em-xmipp)/[xmipp3](https://github.com/I2PC/scipion-em-xmipp/tree/devel/xmipp3)/xmipp_logo.png (in devel is the devel version of the image) for xmipp_logo_original.png
+* Review the status of each protocol (_devStatus), maybe some change from New to Production, or production to updated...
 
 ## Creating the Xmipp software bundle
 
