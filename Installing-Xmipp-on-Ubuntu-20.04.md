@@ -18,6 +18,8 @@ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-8 50
 
 `sudo apt install -y libfftw3-dev libopenmpi-dev libhdf5-dev python3-numpy python3-dev libtiff5-dev libsqlite3-dev default-jdk git cmake`
 
+`pip install scons numpy`
+
 ## Optional dependencies
 **CUDA**
 Follow official [install instructions](https://developer.nvidia.com/cuda-toolkit-archive).
