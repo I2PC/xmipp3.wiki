@@ -25,7 +25,7 @@ Visit also: [Deprecating programs](https://github.com/I2PC/xmipp/wiki/Deprecatin
 * [volume_pca](https://github.com/I2PC/xmipp/pull/685/commits/ab6d6a3fb22ca76ae2cd7e83e14bd7297451ffbb)
 * [volume_validate_pca](https://github.com/I2PC/xmipp/pull/685/commits/49b81a5cc9fbf0a1c1f3c1cf64507bcbd5faabef)
 * [work_test](https://github.com/I2PC/xmipp/pull/685/commits/6f4d9836e053e6d91a2ed3676a72616db79ea723)
-* [6f4d983](https://github.com/I2PC/xmipp/pull/685/commits/6f4d9836e053e6d91a2ed3676a72616db79ea723)
+* [work_test ](https://github.com/I2PC/xmipp/pull/685/commits/6f4d9836e053e6d91a2ed3676a72616db79ea723)
 * [evaulate_coordinates](https://github.com/I2PC/xmipp/pull/685/commits/fc71c44666c1e1f81e2fbf7659d5a6124a05b20e)
 * [extract_subset](https://github.com/I2PC/xmipp/pull/685/commits/da817a41e1189d258bc4d0356bbdb09b9794b1f8)
 * [image_separate_objects](https://github.com/I2PC/xmipp/pull/685/commits/8145ac33c1f1de7decebaa5200edd5bd158ad49d)
