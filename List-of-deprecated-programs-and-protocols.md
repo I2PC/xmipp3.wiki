@@ -40,5 +40,5 @@ Visit also: [Deprecating programs](https://github.com/I2PC/xmipp/wiki/Deprecatin
 * protocol_mltomo
 * protocol_movie_average
 * protocol_subtract_projection
-* protocol_deep_align
+* [protocol_deep_align](https://github.com/I2PC/scipion-em-xmipp/pull/614/commits/497f1f3596a78a35d58c8b9baebc07e78f311e48)
 * protocol_reconstruct_heterogeneous + protocol_metaprotocol_create_output + protocol_metaprotocol_discrete_heterogeneity_scheduler
