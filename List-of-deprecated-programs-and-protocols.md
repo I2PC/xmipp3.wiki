@@ -38,6 +38,6 @@ Visit also: [Deprecating programs](https://github.com/I2PC/xmipp/wiki/Deprecatin
 * [gpu_correlation, gpu_utils](https://github.com/I2PC/xmipp/pull/685/commits/ad7e9e24c0da30cc262e4f943adbc713eaad0596)
 
 ### List of deprecated protocols
-protocol_mltomo
-protocol_movie_average
-protocol_subtract_projection
+* protocol_mltomo
+* protocol_movie_average
+* protocol_subtract_projection
