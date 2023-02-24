@@ -1,5 +1,5 @@
 Visit also: [Deprecating programs](https://github.com/I2PC/xmipp/wiki/Deprecating-programs)
-
+### List of deprecated programs
 * [angular_distribution_show](https://github.com/I2PC/xmipp/pull/685/commits/a3e0e05a1cf38abe4a738f08e63d975044fcb647)
 * [apropos](https://github.com/I2PC/xmipp/pull/685/commits/9abe9264682c38d19d3cf2d56cda5d78bca6e5d1)
 * [ctf_correct_idr](https://github.com/I2PC/xmipp/pull/685/commits/0d5a5e64efb7fda5c238b896dcdf65f0f89ef700)
@@ -36,3 +36,8 @@ Visit also: [Deprecating programs](https://github.com/I2PC/xmipp/wiki/Deprecatin
 * [xray_psf_create](https://github.com/I2PC/xmipp/pull/685/commits/02d88619b5594712bfea6512b8e34322956cdc4d)
 * [xray_reconstruct_art](https://github.com/I2PC/xmipp/pull/685/commits/aa7fba573ff15fca4f342a9261bc12f798308144)
 * [gpu_correlation, gpu_utils](https://github.com/I2PC/xmipp/pull/685/commits/ad7e9e24c0da30cc262e4f943adbc713eaad0596)
+
+### List of deprecated protocols
+protocol_mltomo
+protocol_movie_average
+protocol_subtract_projection
