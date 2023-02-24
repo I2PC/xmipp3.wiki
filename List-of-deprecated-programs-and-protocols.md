@@ -2,6 +2,7 @@ Visit also: [Deprecating programs](https://github.com/I2PC/xmipp/wiki/Deprecatin
 ### List of deprecated programs
 * [angular_distribution_show](https://github.com/I2PC/xmipp/pull/685/commits/a3e0e05a1cf38abe4a738f08e63d975044fcb647)
 * [apropos](https://github.com/I2PC/xmipp/pull/685/commits/9abe9264682c38d19d3cf2d56cda5d78bca6e5d1)
+* [classify_significant](https://github.com/I2PC/xmipp/pull/716/commits/1d8968268aa353a89d37bec1f5c3e23cf2bb1fa2)
 * [ctf_correct_idr](https://github.com/I2PC/xmipp/pull/685/commits/0d5a5e64efb7fda5c238b896dcdf65f0f89ef700)
 * [ctf_create_ctfdat](https://github.com/I2PC/xmipp/pull/685/commits/6ee3dbfabe4f4dfea6eb5607d132adafb9dbc868)
 * [ctf_show](https://github.com/I2PC/xmipp/pull/685/commits/634a48ec7c4d9470b73c59ceedba9ee2de7c69fe)
@@ -39,3 +40,5 @@ Visit also: [Deprecating programs](https://github.com/I2PC/xmipp/wiki/Deprecatin
 * protocol_mltomo
 * protocol_movie_average
 * protocol_subtract_projection
+* protocol_deep_align
+* protocol_reconstruct_heterogeneous + protocol_metaprotocol_create_output + protocol_metaprotocol_discrete_heterogeneity_scheduler
