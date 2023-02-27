@@ -6,6 +6,7 @@ Visit also: [Deprecating programs](https://github.com/I2PC/xmipp/wiki/Deprecatin
 * [ctf_correct_idr](https://github.com/I2PC/xmipp/pull/685/commits/0d5a5e64efb7fda5c238b896dcdf65f0f89ef700)
 * [ctf_create_ctfdat](https://github.com/I2PC/xmipp/pull/685/commits/6ee3dbfabe4f4dfea6eb5607d132adafb9dbc868)
 * [ctf_show](https://github.com/I2PC/xmipp/pull/685/commits/634a48ec7c4d9470b73c59ceedba9ee2de7c69fe)
+* [DeepAlign](https://github.com/I2PC/xmipp/pull/721/commits/3864711d5e8aa8fb04e6285695c8d5a3f132927b)
 * [idr_xray_tomo](https://github.com/I2PC/xmipp/pull/685/commits/ccdd7589347ba95de488d91a9db7df1806e8f241)
 * [image_common_lines](https://github.com/I2PC/xmipp/pull/685/commits/b243f01522377e6364bea13df5295e886e15ec23)
 * [metadata_convert_to_spider](https://github.com/I2PC/xmipp/pull/685/commits/235c9e934673bda81285cf3afc0fa260d6ed4cd2)
