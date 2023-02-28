@@ -18,6 +18,7 @@ If you don't find an answer to your question, please contact us at `i2pc@cnb.csi
 * [Installing Xmipp on Ubuntu 18.04](https://github.com/I2PC/xmipp/wiki/Installing-Xmipp-on-Ubuntu-18.04)
 * [Installing Xmipp on Ubuntu 20.04](https://github.com/I2PC/xmipp/wiki/Installing-Xmipp-on-Ubuntu-20.04)
 * [Installing Xmipp on Ubuntu 22.04](https://github.com/I2PC/xmipp/wiki/Installing-Xmipp-on-Ubuntu-22.04)
+* [Linking Xmipp to Scipion Troubleshooting](https://github.com/I2PC/xmipp/wiki/Linking-Xmipp-to-Scipion-Troubleshooting)
 * [List of deprecated programs and protocols](https://github.com/I2PC/xmipp/wiki/List-of-deprecated-programs-and-protocols)
 * [Migrating branches from nonPluginized Scipion to the new Scipion Xmipp structure](https://github.com/I2PC/xmipp/wiki/Migrating-branches-from-nonPluginized-Scipion-to-the-new-Scipion-Xmipp-structure)
 * [Python3 transition issues](https://github.com/I2PC/xmipp/wiki/Python3-transition-issues)
