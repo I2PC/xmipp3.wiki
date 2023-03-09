@@ -148,6 +148,9 @@ we name the version following Greek gods ([Apollo, Boreas...](https://greekgodsa
 
 Finally, **merge the rest 3 Pull Requests** to conclude the release! 
 
+## xmippTomo wants a release
+xmippTomo will have a release syncronized qith the release of Xmipp. To do that create a branch (release_3....) from devel, edit the [xmipptomo/__init__.py](https://github.com/I2PC/scipion-em-xmipptomo/pull/118/files#diff-a2df3bcb36a6120ad93308737e1c6ff4200936396e7aedd5b0debc62752c03e2) versi0n number and writhe the same of the Xmipp, the last digit mst be .0. Be sure you have all the changes in your local path (git pull). Create a PR from your branch to master. When it will be merged, the action will create the tag and upload the version to pypi.
+
 ## Final considerations
 Probably, you want all the bug fixings during the release procedure also in the `devel` branch.
 
