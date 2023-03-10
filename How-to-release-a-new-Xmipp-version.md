@@ -117,7 +117,7 @@ Ensures that the [release information](https://github.com/I2PC/scipion-em-xmipp/
 
 **New way:**
 
-Merge the PR from release to master, one action will manage the update to pypi, also will create a tag that we have to remove (will be managed in the next step)
+Merge in scipìon-em-xmipp the PR from  release to master, one action will manage the update to pypi, also will create a tag that we have to remove (will be managed in the next step)
 `git push --delete origin tagname`
 
 **Old way:**
@@ -148,7 +148,7 @@ we name the version following Greek gods ([Apollo, Boreas...](https://greekgodsa
 
 Finally, **merge the rest 3 Pull Requests** to conclude the release! 
 
-## xmippTomo wants a release
+## XmippTomo wants a release
 XmippTomo wants a release syncronized with the release of Xmipp. To do that:
 1. Create a branch (release_3....) from devel
 2. Edit the [xmipptomo/__init__.py](https://github.com/I2PC/scipion-em-xmipptomo/pull/118/files#diff-a2df3bcb36a6120ad93308737e1c6ff4200936396e7aedd5b0debc62752c03e2) version number and writhe the same of the Xmipp, the last digit mst be .0. 
