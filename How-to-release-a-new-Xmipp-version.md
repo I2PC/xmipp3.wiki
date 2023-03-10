@@ -117,7 +117,9 @@ Ensures that the [release information](https://github.com/I2PC/scipion-em-xmipp/
 **New way:**
 
 Merge in scipìon-em-xmipp the PR from  release to master, one action will manage the update to pypi, also will create a tag that we have to remove (will be managed in the next step)
+`git tag -d tagname`
 `git push --delete origin tagname`
+ > If you have no permissions to push, clone each repository with `git clone git@github.com:I2PC/scipion-em-xmipp.git` `git clone git@github.com:I2PC/xmippCore.git`
 
 **Old way:**
 
