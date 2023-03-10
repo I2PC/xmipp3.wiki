@@ -37,7 +37,6 @@ Make sure that all is self-contained (keep in mind the rest of the Xmipp's repos
 
 (*We assume that the current version of Scipion is installed in `$scipionMASTER`.*)
 ```
-cd
 git clone git@github.com:I2PC/xmipp.git xmipp2release
 cd xmipp2release
 
