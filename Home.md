@@ -9,7 +9,7 @@ If you don't find an answer to your question, please contact us at `i2pc@cnb.csi
 * [Compiler](https://github.com/I2PC/xmipp/wiki/Compiler)
 * [Compilling Xmipp with Matlab](https://github.com/I2PC/xmipp/wiki/Compilling-Xmipp-with-Matlab)
 * [DeepRes local resolution](https://github.com/I2PC/xmipp/wiki/DeepRes-local-resolution)
-* [Deprecating programs](https://github.com/I2PC/xmipp/wiki/Deprecating-programs)
+* [Deprecating programs and protocols](https://github.com/I2PC/xmipp/wiki/Deprecating-programs-and-protocols)
 * [FSO Fourier Shell Occupancy](https://github.com/I2PC/xmipp/wiki/FSO---Fourier-Shell-Occupancy)
 * [HDF5 Troubleshooting](https://github.com/I2PC/xmipp/wiki/HDF5-Troubleshooting)
 * [How to release a new Xmipp version](https://github.com/I2PC/xmipp/wiki/How-to-release-a-new-Xmipp-version)
