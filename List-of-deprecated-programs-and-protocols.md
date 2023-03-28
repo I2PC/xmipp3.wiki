@@ -46,3 +46,8 @@ Visit also: [Deprecating programs](https://github.com/I2PC/xmipp/wiki/Deprecatin
 * [protocol_reconstruct_heterogeneous](https://github.com/I2PC/scipion-em-xmipp/pull/614/commits/f5844c0207d9f74a30f0e0afbbf0868207460836)
 * [protocol_metaprotocol_create_output](https://github.com/I2PC/scipion-em-xmipp/pull/614/commits/f5844c0207d9f74a30f0e0afbbf0868207460836)
 * [protocol_metaprotocol_discrete_heterogeneity_scheduler](https://github.com/I2PC/scipion-em-xmipp/pull/614/commits/f5844c0207d9f74a30f0e0afbbf0868207460836)
+* [apply_deformation_zernike3d](https://github.com/I2PC/scipion-em-xmipp/commit/278996293f685995370ec80be5046c05677bf6ca)
+* [classify_kmeans2d](https://github.com/I2PC/scipion-em-xmipp/commit/6378a4ef7c8457b86dc14223ef39eab3d503b4fc)
+* [kmeans_clustering](https://github.com/I2PC/scipion-em-xmipp/commit/3f9333f5b2c056b2abea8ad751b7f8e216bc113a)
+* [rotational_spectra](https://github.com/I2PC/scipion-em-xmipp/commit/d032963d8b003e0b3c4c5df6d4bd306e4b3dea6c)
+* [particle_boxSize](https://github.com/I2PC/scipion-em-xmipp/pull/636/commits/ad2fa0e670282e86aafab13c5b11a79d4bdc11e0)
