@@ -37,6 +37,9 @@ Visit also: [Deprecating programs](https://github.com/I2PC/xmipp/wiki/Deprecatin
 * [xray_reconstruct_art](https://github.com/I2PC/xmipp/pull/685/commits/aa7fba573ff15fca4f342a9261bc12f798308144)
 * [gpu_correlation, gpu_utils](https://github.com/I2PC/xmipp/pull/685/commits/ad7e9e24c0da30cc262e4f943adbc713eaad0596)
 * [classify_significant](https://github.com/I2PC/xmipp/pull/716/commits/1d8968268aa353a89d37bec1f5c3e23cf2bb1fa2)
+* [classify_kmeans_2D](https://github.com/I2PC/xmipp/commit/7b67f9867f975123fdd4e87cc4735f67d455945b)
+* [rotational_spectra](https://github.com/I2PC/xmipp/commit/25569823281fa11f137b9d6ce15bc05bfdc73a6f)
+* [particle_boxsize](https://github.com/I2PC/xmipp/commit/7dacd2a74a0fc17e2956389f70b5cb9d5f519d97)
 
 ### List of deprecated protocols
 * protocol_mltomo
