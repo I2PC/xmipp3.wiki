@@ -3,11 +3,14 @@ Xmipp requires a cmake version 3.16 or above.
 ## Ubuntu
 If you have not installed cmake please
 
-`sudo apt-get install -y cmake`
+`sudo apt-get install -y cmake cmake-data`
 
 If you have an older version, to install the newest:
 
-`...`
+`sudo apt remove -y cmake cmake-data`
+`hash -r`
+`sudo apt-get install -y cmake cmake-data`
+`hash -r`
 
 ## Centos
 * `wget https://github.com/Kitware/CMake/releases/download/v3.17.3/cmake-3.17.3.tar.gz`
