@@ -7,7 +7,7 @@ If you have not installed cmake please
 
 If you have an older version, to install the newest:
 
-`sudo apt-get update  cmake`
+`...`
 
 ## Centos
 * `wget https://github.com/Kitware/CMake/releases/download/v3.17.3/cmake-3.17.3.tar.gz`
