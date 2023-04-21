@@ -1,6 +1,6 @@
 Xmipp requires a cmake version 3.16 or above.
 
-## Ubuntu
+## Ubuntu and Debian
 If you have not installed cmake please
 
 `sudo apt-get install -y cmake cmake-data`
