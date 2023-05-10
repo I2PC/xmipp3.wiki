@@ -22,6 +22,32 @@ ln -s $(which -a gcc | head -n 1)  /usr/bin/gcc
 ln -s $(which -a g++ | head -n 1)  /usr/bin/g++
 ```
 
+**compiler troubleshooting**
+
+An important part of avoiding the problems with compiling programs (such as Xmipp) is to upgrade to a decently recent GCC+G++ versions. This can be achieved by enabling what is called a "devtoolset" inside of CentOS.
+To do this, you must first enable the CentOS SCLo RH repository. Please ask your sysadmin to do this if you have no permission to do so or are in doubt.
+
+This can be done with:
+
+`sudo yum install centos-release-scl`
+
+Then, you can install it just by running:
+
+`sudo yum install devtoolset-10`
+
+After this, the needed binaries will be installed in `/opt/rh/devtoolset-10/root/usr/bin`
+You can then make it the default compiler by adding it as an alternative:
+
+`sudo update-alternatives --install /usr/bin/gcc gcc /opt/rh/devtoolset-10/usr/bin/gcc 10`
+
+The same must be done for g++ with: 
+
+`sudo update-alternatives --install /usr/bin/g++ g++ /opt/rh/devtoolset-10/usr/bin/g++ 10`
+Then, you can check the configuration with
+
+`sudo update-alternatives --config gcc` (same with g++) to check that gcc-10 and g++-10 are in use
+
+
 **hdf5 troubleshooting**
 
 We recommend removing all hdf5 versions and install just hdf5-devel. To do that: 
