@@ -6,5 +6,7 @@ The package pyvistaqt installed by an old version of the plugin flexutils has a 
 
 `pip uninstall pyvistaqt`
 
-`conda install -c conda-forge pyvistaqt=0.4.0`
+`pip install pyvistaqt=0.4.0`
+
+If there is any plugin that require pyvistaqt ([scipion-em-tomoviz](https://github.com/scipion-em/scipion-em-tomoviz)), please update it
 
