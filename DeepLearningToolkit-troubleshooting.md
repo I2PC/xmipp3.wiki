@@ -4,5 +4,7 @@ The package pyvistaqt installed by an old version of the plugin flexutils has a 
 
 `conda activate scipion3`
 
+`pip uninstall pyvistaqt`
+
 `conda install -c conda-forge pyvistaqt=0.4.0`
 
