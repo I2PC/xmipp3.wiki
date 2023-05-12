@@ -29,8 +29,17 @@ To install cmake
 
 ## Older Ubuntu (18.0.4)
 
-`wget -O - https://apt.kitware.com/keys/kitware-archive-latest.asc 2>/dev/null | sudo apt-key add -`
+To update gcc from v7
+* `sudo apt-get remove gcc-7`
+* `sudo apt-get install gcc-8`
+* `sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-8 800 --slave /usr/bin/g++ g++ /usr/bin/g++-8`
 
-`sudo apt-add-repository 'deb https://apt.kitware.com/ubuntu/ bionic main'`
+To Update Cmake
 
-`sudo apt-get update`
+* `wget -O - https://apt.kitware.com/keys/kitware-archive-latest.asc 2>/dev/null | sudo apt-key add -`
+
+* `sudo apt-add-repository 'deb https://apt.kitware.com/ubuntu/ bionic main'`
+
+* `sudo apt-get update`
+
+
