@@ -1,5 +1,5 @@
 We sometimes see issues regarding the HDF5 dependency.
-We recommend removing all hdf5 versions and install just hdf5-devel. To do that:
+We recommend removing all hdf5 versions and install just hdf5-devel. To do that (Ubuntu-Debian systems):
 ```
 sudo apt remove hdf5
 sudo apt remove hdf5-devel
