@@ -11,5 +11,5 @@ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-8 50
 sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-8 50
 ```
 
-**Note:** f you compiled Xmipp with a GCC/G++ version, and you change the compiler version, you will need to run 
+**Note:** If you compiled Xmipp with a GCC/G++ version, and you change the compiler version, you will need to run 
 `./xmipp cleanAll` before compiling again in case you need to.
