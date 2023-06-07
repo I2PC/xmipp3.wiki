@@ -7,7 +7,7 @@ If you don't find an answer to your question, please contact us at `i2pc@cnb.csi
 
 * [Checkout to a specific date](https://github.com/I2PC/xmipp/wiki/Checkout-to-a-specific-date)
 * [Cmake update and install](https://github.com/I2PC/xmipp/wiki/Cmake-update-and-install)
-* [Cmake troubleshoting] (https://github.com/I2PC/xmipp/wiki/Cmake-troubleshoting)
+* [Cmake troubleshoting](https://github.com/I2PC/xmipp/wiki/Cmake-troubleshoting)
 * [Compiler](https://github.com/I2PC/xmipp/wiki/Compiler)
 * [Compilling Xmipp with Matlab](https://github.com/I2PC/xmipp/wiki/Compilling-Xmipp-with-Matlab)
 * [DeepRes local resolution](https://github.com/I2PC/xmipp/wiki/DeepRes-local-resolution)
