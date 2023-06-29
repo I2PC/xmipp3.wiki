@@ -20,17 +20,24 @@ The DeepLearningToolkit is a set of enviroments populated with several libraries
 > *    pip
 > *    numpy==1.23
 
-
 * xmipp_MicCleaner
 > * Protocols ussing it: deepMicrographScreen
 > *    python=3.6
 > *    micrograph-cleaner-em=0.35
+
 * xmipp_deepEMhancer
 > * Protocols ussing it: protocol_deepEMhancer
 > *    python=3.6
 > *    deepemhancer=0.12
 > *    numba=0.45
+
 * xmipp_pyTorch
-> * Protocols ussing it: deepMicrographScreen
-> *    python=3.6
-> *    micrograph-cleaner-em=0.35
+> * Protocols ussing it: _deepHand
+> *   python=3.8
+> *   numpy=1.23
+> *   mrcfile=1.4.3
+> *   kornia=0.6.12
+> *   starfile=0.4.12
+> *   pytorch==1.11
+> *   pytorch-cuda=11.7
+> *   torchvision=0.12
