@@ -1,5 +1,9 @@
 The DeepLearningToolkit is a set of enviroments populated with several libraries related to deep learning and allow to run protocols how require deep learning tools. All of them are available for GPU or CPU only ( the installator 'll detect your configuraction)
- All the enviroments are:
+
+## How to install
+
+## List enviroments
+
 
 * xmipp_DLTK_v0.3 
 > * Protocols ussing it: screen_deeplearning, deep_denoising, resolution_deepres, screen_deepConsensus
