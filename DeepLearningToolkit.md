@@ -1,8 +1,10 @@
-The DeepLearningToolkit is a set of enviroments populated with several libraries related to deep learning and allow to run protocols how require deep learning tools. All of them are available for GPU or CPU only ( the installator 'll detect your configuraction)
+The DeepLearningToolkit is a set of environments populated with several libraries related to deep learning and allows running protocols on Scipion which require deep learning tools. All of them are available for GPU or CPU only (the installator'll detect your configuraction)
 
 ## How to install
+Run `scipion3 installb deepLearningToolkit`
+It could take more than 30 minutes. To speedup  the installation (we experienced a x4 speedup) we propose to use libmamba solver. It is only available for conda >=4.12 and has to be installed and setup on your conda installation. For more details, please visit: https://www.anaconda.com/blog/a-faster-conda-for-a-growing-community
 
-## List enviroments
+## List environments
 
 
 * xmipp_DLTK_v0.3 
@@ -45,3 +47,6 @@ The DeepLearningToolkit is a set of enviroments populated with several libraries
 > *   pytorch==1.11
 > *   pytorch-cuda=11.7
 > *   torchvision=0.12
+
+## Troubleshootings
+Visit: https://github.com/I2PC/xmipp/wiki/DeepLearningToolkit-troubleshooting
