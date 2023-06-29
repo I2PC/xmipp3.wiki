@@ -49,5 +49,5 @@ It could take more than 30 minutes. To speedup  the installation (we experienced
 > *   pytorch-cuda=11.7
 > *   torchvision=0.12
 
-## Troubleshootings
-Visit: https://github.com/I2PC/xmipp/wiki/DeepLearningToolkit-troubleshooting
+## Troubleshooting
+Visit: [troubleshooting](https://github.com/I2PC/xmipp/wiki/DeepLearningToolkit-troubleshooting)  https://github.com/I2PC/xmipp/wiki/DeepLearningToolkit-troubleshooting
