@@ -50,4 +50,4 @@ It could take more than 30 minutes. To speedup  the installation (we experienced
 > *   torchvision=0.12
 
 ## Troubleshooting
-Visit: [troubleshooting](https://github.com/I2PC/xmipp/wiki/DeepLearningToolkit-troubleshooting)  https://github.com/I2PC/xmipp/wiki/DeepLearningToolkit-troubleshooting
+Visit: [troubleshooting](https://github.com/I2PC/xmipp/wiki/DeepLearningToolkit-troubleshooting)  
