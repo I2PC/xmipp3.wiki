@@ -39,7 +39,7 @@ It could take more than 30 minutes. To speedup the installation we propose to us
 > *    numba=0.45
 
 * xmipp_pyTorch
-> * Protocols ussing it: _deepHand
+> * Protocols ussing it: deepHand
 > *   python=3.8
 > *   numpy=1.23
 > *   mrcfile=1.4.3
