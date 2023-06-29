@@ -2,6 +2,7 @@ The DeepLearningToolkit is a set of environments populated with several librarie
 
 ## How to install
 Run `scipion3 installb deepLearningToolkit`
+
 It could take more than 30 minutes. To speedup  the installation (we experienced a x4 speedup) we propose to use libmamba solver. It is only available for conda >=4.12 and has to be installed and setup on your conda installation. For more details, please visit: https://www.anaconda.com/blog/a-faster-conda-for-a-growing-community
 
 ## List environments
