@@ -54,3 +54,4 @@ Visit also: [Deprecating programs](https://github.com/I2PC/xmipp/wiki/Deprecatin
 * [kmeans_clustering](https://github.com/I2PC/scipion-em-xmipp/commit/3f9333f5b2c056b2abea8ad751b7f8e216bc113a)
 * [rotational_spectra](https://github.com/I2PC/scipion-em-xmipp/commit/d032963d8b003e0b3c4c5df6d4bd306e4b3dea6c)
 * [particle_boxSize](https://github.com/I2PC/scipion-em-xmipp/pull/636/commits/ad2fa0e670282e86aafab13c5b11a79d4bdc11e0)
+* [protocol_split_volume_hierarchical_cluster](https://github.com/I2PC/scipion-em-xmipp/pull/700/commits/9c4ac348585841aaaf3c44c0cef7982a3f10a8fc)
