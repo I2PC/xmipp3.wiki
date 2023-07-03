@@ -12,7 +12,7 @@ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-10 50
 ```
 **GCC-11 version compatible**
 
-We have experienced GCC-11 some problems in the installation; if appear: _undefined reference to `std::..._ Please follow those instructions: https://github.com/I2PC/xmipp/issues/583 or use gcc-10 or older
+GCC-11 is compatible with Xmipp but we have experienced GCC-11 some problems in the installation; if appear: _undefined reference to `std::..._ Please follow those instructions: https://github.com/I2PC/xmipp/issues/583 or use gcc-10 or older
 
 
 **Other dependencies**
