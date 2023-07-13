@@ -17,9 +17,9 @@ There are three types of version tags. One is the plugin version (in sync with p
 
  * **Software version**: It must be set at `$XMIPP_BUNDLE/xmipp` --> [XMIPP_VERSION=X.YY.ZZ](https://github.com/I2PC/xmipp/blob/f152af31ff8ab6400b77c7fb513aa3319901b3a3/xmipp#L41). This version is used when the software is compiled and the `xmipp_version` is done, to create the end-of-installation token (`$XMIPP_HOME/vX.YY.ZZ`) and when the bundle is created using `./xmipp tar ...` with an automatic version.
 
- * **Pypi version**: `$XMIPP_BUNDLE/src/scipion-em-xmipp/setup.py` --> `__version__`. It is got from `__init__.py`. This is in sync with [the pypi versions](https://pypi.org/project/scipion-em-xmipp/#history) since this version is used when the pypi module is created and uploaded.
 
- * **Linking version**:It must be set at `$XMIPP_BUNDLE/src/scipion-em-xmipp/xmipp3/__init__.py` --> [_currentVersion = 'X.YY.ZZ'](https://github.com/I2PC/scipion-em-xmipp/blob/c12a1115f268ec77edd34bf5c84e6ffad256a818/xmipp3/__init__.py#L41). This is used to find the binaries to install.
+
+ * **Linking version**:It must be set at `$XMIPP_BUNDLE/src/scipion-em-xmipp/xmipp3/__init__.py` --> [_currentVersion = 'X.YY.ZZ'](https://github.com/I2PC/scipion-em-xmipp/blob/c12a1115f268ec77edd34bf5c84e6ffad256a818/xmipp3/__init__.py#L41). This is used to find the binaries to install. This is also in sync with [the pypi versions](https://pypi.org/project/scipion-em-xmipp/#history) since this version is used when the pypi module is created and uploaded.
 
 * **XMIPP_VERNAME** Replace devel for the name of the release [here](https://github.com/I2PC/xmipp/blob/7e5aea662c93bbfbb6bcd3729850b95914a722f4/xmipp#L38)
 
