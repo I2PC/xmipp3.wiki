@@ -34,5 +34,4 @@ If you don't find an answer to your question, please contact us at `i2pc@cnb.csi
 ## Others
 * [DeepRes local resolution](https://github.com/I2PC/xmipp/wiki/DeepRes-local-resolution)
 * [FSO Fourier Shell Occupancy](https://github.com/I2PC/xmipp/wiki/FSO---Fourier-Shell-Occupancy)
-* [Python3 transition issues](https://github.com/I2PC/xmipp/wiki/Python3-transition-issues)
 * [XmippProtLocSharp](https://github.com/I2PC/xmipp/wiki/XmippProtLocSharp)
