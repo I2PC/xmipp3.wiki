@@ -1,4 +1,5 @@
 The DeepLearningToolkit (DLTK) is a set of environments populated with several libraries related to deep learning and allows running protocols on Scipion which require deep learning tools. All of them are available for GPU or CPU only (the installator'll detect your configuraction)
+
 ## Requirements
 A nvidia drivers 450 or higher is required, to review the nvidia driver version please run `nvidia-smi`. If older version is detected, the DLTK will be installed without GPU support.
 
