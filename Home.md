@@ -36,3 +36,7 @@ If you don't find an answer to your question, please contact us at `i2pc@cnb.csi
 * [FSO Fourier Shell Occupancy](https://github.com/I2PC/xmipp/wiki/FSO---Fourier-Shell-Occupancy)
 * [Migrating branches from nonPluginized Scipion to the new Scipion Xmipp structure](https://github.com/I2PC/xmipp/wiki/Migrating-branches-from-nonPluginized-Scipion-to-the-new-Scipion-Xmipp-structure)
 * [XmippProtLocSharp](https://github.com/I2PC/xmipp/wiki/XmippProtLocSharp)
+
+## Legacy
+* [Installing Xmipp on Ubuntu 16.04](https://github.com/I2PC/xmipp/wiki/Installing-Xmipp-on-Ubuntu-16.04)
+* [Tips for Installing Xmipp3 19.04 in Scipion2](https://github.com/I2PC/xmipp/wiki/Tips-for-Installing-Xmipp3-19.04-in-Scipion2)
