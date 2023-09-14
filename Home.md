@@ -26,11 +26,9 @@ If you don't find an answer to your question, please contact us at `i2pc@cnb.csi
 * [Xmipp structure](https://github.com/I2PC/xmipp/wiki/Xmipp-structure)
 
 
+## Others
 * [Checkout to a specific date](https://github.com/I2PC/xmipp/wiki/Checkout-to-a-specific-date)
 * [Cmake update and install](https://github.com/I2PC/xmipp/wiki/Cmake-update-and-install)
-
-
-
 * [DeepRes local resolution](https://github.com/I2PC/xmipp/wiki/DeepRes-local-resolution)
 * [DeepLearningToolkit](https://github.com/I2PC/xmipp/wiki/DeepLearningToolkit)
 * [DeepLearningToolkit troubleshooting](https://github.com/I2PC/xmipp/wiki/DeepLearningToolkit-troubleshooting)
