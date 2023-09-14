@@ -20,7 +20,6 @@ If you don't find an answer to your question, please contact us at `i2pc@cnb.csi
 ## Developers
 * [Checkout to a specific date](https://github.com/I2PC/xmipp/wiki/Checkout-to-a-specific-date)
 * [How to release a new Xmipp version](https://github.com/I2PC/xmipp/wiki/How-to-release-a-new-Xmipp-version)
-* [Migrating branches from nonPluginized Scipion to the new Scipion Xmipp structure](https://github.com/I2PC/xmipp/wiki/Migrating-branches-from-nonPluginized-Scipion-to-the-new-Scipion-Xmipp-structure)
 * [Transfer to new a directory structure](https://github.com/I2PC/xmipp/wiki/Transfer-to-new-a-directory-structure)
 
 ## Utils
@@ -35,4 +34,5 @@ If you don't find an answer to your question, please contact us at `i2pc@cnb.csi
 ## Others
 * [DeepRes local resolution](https://github.com/I2PC/xmipp/wiki/DeepRes-local-resolution)
 * [FSO Fourier Shell Occupancy](https://github.com/I2PC/xmipp/wiki/FSO---Fourier-Shell-Occupancy)
+* [Migrating branches from nonPluginized Scipion to the new Scipion Xmipp structure](https://github.com/I2PC/xmipp/wiki/Migrating-branches-from-nonPluginized-Scipion-to-the-new-Scipion-Xmipp-structure)
 * [XmippProtLocSharp](https://github.com/I2PC/xmipp/wiki/XmippProtLocSharp)
