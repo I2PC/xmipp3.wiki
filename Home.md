@@ -25,20 +25,17 @@ If you don't find an answer to your question, please contact us at `i2pc@cnb.csi
 * [Transfer to new a directory structure](https://github.com/I2PC/xmipp/wiki/Transfer-to-new-a-directory-structure)
 
 ## Utils
-* [List of deprecated programs and protocols](https://github.com/I2PC/xmipp/wiki/List-of-deprecated-programs-and-protocols)
-
-* [Xmipp configuration](https://github.com/I2PC/xmipp/wiki/Xmipp-configuration)
-* [Xmipp structure](https://github.com/I2PC/xmipp/wiki/Xmipp-structure)
-
-
-## Others
-
-
-* [DeepRes local resolution](https://github.com/I2PC/xmipp/wiki/DeepRes-local-resolution)
 * [DeepLearningToolkit](https://github.com/I2PC/xmipp/wiki/DeepLearningToolkit)
 * [DeepLearningToolkit troubleshooting](https://github.com/I2PC/xmipp/wiki/DeepLearningToolkit-troubleshooting)
 * [Deprecating programs and protocols](https://github.com/I2PC/xmipp/wiki/Deprecating-programs-and-protocols)
+* [List of deprecated programs and protocols](https://github.com/I2PC/xmipp/wiki/List-of-deprecated-programs-and-protocols)
+* [Xmipp configuration](https://github.com/I2PC/xmipp/wiki/Xmipp-configuration)
+* [Xmipp structure](https://github.com/I2PC/xmipp/wiki/Xmipp-structure)
+* [Release notes](https://github.com/I2PC/xmipp/wiki/Release-notes)
+
+
+## Others
+* [DeepRes local resolution](https://github.com/I2PC/xmipp/wiki/DeepRes-local-resolution)
 * [FSO Fourier Shell Occupancy](https://github.com/I2PC/xmipp/wiki/FSO---Fourier-Shell-Occupancy)
 * [Python3 transition issues](https://github.com/I2PC/xmipp/wiki/Python3-transition-issues)
-* [Release notes](https://github.com/I2PC/xmipp/wiki/Release-notes)
 * [XmippProtLocSharp](https://github.com/I2PC/xmipp/wiki/XmippProtLocSharp)
