@@ -1,5 +1,5 @@
-* [Release 3.23.07 - Morpheus](https://github.com/I2PC/xmipp/wiki/Release-notes#release-32211---Iris)
-* [Release 3.23.03 - Kratos](https://github.com/I2PC/xmipp/wiki/Release-notes#release-32211---Iris)
+* [Release 3.23.07 - Morpheus](https://github.com/I2PC/xmipp/wiki/Release-notes#release-32307---morpheus)
+* [Release 3.23.03 - Kratos](https://github.com/I2PC/xmipp/wiki/Release-notes#release-32303---kratos)
 * [Release 3.22.11 - Iris](https://github.com/I2PC/xmipp/wiki/Release-notes#release-32211---Iris)
 * [Release 3.22.07 - Helios](https://github.com/I2PC/xmipp/wiki/Release-notes#release-32207---helios)
 * [Release 3.22.04 - Gaia](https://github.com/I2PC/xmipp/wiki/Release-notes#release-32204---Gaia)
