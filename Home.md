@@ -6,6 +6,8 @@ If you don't find an answer to your question, please contact us at `i2pc@cnb.csi
 * [Cmake troubleshoting](https://github.com/I2PC/xmipp/wiki/Cmake-troubleshoting)
 * [Compiler](https://github.com/I2PC/xmipp/wiki/Compiler)
 * [Compilling Xmipp with Matlab](https://github.com/I2PC/xmipp/wiki/Compilling-Xmipp-with-Matlab)
+* [DeepLearningToolkit](https://github.com/I2PC/xmipp/wiki/DeepLearningToolkit)
+* [DeepLearningToolkit troubleshooting](https://github.com/I2PC/xmipp/wiki/DeepLearningToolkit-troubleshooting)
 * [HDF5 Troubleshooting](https://github.com/I2PC/xmipp/wiki/HDF5-Troubleshooting)
 * [Installing Xmipp on CentOS 7 9.2009](https://github.com/I2PC/xmipp/wiki/Installing-Xmipp-on-CentOS-7-9.2009)
 * [Installing Xmipp on Ubuntu 16.04](https://github.com/I2PC/xmipp/wiki/Installing-Xmipp-on-Ubuntu-16.04)
@@ -22,8 +24,7 @@ If you don't find an answer to your question, please contact us at `i2pc@cnb.csi
 * [Transfer to new a directory structure](https://github.com/I2PC/xmipp/wiki/Transfer-to-new-a-directory-structure)
 
 ## Utils
-* [DeepLearningToolkit](https://github.com/I2PC/xmipp/wiki/DeepLearningToolkit)
-* [DeepLearningToolkit troubleshooting](https://github.com/I2PC/xmipp/wiki/DeepLearningToolkit-troubleshooting)
+
 * [Deprecating programs and protocols](https://github.com/I2PC/xmipp/wiki/Deprecating-programs-and-protocols)
 * [List of deprecated programs and protocols](https://github.com/I2PC/xmipp/wiki/List-of-deprecated-programs-and-protocols)
 * [Xmipp configuration](https://github.com/I2PC/xmipp/wiki/Xmipp-configuration)
