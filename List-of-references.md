@@ -458,7 +458,7 @@
     - journal = Journal of Microscopy
 
 
-Vargas2014a
+### Vargas2014a
     - title = Particle alignment reliability in single particle electron cryomicroscopy: a general approach
     - journal = Scientific reports
     - volume =
@@ -473,7 +473,7 @@ Vargas2014a
     - keywords = Validation
     
 
-Marabini2014a
+### Marabini2014a
     - title = CTF Challenge: Result summary
     - journal = J. Structural Biology
     - volume =
@@ -503,7 +503,7 @@ Marabini2014a
     - keywords =
 
 
-Sorzano2016
+### Sorzano2016
     - title = StructMap: Elastic distance analysis of electron microscopy maps for studying conformational changes
     - journal = Biophysical J.
     - volume = 110
@@ -518,7 +518,7 @@ Sorzano2016
     - keywords =
 
 
-Sorzano2015b
+### Sorzano2015b
     - title                    = Cryo-EM and the elucidation of new macromolecular structures: Random Conical Tilt revisited.
     - author                   = Sorzano C O S. and Alcorlo M. and de la Rosa-Trevín J. M. and Melero R. and Foche I. and Zaldívar-Peraza A. and del Cano L. and Vargas J. and Abrishami V. and Otón J. and Marabini R. and Carazo J. M.
     - journal                  = Scientific Reports
@@ -529,7 +529,7 @@ Sorzano2015b
     - url                      = http://dx.doi.org/10.1038/srep14290
     
 
-Vilas2018
+### Vilas2018
     - title                    = MonoRes: Automatic and Accurate Estimation of Local Resolution for Electron Microscopy Maps
     - author                   = Vilas J. L. and et al
     - year                     = 2018
@@ -541,7 +541,7 @@ Vilas2018
     
 
 
-strelak2020flexalign
+### strelak2020flexalign
     - AUTHOR = Střelák David and Filipovič Jiří and Jiménez-Moreno Amaya and Carazo Jose María and Sánchez Sorzano Carlos Óscar
     - TITLE = FlexAlign: An Accurate and Fast Algorithm for Movie Alignment in Cryo-Electron Microscopy
     - JOURNAL = Electronics
@@ -554,7 +554,7 @@ strelak2020flexalign
     - DOI = http://doi.org/10.3390/electronics9061040
 
 
-Vilas2023
+### Vilas2023
     - AUTHOR = Vilas JL and Tagare HD
     - TITLE = A simple and intuitive measurement of directional resolution anisotropy of cryoEM maps
     - JOURNAL = Nature Methods
