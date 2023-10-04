@@ -1,5 +1,5 @@
 ### Mailing list 
-The easiest way to reach us is by writing to our mail: [xmipp@cnb.csic.es](xmipp@cnb.csic.es)
+The easiest way to reach us is by writing to our mail: [xmipp@cnb.csic.es](mailto:xmipp@cnb.csic.es)   [i2pc@cnb.csic.es](mailto:i2pc@cnb.csic.es)
 
 ### Discord channel
 The easiest way to reach us is by writing to our Xmipp channel on the Scipion framework. Request access at [scipion@cnb.csic.es](https://scipion.i2pc.es/scipion@cnb.csic.es)
