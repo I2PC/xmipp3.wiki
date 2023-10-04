@@ -1,5 +1,5 @@
 Welcome to the Xmipp wiki! On the bottom and right, see the topics we have created to help you so far.
-If you don't find an answer to your question, please contact us at [i2pc@cnb.csic.es](mailto:i2pc@cnb.csic.es), [xmipp@cnb.csic.es](mailto:xmipp@cnb.csic.es), by Discord or [create a new issue](https://github.com/I2PC/xmipp/issues/new).
+If you don't find an answer to your question, please [contact us](https://github.com/I2PC/xmipp/wiki/Contact-us).
 
 ## Installation
 * [Cmake update and install](https://github.com/I2PC/xmipp/wiki/Cmake-update-and-install)
