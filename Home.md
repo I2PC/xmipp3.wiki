@@ -1,3 +1,6 @@
+**---> We are moving all documentation to [here](https://i2pc.github.io/docs/index.html) <--**
+Please any change has to be added also there!
+
 Welcome to the Xmipp wiki! On the bottom and right, see the topics we have created to help you so far.
 If you don't find an answer to your question, please [contact us](https://github.com/I2PC/xmipp/wiki/Contact-us).
 
