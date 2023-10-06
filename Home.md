@@ -19,7 +19,7 @@ If you don't find an answer to your question, please [contact us](https://github
 ## Developers
 * [Checkout to a specific date](https://github.com/I2PC/xmipp/wiki/Checkout-to-a-specific-date)
 * [How to release a new Xmipp version](https://github.com/I2PC/xmipp/wiki/How-to-release-a-new-Xmipp-version)
-* [Transfer to new a directory structure](https://github.com/I2PC/xmipp/wiki/Transfer-to-new-a-directory-structure)
+
 
 ## Utils
 
@@ -41,3 +41,4 @@ If you don't find an answer to your question, please [contact us](https://github
 * [Tips for Installing Xmipp3 19.04 in Scipion2](https://github.com/I2PC/xmipp/wiki/Tips-for-Installing-Xmipp3-19.04-in-Scipion2)
 * [XmippProtLocSharp](https://github.com/I2PC/xmipp/wiki/XmippProtLocSharp)
 * [Tips for Installing Xmipp3 19.04 in Scipion2](https://github.com/I2PC/xmipp/wiki/Tips-for-Installing-Xmipp3-19.04-in-Scipion2)
+* [Transfer to new a directory structure](https://github.com/I2PC/xmipp/wiki/Transfer-to-new-a-directory-structure)
