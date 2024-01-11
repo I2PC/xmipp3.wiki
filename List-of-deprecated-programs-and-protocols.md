@@ -40,6 +40,7 @@ Visit also: [Deprecating programs](https://github.com/I2PC/xmipp/wiki/Deprecatin
 * [classify_kmeans_2D](https://github.com/I2PC/xmipp/commit/7b67f9867f975123fdd4e87cc4735f67d455945b)
 * [rotational_spectra](https://github.com/I2PC/xmipp/commit/25569823281fa11f137b9d6ce15bc05bfdc73a6f)
 * [particle_boxsize](https://github.com/I2PC/xmipp/commit/7dacd2a74a0fc17e2956389f70b5cb9d5f519d97)
+* [deep_denoising](https://github.com/I2PC/xmipp/commit/d28e250b3e1a5cd466ef61f3cdba294cea89de60)
 
 ### List of deprecated protocols
 * protocol_mltomo
@@ -55,3 +56,8 @@ Visit also: [Deprecating programs](https://github.com/I2PC/xmipp/wiki/Deprecatin
 * [rotational_spectra](https://github.com/I2PC/scipion-em-xmipp/commit/d032963d8b003e0b3c4c5df6d4bd306e4b3dea6c)
 * [particle_boxSize](https://github.com/I2PC/scipion-em-xmipp/pull/636/commits/ad2fa0e670282e86aafab13c5b11a79d4bdc11e0)
 * [protocol_split_volume_hierarchical_cluster](https://github.com/I2PC/scipion-em-xmipp/pull/700/commits/9c4ac348585841aaaf3c44c0cef7982a3f10a8fc)
+* [deep_denoissing](https://github.com/I2PC/scipion-em-xmipp/commit/547a5fe1b49d58a32ea61091b7615c299d2ed377)
+* [metaprotocol_create_subset](https://github.com/I2PC/scipion-em-xmipp/commit/bca78f9c8ba48ca203d7b83c56b885cc55c9eba2)
+* [metaprotocol_golden_highres](https://github.com/I2PC/scipion-em-xmipp/commit/4bc23c0a47a0267da6046a1ee7179ec470aaa7f3)
+* [solid_angle](https://github.com/I2PC/scipion-em-xmipp/commit/086710d671b0bcb388c4b99d662991e761952a44)
+* [split_volume](https://github.com/I2PC/scipion-em-xmipp/commit/b297c596441df37a626ec97c4d7373d858364cb6)
